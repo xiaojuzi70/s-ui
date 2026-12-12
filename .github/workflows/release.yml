@@ -54,7 +54,7 @@ jobs:
       - name: Build image (static binary, runs on any Linux)
         run: |
           cd backend
-          sed "s|go build -ldflags=\"$LDFLAGS\"|go build -ldflags=\"$LDFLAGS -linkmode external -extldflags '-static'\"|" Dockerfile > Dockerfile.custom
+          sed "s|LDFLAGS=\$(ldflags_for docker)|LDFLAGS=\"\$(ldflags_for docker) -linkmode external -extldflags '-static'\"|" Dockerfile > Dockerfile.custom
           grep -q "extldflags '-static'" Dockerfile.custom
           docker build -f Dockerfile.custom -t s-ui-custom .
 
