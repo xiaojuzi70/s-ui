@@ -74,7 +74,7 @@ config_after_install() {
     # Custom install flow: the user sets the panel port, username and
     # password. No SSL certificate is required (plain HTTP) and no random
     # credentials or random panel path are generated: the panel path is
-    # fixed to /app/ and the subscription path to /sub/.
+    # fixed to /app/. There is no subscription feature in this fork.
     # Values can also be preset via SUI_PANEL_PORT / SUI_USERNAME / SUI_PASSWORD.
     echo -e "${yellow}请设置面板信息（不需要 SSL 证书，面板地址固定为 /app/）${plain}"
 
@@ -109,19 +109,13 @@ config_after_install() {
         fi
     done
 
-    # Subscription keeps its default port/path, unless it would clash
-    # with the panel port the user just chose.
-    config_subPort=2096
-    [[ "$config_port" == "2096" ]] && config_subPort=2097
-
     echo -e "${yellow}Initializing, please wait...${plain}"
-    /usr/local/s-ui/sui setting -port "$config_port" -path /app/ -subPort "$config_subPort" -subPath /sub/
+    /usr/local/s-ui/sui setting -port "$config_port" -path /app/
     /usr/local/s-ui/sui admin -username "$config_account" -password "$config_password"
 
     echo -e "${green}面板设置完成：${plain}"
     echo -e "面板地址: http://<服务器IP>:${config_port}/app/"
     echo -e "用户名: ${config_account}"
-    echo -e "订阅端口: ${config_subPort}，订阅路径: /sub/"
 }
 
 prepare_services() {
@@ -143,20 +137,22 @@ install_s-ui() {
     cd /tmp/
 
     if [ $# == 0 ]; then
-        last_version=$(curl -Ls "https://api.github.com/repos/alireza0/s-ui/releases/latest" | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
+        # Custom build of this fork (Simplified Chinese only, no subscription),
+        # published by .github/workflows/release.yml in xiaojuzi70/s-ui.
+        last_version=$(curl -Ls "https://api.github.com/repos/xiaojuzi70/s-ui/releases/latest" | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
         if [[ ! -n "$last_version" ]]; then
             echo -e "${red}Failed to fetch s-ui version, it maybe due to Github API restrictions, please try it later${plain}"
             exit 1
         fi
         echo -e "Got s-ui latest version: ${last_version}, beginning the installation..."
-        wget -N --no-check-certificate -O /tmp/s-ui-linux-$(arch).tar.gz https://github.com/alireza0/s-ui/releases/download/${last_version}/s-ui-linux-$(arch).tar.gz
+        wget -N --no-check-certificate -O /tmp/s-ui-linux-$(arch).tar.gz https://github.com/xiaojuzi70/s-ui/releases/download/${last_version}/s-ui-linux-$(arch).tar.gz
         if [[ $? -ne 0 ]]; then
             echo -e "${red}Downloading s-ui failed, please be sure that your server can access Github ${plain}"
             exit 1
         fi
     else
         last_version=$1
-        url="https://github.com/alireza0/s-ui/releases/download/${last_version}/s-ui-linux-$(arch).tar.gz"
+        url="https://github.com/xiaojuzi70/s-ui/releases/download/${last_version}/s-ui-linux-$(arch).tar.gz"
         echo -e "Beginning the install s-ui v$1"
         wget -N --no-check-certificate -O /tmp/s-ui-linux-$(arch).tar.gz ${url}
         if [[ $? -ne 0 ]]; then

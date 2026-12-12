@@ -1,0 +1,5509 @@
+diff --git a/package-lock.json b/package-lock.json
+index c00dfef..2baf4fa 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -512,6 +512,7 @@
+       "version": "2.6.0",
+       "resolved": "https://registry.npmjs.org/@parcel/watcher/-/watcher-2.6.0.tgz",
+       "integrity": "sha512-7FNeNl8NCE7aINx7WXiKQrPYZWC/hvrTsmk6zmxbI7LTXE7hVek/n8AfVgpe2y82zl3w0HvCHN0bVKMBoJcC0w==",
++      "dev": true,
+       "hasInstallScript": true,
+       "license": "MIT",
+       "optional": true,
+@@ -550,6 +551,7 @@
+       "cpu": [
+         "arm64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -570,6 +572,7 @@
+       "cpu": [
+         "arm64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -590,6 +593,7 @@
+       "cpu": [
+         "x64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -610,6 +614,7 @@
+       "cpu": [
+         "x64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -630,9 +635,7 @@
+       "cpu": [
+         "arm"
+       ],
+-      "libc": [
+-        "glibc"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -653,9 +656,7 @@
+       "cpu": [
+         "arm"
+       ],
+-      "libc": [
+-        "musl"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -676,9 +677,7 @@
+       "cpu": [
+         "arm64"
+       ],
+-      "libc": [
+-        "glibc"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -699,9 +698,7 @@
+       "cpu": [
+         "arm64"
+       ],
+-      "libc": [
+-        "musl"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -722,9 +719,7 @@
+       "cpu": [
+         "x64"
+       ],
+-      "libc": [
+-        "glibc"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -745,9 +740,7 @@
+       "cpu": [
+         "x64"
+       ],
+-      "libc": [
+-        "musl"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -768,6 +761,7 @@
+       "cpu": [
+         "arm64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -788,6 +782,7 @@
+       "cpu": [
+         "x64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -824,6 +819,7 @@
+       "cpu": [
+         "arm"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -840,6 +836,7 @@
+       "cpu": [
+         "arm64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -856,6 +853,7 @@
+       "cpu": [
+         "arm64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -872,6 +870,7 @@
+       "cpu": [
+         "x64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -888,6 +887,7 @@
+       "cpu": [
+         "x64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -904,6 +904,7 @@
+       "cpu": [
+         "arm"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -920,9 +921,7 @@
+       "cpu": [
+         "arm64"
+       ],
+-      "libc": [
+-        "glibc"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -939,9 +938,7 @@
+       "cpu": [
+         "arm64"
+       ],
+-      "libc": [
+-        "musl"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -958,9 +955,7 @@
+       "cpu": [
+         "ppc64"
+       ],
+-      "libc": [
+-        "glibc"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -977,9 +972,7 @@
+       "cpu": [
+         "s390x"
+       ],
+-      "libc": [
+-        "glibc"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -996,9 +989,7 @@
+       "cpu": [
+         "x64"
+       ],
+-      "libc": [
+-        "glibc"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -1015,9 +1006,7 @@
+       "cpu": [
+         "x64"
+       ],
+-      "libc": [
+-        "musl"
+-      ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -1034,6 +1023,7 @@
+       "cpu": [
+         "arm64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -1050,6 +1040,7 @@
+       "cpu": [
+         "wasm32"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "dependencies": {
+@@ -1066,6 +1057,7 @@
+       "cpu": [
+         "arm64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -1082,6 +1074,7 @@
+       "cpu": [
+         "x64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -1139,7 +1132,7 @@
+       "version": "26.6.11",
+       "resolved": "https://registry.npmjs.org/@types/node/-/node-26.6.11.tgz",
+       "integrity": "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==",
+-      "devOptional": true,
++      "dev": true,
+       "license": "MIT",
+       "dependencies": {
+         "undici-types": "~8.9.0"
+@@ -2079,7 +2072,7 @@
+       "version": "5.0.0",
+       "resolved": "https://registry.npmjs.org/chokidar/-/chokidar-5.0.0.tgz",
+       "integrity": "sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==",
+-      "devOptional": true,
++      "dev": true,
+       "license": "MIT",
+       "dependencies": {
+         "readdirp": "^5.0.0"
+@@ -2680,6 +2673,7 @@
+       "version": "2.3.3",
+       "resolved": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz",
+       "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==",
++      "dev": true,
+       "hasInstallScript": true,
+       "license": "MIT",
+       "optional": true,
+@@ -2912,7 +2906,7 @@
+       "version": "5.2.1",
+       "resolved": "https://registry.npmjs.org/immutable/-/immutable-5.2.1.tgz",
+       "integrity": "sha512-CgXNM1BhKqpMjFHTyqQSk09OWqzHNJ/U4BdeBgXoBdR2DdgBdOSv131cO1/YMgzopqnka3B/i949UaMLEKUxOA==",
+-      "devOptional": true,
++      "dev": true,
+       "license": "MIT"
+     },
+     "node_modules/imurmurhash": {
+@@ -2953,7 +2947,7 @@
+       "version": "2.1.1",
+       "resolved": "https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz",
+       "integrity": "sha512-SbKbANkN603Vi4jEZv49LeVJMn4yGwsbzZworEoyEiutsN3nJYdbO36zfhGJ6QEDpOZIFkDtnq5JRxmvl3jsoQ==",
+-      "devOptional": true,
++      "dev": true,
+       "license": "MIT",
+       "engines": {
+         "node": ">=0.10.0"
+@@ -2963,7 +2957,7 @@
+       "version": "4.0.3",
+       "resolved": "https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz",
+       "integrity": "sha512-xelSayHH36ZgE7ZWhli7pW34hNbNl8Ojv5KVmkJD4hBdD3th8Tfk9vYasLM+mXWOZhFkgZfxhLSnrwRr4elSSg==",
+-      "devOptional": true,
++      "dev": true,
+       "license": "MIT",
+       "dependencies": {
+         "is-extglob": "^2.1.1"
+@@ -3089,6 +3083,7 @@
+       "cpu": [
+         "arm64"
+       ],
++      "dev": true,
+       "license": "MPL-2.0",
+       "optional": true,
+       "os": [
+@@ -3109,6 +3104,7 @@
+       "cpu": [
+         "arm64"
+       ],
++      "dev": true,
+       "license": "MPL-2.0",
+       "optional": true,
+       "os": [
+@@ -3129,6 +3125,7 @@
+       "cpu": [
+         "x64"
+       ],
++      "dev": true,
+       "license": "MPL-2.0",
+       "optional": true,
+       "os": [
+@@ -3149,6 +3146,7 @@
+       "cpu": [
+         "x64"
+       ],
++      "dev": true,
+       "license": "MPL-2.0",
+       "optional": true,
+       "os": [
+@@ -3169,6 +3167,7 @@
+       "cpu": [
+         "arm"
+       ],
++      "dev": true,
+       "license": "MPL-2.0",
+       "optional": true,
+       "os": [
+@@ -3189,9 +3188,7 @@
+       "cpu": [
+         "arm64"
+       ],
+-      "libc": [
+-        "glibc"
+-      ],
++      "dev": true,
+       "license": "MPL-2.0",
+       "optional": true,
+       "os": [
+@@ -3212,9 +3209,7 @@
+       "cpu": [
+         "arm64"
+       ],
+-      "libc": [
+-        "musl"
+-      ],
++      "dev": true,
+       "license": "MPL-2.0",
+       "optional": true,
+       "os": [
+@@ -3235,9 +3230,7 @@
+       "cpu": [
+         "x64"
+       ],
+-      "libc": [
+-        "glibc"
+-      ],
++      "dev": true,
+       "license": "MPL-2.0",
+       "optional": true,
+       "os": [
+@@ -3258,9 +3251,7 @@
+       "cpu": [
+         "x64"
+       ],
+-      "libc": [
+-        "musl"
+-      ],
++      "dev": true,
+       "license": "MPL-2.0",
+       "optional": true,
+       "os": [
+@@ -3281,6 +3272,7 @@
+       "cpu": [
+         "arm64"
+       ],
++      "dev": true,
+       "license": "MPL-2.0",
+       "optional": true,
+       "os": [
+@@ -3301,6 +3293,7 @@
+       "cpu": [
+         "x64"
+       ],
++      "dev": true,
+       "license": "MPL-2.0",
+       "optional": true,
+       "os": [
+@@ -3557,6 +3550,7 @@
+         "x64",
+         "arm64"
+       ],
++      "dev": true,
+       "license": "MIT",
+       "optional": true,
+       "os": [
+@@ -3577,6 +3571,7 @@
+       "version": "7.1.1",
+       "resolved": "https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.1.1.tgz",
+       "integrity": "sha512-5m3bsyrjFWE1xf7nz7YXdN4udnVtXK6/Yfgn5qnahL6bCkf2yKt4k3nuTKAtT4r3IG8JNR2ncsIMdZuAzJjHQQ==",
++      "dev": true,
+       "license": "MIT",
+       "optional": true
+     },
+@@ -4065,7 +4060,7 @@
+       "version": "1.108.2",
+       "resolved": "https://registry.npmjs.org/sass/-/sass-1.108.2.tgz",
+       "integrity": "sha512-kugK8djotnG9HQRPTOf36asKYlxg8rWWsNLYHOgWDIVOiZQqlRfKBgF4XXM6kfw146kIDMvm57B4GIkvDSyTzA==",
+-      "devOptional": true,
++      "dev": true,
+       "license": "MIT",
+       "dependencies": {
+         "chokidar": "^5.0.0",
+@@ -4262,7 +4257,7 @@
+       "version": "8.9.0",
+       "resolved": "https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz",
+       "integrity": "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==",
+-      "devOptional": true,
++      "dev": true,
+       "license": "MIT"
+     },
+     "node_modules/unplugin": {
+diff --git a/src/layouts/default/AppBar.vue b/src/layouts/default/AppBar.vue
+index b187798..85b3eb8 100644
+--- a/src/layouts/default/AppBar.vue
++++ b/src/layouts/default/AppBar.vue
+@@ -55,27 +55,6 @@
+         size="1.5em"
+       />
+     </v-btn>
+-    <v-menu>
+-      <template #activator="{ props }">
+-        <v-btn
+-          :aria-label="$t('a11y.language')"
+-          icon
+-          v-bind="props"
+-        >
+-          <v-icon>mdi-translate</v-icon>
+-        </v-btn>
+-      </template>
+-      <v-list>
+-        <v-list-item
+-          v-for="lang in languages"
+-          :key="lang.value"
+-          :active="isActiveLocale(lang.value)"
+-          @click="changeLocale(lang.value)"
+-        >
+-          <v-list-item-title>{{ lang.title }}</v-list-item-title>
+-        </v-list-item>
+-      </v-list>
+-    </v-menu>
+     <v-menu>
+       <template #activator="{ props }">
+         <v-btn
+@@ -102,10 +81,7 @@
+ </template>
+ 
+ <script lang="ts" setup>
+-import { useLocale } from 'vuetify'
+ import { useRoute } from 'vue-router'
+-import { useI18n } from 'vue-i18n'
+-import { languages } from '@/locales'
+ import { useThemeSwitcher } from '@/composables/useThemeSwitcher'
+ import { computed } from 'vue'
+ import Data from '@/store/modules/data'
+@@ -114,17 +90,8 @@ defineProps<{ isMobile: boolean }>()
+ defineEmits<{ toggleDrawer: [] }>()
+ 
+ const route = useRoute()
+-const { locale: i18nLocale } = useI18n()
+-const vuetifyLocale = useLocale()
+ const { themes, changeTheme, isActiveTheme } = useThemeSwitcher()
+ 
+-const changeLocale = (l: string) => {
+-  i18nLocale.value = l
+-  vuetifyLocale.current.value = l
+-  localStorage.setItem('locale', l)
+-  window.location.reload()
+-}
+-const isActiveLocale = (l: string) => i18nLocale.value === l
+ const maintenance = computed((): boolean => Data().maintenance)
+ const update = computed(() => Data().update)
+ </script>
+diff --git a/src/layouts/modals/Changes.vue b/src/layouts/modals/Changes.vue
+index bc6fdd1..53978ab 100644
+--- a/src/layouts/modals/Changes.vue
++++ b/src/layouts/modals/Changes.vue
+@@ -171,8 +171,6 @@ export default {
+       switch (l) {
+         case "zhHans":
+           return "zh-cn"
+-        case "zhHant":
+-          return "zh-tw"
+         default:
+           return l
+       }
+diff --git a/src/layouts/modals/QrCode.vue b/src/layouts/modals/QrCode.vue
+index f3b6da6..053e890 100644
+--- a/src/layouts/modals/QrCode.vue
++++ b/src/layouts/modals/QrCode.vue
+@@ -38,9 +38,6 @@
+           fixed-tabs
+           align-tabs="center"
+         >
+-          <v-tab value="sub">
+-            {{ $t('setting.sub') }}
+-          </v-tab>
+           <v-tab value="link">
+             {{ $t('client.links') }}
+           </v-tab>
+@@ -49,77 +46,6 @@
+           v-model="tab"
+           style="margin-top: 10px;"
+         >
+-          <v-window-item value="sub">
+-            <v-row>
+-              <v-col style="text-align: center;">
+-                <v-chip>{{ $t('setting.sub') }}</v-chip><br>
+-                <QrcodeVue
+-                  :value="clientSub"
+-                  :size="size"
+-                  :margin="1"
+-                  style="border-radius: 1rem; cursor: copy;"
+-                  @click="copyToClipboard(clientSub)"
+-                />
+-              </v-col>
+-            </v-row>
+-            <v-row>
+-              <v-col style="text-align: center;">
+-                <v-chip>{{ $t('setting.jsonSub') }}</v-chip><br>
+-                <QrcodeVue
+-                  :value="clientSub + '?format=json'"
+-                  :size="size"
+-                  :margin="1"
+-                  style="border-radius: 1rem; cursor: copy;"
+-                  @click="copyToClipboard(clientSub + '?format=json')"
+-                />
+-              </v-col>
+-            </v-row>
+-            <v-row>
+-              <v-col style="text-align: center;">
+-                <v-chip>{{ $t('setting.clashSub') }}</v-chip><br>
+-                <QrcodeVue
+-                  :value="clientSub + '?format=clash'"
+-                  :size="size"
+-                  :margin="1"
+-                  style="border-radius: 1rem; cursor: copy;"
+-                  @click="copyToClipboard(clientSub + '?format=clash')"
+-                />
+-              </v-col>
+-            </v-row>
+-            <v-row>
+-              <v-col style="text-align: center;">
+-                <v-chip>SING-BOX (scan only)</v-chip><br>
+-                <QrcodeVue
+-                  :value="singbox"
+-                  :size="size"
+-                  :margin="1"
+-                  style="border-radius: .8rem; cursor: not-allowed;"
+-                />
+-              </v-col>
+-            </v-row>
+-            <v-row>
+-              <v-col style="text-align: center;">
+-                <v-chip>HAPP (scan only)</v-chip><br>
+-                <QrcodeVue
+-                  :value="happ"
+-                  :size="size"
+-                  :margin="1"
+-                  style="border-radius: .8rem; cursor: not-allowed;"
+-                />
+-              </v-col>
+-            </v-row>
+-            <v-row>
+-              <v-col style="text-align: center;">
+-                <v-chip>GHOSTLANE (scan only)</v-chip><br>
+-                <QrcodeVue
+-                  :value="ghostlane"
+-                  :size="size"
+-                  :margin="1"
+-                  style="border-radius: .8rem; cursor: not-allowed;"
+-                />
+-              </v-col>
+-            </v-row>
+-          </v-window-item>
+           <v-window-item value="link">
+             <v-row
+               v-for="(l, index) in clientLinks"
+@@ -160,27 +86,12 @@ export default {
+   emits: ['close'],
+   data() {
+     return {
+-      tab: "sub",
++      tab: "link",
+       client: <Client>{},
+       loading: false,
+     }
+   },
+   computed: {
+-    clientSub() {
+-      return Data().subURI + this.client.name
+-    },
+-    singbox() {
+-      const url = Data().subURI + this.client.name + "?format=json"
+-      return "sing-box://import-remote-profile?url=" +  encodeURIComponent(url) + "#" + this.client.name
+-    },
+-    // Happ takes the subscription URL as it is, unencoded, after happ://add/.
+-    happ() {
+-      return "happ://add/" + this.clientSub + "?format=happ"
+-    },
+-    // Ghostlane takes the subscription URL the same way and reads the plain links.
+-    ghostlane() {
+-      return "ghostlane://add/" + this.clientSub
+-    },
+     clientLinks() {
+       return this.client.links?? []
+     },
+@@ -193,7 +104,7 @@ export default {
+   watch: {
+     visible(v) {
+       if (v) {
+-        this.tab = "sub"
++        this.tab = "link"
+         this.load()
+       }
+     },
+diff --git a/src/layouts/modals/Token.vue b/src/layouts/modals/Token.vue
+index cbfc2ea..c05e5aa 100644
+--- a/src/layouts/modals/Token.vue
++++ b/src/layouts/modals/Token.vue
+@@ -228,8 +228,6 @@ export default {
+       switch (l) {
+         case "zhHans":
+           return "zh-cn"
+-        case "zhHant":
+-          return "zh-tw"
+         default:
+           return l
+       }
+diff --git a/src/locales/en.ts b/src/locales/en.ts
+deleted file mode 100644
+index 827de42..0000000
+--- a/src/locales/en.ts
++++ /dev/null
+@@ -1,877 +0,0 @@
+-export default {
+-  success: "success",
+-  failed: "failed",
+-  enable: "Enable",
+-  disable: "Disable",
+-  none: "None",
+-  all: "All",
+-  loading: "Loading...",
+-  confirm: "Are you sure ?",
+-  yes: "yes",
+-  no: "no",
+-  unlimited: "infinite",
+-  type: "Type",
+-  protocol: "Protocol",
+-  submit: "Submit",
+-  reset: "Reset",
+-  now: "Now",
+-  network: "Network",
+-  copyToClipboard: "Copy to clipboard",
+-  docs: "Documentation",
+-  donate: "Support this project ❤️",
+-  noData: "No data!",
+-  invalidLogin: "Invalid Login!",
+-  online: "Online",
+-  version: "Version",
+-  email: "Email",
+-  commaSeparated: "(comma separated)",
+-  count: "Count",
+-  template: "Template",
+-  editor: "Editor",
+-  error: {
+-    dplData: "Duplicate Data",
+-    core: "Sing-Box Error",
+-    invalidData: "Invalid Data",
+-  },
+-  update: {
+-    available: "New version v{version}",
+-    hint: "Installed: v{current}",
+-    title: "Update S-UI",
+-    notes: "Release notes",
+-    now: "Update now",
+-    confirm: "Download and install the new version, then restart the panel? Clients are disconnected for a few seconds.",
+-    systemdHint: "The new version is downloaded from GitHub, checked against its published checksum and installed. The panel then restarts on it.",
+-    restarting: "Installing and restarting the panel. This page reloads when it is back.",
+-    timeout: "The panel did not come back. Check it on the server with: systemctl status s-ui",
+-    dockerHint: "This panel runs in Docker and cannot replace its own image. Pull the new image and recreate the container from the host:",
+-    manualHint: "This installation cannot be updated from the panel. Run this on the server:",
+-  },
+-  theme: {
+-    light: "Light",
+-    dark: "Dark",
+-    system: "System",
+-  },
+-  pages: {
+-    login: "Login",
+-    home: "Home",
+-    inbounds: "Inbounds",
+-    outbounds: "Outbounds",
+-    services: "Services",
+-    endpoints: "Endpoints",
+-    clients: "Clients",
+-    rules: "Rules",
+-    tls: "TLS Settings",
+-    basics: "Basics",
+-    dns: "DNS",
+-    admins: "Admins",
+-    settings: "Settings",
+-  },
+-  main: {
+-    tiles: "Tiles",
+-    gauges: "Gauges",
+-    charts: "Charts",
+-    infos: "Information",
+-    gauge: {
+-      cpu: "CPU Gauge",
+-      mem: "RAM Gauge",
+-      dsk: "Disk Gauge",
+-      swp: "Swap Gauge",
+-    },
+-    chart: {
+-      cpu: "CPU Monitor",
+-      mem: "RAM Monitor",
+-      net: "Network Bandwidth",
+-      pnet: "Network Packets",
+-      dio: "Disk I/O",
+-    },
+-    info: {
+-      sys: "System Info",
+-      sbd: "Sing-Box Info",
+-      host: "Host",
+-      cpu: "CPU",
+-      core: "Core",
+-      uptime: "Uptime",
+-      startupTime: "Startup time",
+-      threads: "Threads",
+-      memory: "Memory",
+-      running: "Running"
+-    },
+-    backup: {
+-      title: "Backup & Restore",
+-      backup: "Download Backup",
+-      restore: "Restore Backup",
+-      exclStats: "Exclude graphs",
+-      exclChanges: "Exclude changes",
+-      sbConfig: "Download Sing-Box Config",
+-      uploading: "Uploading and checking the backup…",
+-      restarting: "Backup restored. Waiting for the panel to restart…",
+-      restored: "The panel is back. Sign in with an admin account from the backup.",
+-      tlsCleared: "The backup's certificate files cannot be loaded on this server, so HTTPS is off for: {servers}. Set new certificate paths in Settings.",
+-      moved: "The backup's settings move the panel to {url}",
+-      openPanel: "Open panel",
+-      notBack: "The panel did not come back within a minute. Check the service log with: s-ui log",
+-    },
+-    stats: {
+-      title: "Usage & Counts",
+-      totalUsage: "Total Usage",
+-    },
+-  },
+-  objects: {
+-    inbound: "Inbound",
+-    client: "Client",
+-    outbound: "Outbound",
+-    endpoint: "Endpoint",
+-    config: "Config",
+-    rule: "Rule",
+-    ruleset: "Ruleset",
+-    service: "Service",
+-    dnsserver: "DNS Server",
+-    dnsrule: "DNS Rule",
+-    user: "User",
+-    tag: "Tag",
+-    listen: "Listen",
+-    dial: "Dial",
+-    tls: "TLS",
+-    multiplex: "Multiplex",
+-    transport: "Transport",
+-    headers: "Headers",
+-    key: "Key",
+-    value: "Value",
+-  },
+-  actions: {
+-    action: "Action",
+-    add: "Add",
+-    addbulk: "Add Bulk",
+-    editbulk: "Edit Bulk",
+-    delbulk: "Delete Bulk",
+-    resetTraffic: "Reset All Traffic",
+-    new: "New",
+-    edit: "Edit",
+-    del: "Delete",
+-    clone: "Clone",
+-    test: "Test",
+-    testAll: "Test all",
+-    save: "Save",
+-    update: "Update",
+-    submit: "Submit",
+-    set: "Set",
+-    generate: "Generate",
+-    disable: "Disable",
+-    close: "Close",
+-    apply: "Apply",
+-    restartApp: "Restart App",
+-    stopCore: "Stop Core",
+-    startCore: "Start Core",
+-    restartSb: "Restart Singbox",
+-    closeSessions: "Disconnect User",
+-    moveUp: "Move up",
+-    moveDown: "Move down",
+-  },
+-  urlTest: {
+-    custom: "Custom test URL",
+-    url: "Test URL",
+-    invalid: "Must be an http(s) URL",
+-  },
+-  login: {
+-    title: "Login",
+-    username: "Username",
+-    unRules: "Username can not be empty",
+-    password: "Password",
+-    pwRules: "Password can not be empty",
+-  },
+-  a11y: {
+-    menu: "Menu",
+-    language: "Language",
+-    theme: "Theme",
+-    filter: "Filter",
+-    tools: "Tools",
+-    download: "Download",
+-    qrCode: "QR Code",
+-  },
+-  menu: {
+-    logout: "Logout",
+-  },
+-  admin: {
+-    changeCred: "Change credentials",
+-    oldPass: "Current Password",
+-    newUname: "New Username",
+-    newPass: "New Password",
+-    lastLogin: "Last login",
+-    date: "Date",
+-    time: "Time",
+-    changes: "Changes",
+-    actor: "Actor",
+-    key: "Key",
+-    action: "Action",
+-    api: {
+-      title: "API Tokens",
+-      msg: "Please copy the token below and store it somewhere safe. It will not be shown again.",
+-      token: "Token",
+-    },
+-  },
+-  setting: {
+-    maintenance: "Maintenance",
+-    maintenanceOnHint: "The core is stopped: clients cannot connect until it is started again",
+-    maintenanceConfirm: "Stop the core? Every client will be disconnected and cannot reconnect until you start it again.",
+-    maintenanceOn: "Core stopped",
+-    maintenanceOff: "Core started",
+-    interface: "Interface",
+-    sub: "Subscription",
+-    addr: "Address",
+-    port: "Port",
+-    webPath: "Base URI",
+-    domain: "Domain",
+-    sslKey: "SSL Key Path",
+-    sslCert: "SSL Certificate Path",
+-    webUri: "Panel URI",
+-    sessionAge: "Session Maximum Age",
+-    trafficAge: "Traffic Maximum Age",
+-    statsBucketSeconds: "Traffic Sample Interval",
+-    statsBucketSecondsHint: "Traffic samples are grouped into buckets of this many seconds; larger = fewer rows, lower chart resolution",
+-    timeLoc: "Timezone Location",
+-    globalReset: "Reset All Traffic (cron)",
+-    globalResetHint: "Cron schedule; empty = disabled",
+-    subEncode: "Enable Encoding",
+-    subInfo: "Enable Client Info",
+-    subRemarkPrefix: "Client Remark in Node Names",
+-    path: "Default Path",
+-    update: "Automatic Update Time",
+-    subUri: "Subscription URI",
+-    subCustomHeaders: "Custom HTTP Headers",
+-    subCustomHeadersHint: "Extra headers sent with every subscription, one \"Name: value\" per line; lines starting with # are ignored",
+-    jsonSub: "JSON Subscription",
+-    toProxy: "Route to Proxy",
+-    defaultRules: "Default Rules",
+-    toDirect: "Route to Direct",
+-    routeFinal: "Final Outbound",
+-    toBlock: "Route to Block",
+-    timestamp: "Timestamp",
+-    globalDns: "Global DNS",
+-    directDns: "Direct DNS",
+-    toDirectDns: "Route to Direct DNS",
+-    jsonSubOptions: "Other Options",
+-    excludePkg: "Exclude Packages",
+-    clashSub: "Clash Subscription",
+-    mixedPort: "Mixed Inbound Port",
+-    tun: "Tun Inbound",
+-    clashNoDefGrp: "Disable Default Groups",
+-    clashSprtAll: "Support 'all'",
+-    clashUdp: "Enable UDP by default",
+-  },
+-  client: {
+-    name: "Name",
+-    desc: "Description",
+-    group: "Group",
+-    remark: "Remark",
+-    inboundTags: "Inbound Tags",
+-    basics: "Basics",
+-    config: "Config",
+-    links: "Links",
+-    external: "External Link",
+-    sub: "External Subscription",
+-    delayStart: "Delay Start",
+-    autoReset: "Auto Reset",
+-    resetDays: "Reset Days",
+-    nextReset: "Next Reset",
+-  },
+-  bulk: {
+-    order: "Order",
+-    random: "Random",
+-    changeLimits: "Change limits",
+-    addInbounds: "Add inbounds",
+-    removeInbounds: "Remove inbounds",
+-    addDays: "Add days",
+-    addVolume: "Add volume",
+-  },
+-  types: {
+-    openconnect: {
+-      server: "Server",
+-      flavor: "Flavor",
+-      interfaceName: "Interface Name",
+-      authGroup: "Auth Group",
+-      cookie: "Cookie",
+-      udpTimeout: "UDP Timeout",
+-      system: "System Interface",
+-      noUdp: "Disable UDP (DTLS)",
+-      ipv6Disabled: "Disable IPv6",
+-      options: "OpenConnect Options",
+-      tls: {
+-        ca: "Certificate Authority",
+-        caPath: "Certificate Authority Path",
+-        caHint: "Trust anchor for the server certificate. Leave empty to trust the system store",
+-        serverName: "Expected Server Name",
+-        clientKeyPassword: "Client Key Password",
+-        peerFingerprintHint: "SHA256 of the server certificate, as lowercase hex",
+-        systemTrustDisabled: "Ignore System Trust Store",
+-      },
+-    },
+-    openvpn: {
+-      peerAddress: "Peer Address",
+-      peerAddressIpv6: "Peer Address (IPv6)",
+-      server: "Server",
+-      serverPort: "Server Port",
+-      mode: "Mode",
+-      interfaceName: "Interface Name",
+-      maxClients: "Max Clients",
+-      address: "Addresses",
+-      staticKeyPath: "Static Key Path",
+-      keyDirection: "Key Direction",
+-      cipher: "Cipher",
+-      auth: "Auth Digest",
+-      system: "System Interface",
+-      duplicateCn: "Allow Duplicate CN",
+-      dataCiphers: "Data Ciphers",
+-      dataCiphersFallback: "Data Cipher Fallback",
+-      options: "OpenVPN Options",
+-      credentials: "Credentials",
+-      tls: {
+-        ca: "Certificate Authority",
+-        caPath: "Certificate Authority Path",
+-        caHint: "The CA that signed the server certificate. Required unless a peer fingerprint is set",
+-        clientCa: "Client CA Certificate",
+-        clientCaPath: "Client CA Path",
+-        verifyClient: "Verify Client Certificate",
+-        verifyClientHint: "A server asks every client for a certificate unless this is None, and then needs the CA below",
+-        crlPath: "CRL Path",
+-        peerFingerprint: "Peer Fingerprint",
+-        peerFingerprintHint: "SHA256 of the peer certificate as 64 lowercase hex characters, no colons. Can be used instead of a certificate authority",
+-        serverName: "Expected Server Name",
+-        remoteCertificateTls: "Remote Certificate Usage",
+-        certificateProfile: "Certificate Profile",
+-        controlWrap: "Control Channel Wrapping",
+-        controlWrapKey: "Control Channel Key",
+-        controlWrapKeyHint: "An OpenVPN static key, not a certificate. Generate one here and give the same key to the other side",
+-        controlWrapKeyPath: "Control Channel Key Path",
+-      },
+-    },
+-    snell: {
+-      version: "Version",
+-      psk: "Pre-shared Key",
+-      userKey: "User Key",
+-      obfsMode: "Obfuscation",
+-      obfsHost: "Obfuscation Host",
+-      mode: "Mode",
+-      reuse: "Reuse Connection",
+-    },
+-    cloudflared: {
+-      token: "Tunnel Token",
+-      protocol: "Protocol",
+-      haConnections: "HA Connections",
+-      edgeIpVersion: "Edge IP Version",
+-      datagramVersion: "Datagram Version",
+-      gracePeriod: "Grace Period",
+-      region: "Region",
+-      postQuantum: "Post-Quantum",
+-    },
+-    bridge: {
+-      interface: "Interface",
+-      bridgeName: "Bridge Name",
+-      tableIndex: "iproute2 Table Index",
+-      ruleIndex: "iproute2 Rule Index",
+-    },
+-    api: {
+-      secret: "Secret",
+-      allowOrigin: "Allowed Origins",
+-      allowPrivateNetwork: "Allow Private Network",
+-      dashboard: "Dashboard",
+-      dashboardPath: "Dashboard Path",
+-      dashboardDownload: "Download Dashboard",
+-      dashboardUrl: "Dashboard Download URL",
+-    },
+-    oomKiller: {
+-      memoryLimit: "Memory Limit",
+-      safetyMargin: "Safety Margin",
+-      minInterval: "Min Interval",
+-      maxInterval: "Max Interval",
+-    },
+-    un: "Username",
+-    pw: "Password",
+-    direct: {
+-      overrideAddr: "Override Address",
+-      overridePort: "Override Port",
+-    },
+-    hy: {
+-      obfs: "Obfuscated Password",
+-      minPacketSize: "Min Packet Size",
+-      maxPacketSize: "Max Packet Size",
+-      auth: "Authentication Password",
+-      hyOptions: "Hysteria Options",
+-      hy2Options: "Hysteria2 Options",
+-      ignoreBw: "Ignore Client Bandwidth",
+-      realm: "Realm (NAT Traversal)",
+-      realmUrl: "Realm Server URL",
+-      realmId: "Realm ID",
+-      token: "Token",
+-      clientToken: "Client Token",
+-      stunServers: "STUN Servers",
+-      portMapping: "Port Mapping (UPnP / NAT-PMP)",
+-      timeout: "Timeout",
+-      lifetime: "Lifetime",
+-      maxRealms: "Max Realms",
+-    },
+-    shdwTls: {
+-      hs: "Handshake Server",
+-      addHS: "Add Handshake Server",
+-    },
+-    ssh: {
+-      passphrase: "Passphrase",
+-      hostKey: "Host Keys",
+-      algorithm: "Key Algorithms",
+-      clientVer: "Client Version",
+-      options: "SSH Options",
+-    },
+-    tor: {
+-      execPath: "Executable File Path",
+-      dataDir: "Data Directory",
+-      extArgs: "Extra Args",
+-    },
+-    tuic: {
+-      congControl: "Congestion Control",
+-      authTimeout: "Authentication Timeout",
+-      hb: "Heartbeat",
+-    },
+-    tun: {
+-      addr: "Addresses",
+-      ifName: "Interface Name",
+-      excludeMptcp: "Exclude MPTCP",
+-      fallbackRuleIndex: "iproute2 Fallback Rule Index",
+-      endpointIndependentNat: "Endpoint Independent NAT",
+-      routeAddr: "Route Addresses",
+-      routeExcludeAddr: "Route Exclude Addresses",
+-    },
+-    vless: {
+-      flow: "Flow",
+-      udpEnc: "UDP Packet Encoding",
+-    },
+-    vmess: {
+-      security: "Security",
+-      globalPadding: "Global Padding",
+-      authLen: "Encryptrd Length",
+-    },
+-    wg: {
+-      privKey: "Private Key",
+-      pubKey: "Peer Public Key",
+-      psk: "Pre-Shared Key",
+-      localIp: "Local IPs",
+-      worker: "Workers",
+-      ifName: "Interface Name",
+-      sysIf: "System Interface",
+-      options: "Wireguard Options",
+-      allowedIp: "Allowed IPs",
+-      peer: "Peer",
+-      peers: "Peers",
+-      server: "Server",
+-    },
+-    lb: {
+-      defaultOut: "Default Outbound",
+-      interruptConn: "Interrupt exist connections",
+-      testUrl: "Test URL",
+-      interval: "Interval",
+-      tolerance: "Tolerance",
+-      urlTestOptions: "URLTest Options"
+-    },
+-    ts: {
+-      options: "Tailscale Options",
+-      stateDir: "State Directory",
+-      authKey: "Authentication Key",
+-      relayServer: "Relay Server",
+-      relayServerPort: "Relay Server Port",
+-      relayEndpoints: "Relay Static Endpoints",
+-      systemInterface: "System Interface",
+-      sysIfName: "Interface Name",
+-      sysIfMtu: "Interface MTU",
+-      controlUrl: "Control URL",
+-      ephemeral: "Ephemeral Mode",
+-      hostname: "Hostname",
+-      acceptRoutes: "Accept Routes",
+-      exitNode: "Exit Node",
+-      allowLanAccess: "Allow LAN Access",
+-      advRoutes: "Advertise Routes",
+-      advExitNode: "Advertise Exit Node",
+-      udpTimeout: "UDP Timeout",
+-    },
+-    ocm: {
+-      credentialPath: "Credential Path",
+-      usagesPath: "Usages Path",
+-      users: "Users",
+-      userName: "Name",
+-      userToken: "Token",
+-    },
+-    ccm: {
+-      credentialPath: "Credential Path",
+-      usagesPath: "Usages Path",
+-      users: "Users",
+-      userName: "Name",
+-      userToken: "Token",
+-    },
+-    derp: {
+-      configPath: "Config Path",
+-      verifyClientEndpoint: "Verify Client Endpoint",
+-      verifyClientUrl: "Verify Client URL",
+-      meshWith: "Mesh With",
+-      meshPsk: "Mesh PSK",
+-      meshPskFile: "Mesh PSK File",
+-      stun: "STUN Server",
+-      options: "DERP Options",
+-    },
+-    anytls: {
+-      idleInterval: "Idle Session Check Interval",
+-      idleTimeout: "Idle Session Timeout",
+-      minIdle: "Minimum Idle Session",
+-      paddingDefault: "Default",
+-      paddingRandom: "Random",
+-      paddingCustom: "Custom",
+-    },
+-    naive: {
+-      insecureConcurrency: "Insecure Concurrency",
+-      quic: "QUIC",
+-      quicCongestion: "QUIC Congestion Control",
+-      udpOverTcp: "UDP over TCP",
+-    },
+-  },
+-  in: {
+-    addr: "Address",
+-    port: "Port",
+-    ssMethod: "Method",
+-    ssManageable: "Manageable",
+-    sSide: "Server Side",
+-    cSide: "Client Side",
+-    multiDomain: "Multi Domain",
+-    remark: "Remark",
+-    mdOption: "Multi Domain Options",
+-  },
+-  listen: {
+-    options: "Listen Options",
+-    tcpOptions: "TCP Options",
+-    udpOptions: "UDP Options",
+-    detour: "Detour",
+-    detourText: "Forward to inbound",
+-    disableTcpKeepAlive: "Disable TCP Keep Alive",
+-    tcpKeepAlive: "TCP Keep Alive",
+-    tcpKeepAliveInterval: "TCP Keep Alive Interval",
+-  },
+-  dial: {
+-    bindIf: "Bind to Network Interface",
+-    bindIp4: "Bind to IPv4",
+-    bindIp6: "Bind to IPv6",
+-    bindNoPort: "Bind Address No Port",
+-    reuseAddr: "Reuse Listener Address",
+-    connTimeout: "Connection Timeout",
+-    disableTcpKeepAlive: "Disable TCP Keep Alive",
+-    tcpKeepAlive: "TCP Keep Alive",
+-    tcpKeepAliveInterval: "TCP Keep Alive Interval",
+-    domainResolver: "Domain Resolver",
+-    options: "Dial Options",
+-    detourText: "Forward to outbound",
+-  },
+-  transport: {
+-    enable: "Enable Transport",
+-    host: "Host",
+-    hosts: "Hosts",
+-    path: "Path",
+-    httpMethod: "Request Method",
+-    idleTimeout: "Idle Timeout",
+-    pingTimeout: "Ping Timeout",
+-    grpcServiceName: "Service Name",
+-    grpcServiceNameSlash: "Contains \"/\": most clients (Xray, sing-box) will not connect. Use letters, digits, - _ .",
+-    grpcPws: "Permit Without Stream",
+-  },
+-  mux: {
+-    enable: "Enable Multiplex",
+-    maxConn: "Max Connections",
+-    minStr: "Min Streams",
+-    maxStr: "Max Streams",
+-    padding: "Only padding",
+-    enableBrutal: "Enable Brutal",
+-  },
+-  out: {
+-    addr: "Server Address",
+-    port: "Server Port",
+-    addUrlTest: "Add URLTest",
+-    delay: "Delay",
+-  },
+-  rule: {
+-    add: "Add Rule",
+-    simple: "Simple",
+-    logical: "Logical",
+-    mode: "Mode",
+-    invert: "Invert",
+-    ipVer: "IP Version",
+-    domain: "Domains",
+-    domainSufix: "Domain Suffixes",
+-    domainKw: "Domain Keywords",
+-    domainRgx: "Domain Regexes",
+-    ip: "IP CIDRs",
+-    privateIp: "Invalid IP Ranges",
+-    port: "Ports",
+-    portRange: "Port Ranges",
+-    srcCidr: "Source IP CIDRs",
+-    srcPrivateIp: "Invalid Source IPs",
+-    srcPort: "Source Ports",
+-    srcPortRange: "Source Port Ranges",
+-    ruleset: "Rulesets",
+-    rulesetMatchSrc: "Ruleset IPcidr Match Source",
+-    preferredBy: "Preferred By (Outbound)",
+-    interfaceAddr: "Interface Address",
+-    process: "Process",
+-    options: "Rule Options",
+-    domainRules: "Domain/IP",
+-    srcIpRules: "Source IP",
+-    srcPortRules: "Source Port",
+-    udpDisableDomainUnmapping: "UDP Disable Domain Unmapping",
+-    udpConnect: "UDP Connect",
+-    udpTimeout: "UDP Timeout",
+-    method: "Method",
+-    noDrop: "No Drop",
+-    sniffer: "Sniffer",
+-    timeout: "Timeout",
+-    strategy: "Strategy",
+-    etaHint: "Enter one item per line. Blank lines and duplicate entries will be skipped.",
+-    import: {
+-      title: "Mass import of rulesets",
+-      rulesTitle: "Importing rules",
+-      urlsHint: "One URL per line. The tag is determined from the file name without the extension.",
+-      fileHint: "Upload it .a txt file with URLs, one per line.",
+-      jsonHint: "Insert a JSON object with the rules and/or rule_set arrays. You can insert the entire \"route\" block: {'{'}...{'}'} or just its contents.",
+-      fileJsonHint: "Upload it .a json file with the route block.",
+-      urlHint: "Specify a direct link to the JSON file (for example, a raw GitHub link).",
+-      preview: "Preview",
+-      skipped: "already exist, shown in gray",
+-      conflict: "Conflicts detected",
+-      merge: "Merge - add imported rules (skip duplicate set tags)",
+-      replace: "Replace - delete existing rules and sets, and import them again",
+-      pasteUrls: "Insert URL",
+-      uploadTxt: "Upload .txt",
+-      uploadFile: "Upload a file",
+-      fromUrl: "By URL",
+-      selectTxt: "Choose .txt file",
+-      selectJson: "Choose .json file",
+-      parse: "Parse",
+-      conflictDesc: "The config already has {rules} of rules and {rulesets} of rule sets. Select an action:",
+-      finalOutbound: "Outbound by default (final)",
+-      applyFinal: "Apply as outbound by default",
+-      errNoArrays: 'No "rules" or "rule_set" arrays found.',
+-      errJsonParse: "JSON parse error: {message}",
+-      errNoArraysFetched: 'No "rules" or "rule_set" found in fetched JSON.',
+-      errFetch: "Fetch error: {message}",
+-      errNoFile: "No file selected.",
+-      errNoArraysInFile: 'No "rules" or "rule_set" found in the file.',
+-    },
+-  },
+-  ruleset: {
+-    add: "Add Ruleset",
+-    preset: "Preset Rulesets",
+-    routeTo: "Route to Outbound",
+-    format: "Data Format",
+-    interval: "Update Intervals",
+-    remote: "Remote",
+-    local: "Local",
+-  },
+-  dns: {
+-    add: "Add Dns Server",
+-    title: "Dns Servers",
+-    final: "Final",
+-    server: "Server",
+-    firstServer: "First Server",
+-    cacheCapacity: "Cache Capacity",
+-    disableCache: "Disable Cache",
+-    disableExpire: "Disable Expire",
+-    reverseMapping: "Reverse Mapping",
+-    domainStrategy: "Domain Strategy",
+-    local: {
+-      preferGo: "Prefer Go",
+-    },
+-    rule: {
+-      add: "Add Dns Rule",
+-      title: "Dns Rules",
+-      inet4Range: "IPv4 Range",
+-      inet6Range: "IPv6 Range",
+-      acceptDefault: "Accept Default Resolvers",
+-      action: {
+-        title: "Action",
+-        route: "Route",
+-        routeOptions: "Route Options",
+-        reject: "Reject",
+-        predefined: "Predefined",
+-        rewriteTtl: "Rewrite TTL",
+-        clientSubnet: "Client Subnet",
+-        rcode: "Response Code",
+-        rcodes: {
+-          noError: "Ok",
+-          formerr: "Bad request",
+-          servFail: "Server failure",
+-          nxDomain: "Not found",
+-          refused: "Refused",
+-          notImp: "Not Implemented",
+-        },
+-        answer: "Answers",
+-        ns: "Nameservers",
+-        extra: "Extra",
+-      },
+-    }
+-  },
+-  basic: {
+-    httpClient: {
+-      title: "HTTP Client",
+-      none: "No HTTP client defined",
+-      version: "HTTP Version",
+-      engine: "Engine",
+-      noFallback: "Disable Version Fallback",
+-    },
+-    log: {
+-      title: "Logs",
+-      level: "Level",
+-      output: "Output",
+-      timestamp: "Enable Timestamp",
+-    },
+-    routing: {
+-      title: "Routing",
+-      defaultOut: "Default Outbound",
+-      defaultIf: "Default NIC",
+-      defaultRm: "Default Routing Mark",
+-      defaultDns: "Default DNS Resolver",
+-      autoBind: "Auto Bind NIC",
+-    },
+-    exp: {
+-      storeFakeIp: "Store Fake IP",
+-      extController: "External Controller",
+-      extUi: "External UI",
+-      extUiDownloadUrl: "UI Download URL",
+-      extUiDownloadDetour: "UI Download detour",
+-      secret: "Secret",
+-      defaultMode: "Default Mode",
+-      allowOrigin: "Allow Origin",
+-      allowPrivate: "Allow Private Network",
+-      gcPercent: "GC Percent",
+-    },
+-  },
+-  quic: {
+-    idleTimeout: "Idle Timeout",
+-    keepAlive: "Keep Alive Period",
+-    maxStreams: "Max Concurrent Streams",
+-    streamWindow: "Stream Receive Window",
+-    connectionWindow: "Connection Receive Window",
+-    initialPacketSize: "Initial Packet Size",
+-    disableMtuDiscovery: "Disable Path MTU Discovery",
+-  },
+-  tls: {
+-    clientCa: "Client CA Certificates",
+-    clientCert: "Client Certificate",
+-    clientKey: "Client Key",
+-    clientPin: "Client Public Key SHA256",
+-    mutual: "Mutual TLS",
+-    clientAuth: "Client Authentication",
+-    clientCaPath: "Client CA Paths",
+-    clientCertPath: "Client Certificate Path",
+-    clientKeyPath: "Client Key Path",
+-    enable: "Enable TLS",
+-    usePath: "Use Path",
+-    useText: "Use Text",
+-    certPath: "Certificate File Path",
+-    keyPath: "Key File Path",
+-    cert: "Certificate",
+-    key: "Key",
+-    options: "TLS Options",
+-    minVer: "Minimum Version",
+-    maxVer: "Maximum Version",
+-    cs: "Cipher suits",
+-    privKey: "Private Key",
+-    pubKey: "Public Key",
+-    disableSni: "Disable SNI",
+-    insecure: "Allow Insecure",
+-    fragment: "Fragment",
+-    fragmentDelay: "Fragment Fallback Delay",
+-    recordFragment: "Multiple records Fragmentation",
+-    store: "Root Store",
+-    ktls: "Kernel TLS",
+-    kernelTx: "TX",
+-    kernelRx: "RX",
+-    queryServerName: "ECH Query Server Name",
+-    echPublicName: "ECH Public Name",
+-    echPublicNameAbout: "The public name is the decoy SNI that clients send in the clear, while the real server name travels encrypted inside ECH. Use a name that blends in, not your own domain, or ECH hides nothing. The key itself is always random; this name is embedded in the generated config.",
+-    echQueryAbout: "ECH Query Server Name applies only when the config is empty: the client then looks the config up in that domain's DNS (HTTPS record). A key generated here fills the config in, so the query name then has no effect.",
+-    echQueryDisabled: "Not used while a config is set below. Clear the config to look it up in DNS instead.",
+-    handshakeTimeout: "Handshake Timeout",
+-    spoof: "SNI Spoof",
+-    spoofMethod: "Spoof Method",
+-    provider: {
+-      title: "Certificate Provider",
+-      none: "No certificate provider defined",
+-      endpoint: "Control Endpoint",
+-      endpointHint: "Leave empty to use the Tailscale endpoint of this node",
+-      apiToken: "API Token",
+-      originCaKey: "Origin CA Key",
+-      requestType: "Request Type",
+-      validity: "Requested Validity (days)",
+-    },
+-    acme: {
+-      options: "ACME Options",
+-      dataDir: "Data Directory",
+-      defaultDomain: "Default Domain",
+-      disableChallenges: "Disable Challenges",
+-      httpChallenge: "Disable HTTP Challenge",
+-      tlsChallenge: "Disable TLS Challenge",
+-      altPorts: "Alternative Ports",
+-      altHport: "Alternative HTTP Port",
+-      altTport: "Alternative TLS Port",
+-      caProvider: "CA Provider",
+-      customCa: "Custom CA Provider",
+-      extAcc: "External Account",
+-      dns01: "DNS01 Challenge",
+-      dns01Provider: "DNS01 Challenge Provider",
+-      dns01Params: {
+-        api_token: "API Token",
+-        zone_token: "Zone Token",
+-        access_key_id: "Access Key ID",
+-        access_key_secret: "Access Key Secret",
+-        region_id: "Region ID",
+-        security_token: "Security Token",
+-        username: "Username",
+-        password: "Password",
+-        subdomain: "Subdomain",
+-        server_url: "Server URL",
+-      },
+-    },
+-  },
+-  sessions: {
+-    title: "Live Connections",
+-    source: "Source",
+-    destination: "Destination",
+-    duration: "Duration",
+-    closeAll: "Disconnect",
+-    empty: "No live connection",
+-  },
+-  stats: {
+-    upload: "Upload",
+-    download: "Download",
+-    volume: "Volume",
+-    usage: "Usage",
+-    enable: "Enable Statistics",
+-    graphTitle: "Traffic Chart",
+-    autoRefresh: "Auto Refresh",
+-    from: "From",
+-    to: "To",
+-    B: "B",
+-    KB: "KB",
+-    MB: "MB",
+-    GB: "GB",
+-    TB: "TB",
+-    PB: "PB",
+-    p: "p",
+-    Kp: "Kp",
+-    Mp: "Mp",
+-    Gp: "Gp",
+-    Mbps: "Mbps",
+-  },
+-  date: {
+-    expiry: "Expiry",
+-    expired: "Expired",
+-    created: "Created",
+-    lastOnline: "Last online",
+-    d: "d",
+-    h: "h",
+-    m: "m",
+-    s: "s",
+-    ms: "ms",
+-  },
+-}
+diff --git a/src/locales/fa.ts b/src/locales/fa.ts
+deleted file mode 100644
+index 4c58c74..0000000
+--- a/src/locales/fa.ts
++++ /dev/null
+@@ -1,875 +0,0 @@
+-export default {
+-  success: "موفق",
+-  failed: "خطا",
+-  enable: "فعال",
+-  disable: "غیرفعال",
+-  none: "هیچ",
+-  all: "همه",
+-  loading: "در حال بارگذاری...",
+-  confirm: "آیا مطمئن هستید ؟",
+-  yes: "بله",
+-  no: "خیر",
+-  unlimited: "نامحدود",
+-  type: "مدل",
+-  protocol: "پروتکل",
+-  submit: "تایید",
+-  reset: "ریست",
+-  now: "اکنون",
+-  network: "شبکه",
+-  copyToClipboard: "کپی در حافظه",
+-  docs: "مستندات",
+-  donate: "از این پروژه حمایت کنید ❤️",
+-  noData: "بدون داده!",
+-  invalidLogin: "ورود نامعتبر!",
+-  online: "آنلاین",
+-  version: "نسخه",
+-  email: "ایمیل",
+-  commaSeparated: "(جداشده با کاما)",
+-  count: "تعداد",
+-  template: "الگو",
+-  editor: "ویرایشگر",
+-  error: {
+-    dplData: "داده تکراری",
+-    core: "خطا در سینگ‌باکس",
+-    invalidData: "داده نامعتبر",
+-  },
+-  update: {
+-    available: "نسخه جدید v{version}",
+-    hint: "نسخه نصب‌شده: v{current}",
+-    title: "به‌روزرسانی S-UI",
+-    notes: "یادداشت‌های انتشار",
+-    now: "به‌روزرسانی",
+-    confirm: "نسخه جدید دانلود و نصب شود و پنل ریستارت شود؟ اتصال کاربران چند ثانیه قطع می‌شود.",
+-    systemdHint: "نسخه جدید از GitHub دانلود، با چک‌سام منتشرشده بررسی و نصب می‌شود. سپس پنل با نسخه جدید ریستارت می‌شود.",
+-    restarting: "در حال نصب و ریستارت پنل. پس از بالا آمدن، این صفحه دوباره بارگذاری می‌شود.",
+-    timeout: "پنل بالا نیامد. روی سرور بررسی کنید: systemctl status s-ui",
+-    dockerHint: "این پنل روی داکر اجرا می‌شود و نمی‌تواند ایمیج خود را عوض کند. از روی هاست ایمیج جدید را بگیرید و کانتینر را دوباره بسازید:",
+-    manualHint: "این نصب از داخل پنل قابل به‌روزرسانی نیست. این دستور را روی سرور اجرا کنید:",
+-  },
+-  theme: {
+-    light: "روشن",
+-    dark: "تیره",
+-    system: "سیستم",
+-  },
+-  pages: {
+-    login: "ورود",
+-    home: "خانه",
+-    inbounds: "ورودی‌ها",
+-    outbounds: "خروجی‌ها",
+-    endpoints: "درگاه‌ها",
+-    services: "خدمات",
+-    clients: "کاربران",
+-    rules: "قوانین",
+-    tls: "رمزنگاری‌ها",
+-    basics: "ترازها",
+-    dns: "DNS",
+-    admins: "ادمین‌ها",
+-    settings: "پیکربندی",
+-  },
+-  main: {
+-    tiles: "کاشی‌ها",
+-    gauges: "سنجش‌ها",
+-    charts: "نمودارها",
+-    infos: "داده‌ها",
+-    gauge: {
+-      cpu: "سنجش پردازنده",
+-      mem: "سنجش حافظه",
+-      dsk: "سنجش دیسک",
+-      swp: "سنجش Swap",
+-    },
+-    chart: {
+-      cpu: "نمودار پردازنده",
+-      mem: "نمودار حافظه",
+-      net: "ترافیک شبکه",
+-      pnet: "بسته‌های شبکه",
+-      dio: "نمودار دیسک",
+-    },
+-    info: {
+-      sys: "داده‌های سیستم",
+-      sbd: "داده‌های سینگ‌باکس",
+-      host: "نام",
+-      cpu: "پردازنده",
+-      core: "هسته",
+-      uptime: "مدت‌",
+-      startupTime: "زمان راه‌اندازی",
+-      threads: "نخ‌ها",
+-      memory: "حافظه",
+-      running: "اجرا"
+-    },
+-    backup: {
+-      title: "پشتیبان‌گیری و بازیابی",
+-      backup: "دریافت پشتیبان",
+-      restore: "بازیابی پشتیبان",
+-      exclStats: "بدون گراف‌ها",
+-      exclChanges: "بدون تغییرات",
+-      sbConfig: "دریافت پیکربندی سینگ‌باکس",
+-      uploading: "در حال آپلود و بررسی بک‌آپ…",
+-      restarting: "بک‌آپ بازیابی شد. منتظر ری‌استارت پنل…",
+-      restored: "پنل دوباره در دسترس است. با یک حساب ادمین از بک‌آپ وارد شوید.",
+-      tlsCleared: "فایل‌های گواهی بک‌آپ روی این سرور قابل بارگذاری نیستند، بنابراین HTTPS برای این موارد خاموش شد: {servers}. مسیرهای گواهی جدید را در تنظیمات وارد کنید.",
+-      moved: "تنظیمات بک‌آپ آدرس پنل را به {url} تغییر می‌دهد",
+-      openPanel: "باز کردن پنل",
+-      notBack: "پنل در یک دقیقه بالا نیامد. لاگ سرویس را با دستور s-ui log بررسی کنید.",
+-    },
+-    stats: {
+-      title: "آمار و تعداد",
+-      totalUsage: "مجموع مصرف",
+-    },
+-  },
+-  objects: {
+-    inbound: "ورودی‌",
+-    client: "کاربر",
+-    outbound: "خروجی‌",
+-    endpoint: "درگاه",
+-    config: "پیکربندی",
+-    rule: "قانون",
+-    ruleset: "مجموعه",
+-    service: "خدمت",
+-    dnsserver: "سرور DNS",
+-    dnsrule: "قانون DNS",
+-    user: "کاربر",
+-    tag: "برچسب",
+-    listen: "گوش‌دادن",
+-    dial: "تماس",
+-    tls: "رمزنگاری",
+-    multiplex: "تسهیم",
+-    transport: "انتقال",
+-    headers: "سربرگ‌ها",
+-    key: "نام",
+-    value: "مقدار",
+-  },
+-  actions: {
+-    action: "فرمان",
+-    add: "ایجاد",
+-    addbulk: "ایجاد انبوه",
+-    editbulk: "ویرایش انبوه",
+-    delbulk: "حذف انبوه",
+-    resetTraffic: "ریست همه ترافیک‌ها",
+-    new: "جدید",
+-    edit: "ویرایش",
+-    del: "حذف",
+-    clone: "شبیه‌سازی",
+-    test: "تست",
+-    testAll: "تست همه",
+-    save: "ذخیره",
+-    update: "بروزرسانی",
+-    submit: "ارسال",
+-    set: "تنظیم",
+-    generate: "تولید",
+-    disable: "غیرفعال",
+-    close: "بستن",
+-    apply: "اعمال",
+-    restartApp: "ریستارت پنل",
+-    stopCore: "توقف هسته",
+-    startCore: "اجرای هسته",
+-    restartSb: "ریستارت سینگ‌باکس",
+-    closeSessions: "قطع اتصال کاربر",
+-    moveUp: "انتقال به بالا",
+-    moveDown: "انتقال به پایین",
+-  },
+-  urlTest: {
+-    custom: "آدرس تست دلخواه",
+-    url: "آدرس تست",
+-    invalid: "باید یک آدرس http(s) باشد",
+-  },
+-  login: {
+-    title: "ورود",
+-    username: "نام کاربری",
+-    unRules: "نام کاربری نمی‌تواند خالی باشد",
+-    password: "کلمه عبور",
+-    pwRules: "کلمه عبور نمی‌تواند خالی باشد",
+-  },
+-  a11y: {
+-    menu: "منو",
+-    language: "زبان",
+-    theme: "پوسته",
+-    filter: "فیلتر",
+-    tools: "ابزارها",
+-    download: "دانلود",
+-    qrCode: "کد QR",
+-  },
+-  menu: {
+-    logout: "خروج",
+-  },
+-  admin: {
+-    changeCred: "ویرایش داده‌ها",
+-    oldPass: "رمز کنونی",
+-    newUname: "نام کاربری جدید",
+-    newPass: "رمز جدید",
+-    lastLogin: "آخرین ورود",
+-    date: "تاریخ",
+-    time: "ساعت",
+-    changes: "تغییرات",
+-    actor: "مجری",
+-    key: "کلید",
+-    action: "عمل",
+-    api: {
+-      title: "توکن‌های API",
+-      msg: "لطفا توکن زیر را کپی کنید و در یک مکان امن نگهدارید. این توکن دیگر نمایش داده نخواهد شد.",
+-      token: "توکن",
+-    },
+-  },
+-  setting: {
+-    maintenance: "حالت تعمیر",
+-    maintenanceOnHint: "هسته متوقف است: تا وقتی دوباره اجرا نشود، کلاینت‌ها نمی‌توانند وصل شوند",
+-    maintenanceConfirm: "هسته متوقف شود؟ همه‌ی کلاینت‌ها قطع می‌شوند و تا اجرای دوباره نمی‌توانند وصل شوند.",
+-    maintenanceOn: "هسته متوقف شد",
+-    maintenanceOff: "هسته اجرا شد",
+-    interface: "نما",
+-    sub: "سابسکریپشن",
+-    addr: "آدرس",
+-    port: "پورت",
+-    webPath: "مسیر پایه",
+-    domain: "دامنه",
+-    sslKey: "مسیر فایل کلید",
+-    sslCert: "مسیر فایل گواهی",
+-    webUri: "آدرس نهایی پنل",
+-    sessionAge: "بیشینه زمان لاگین ماندن",
+-    trafficAge: "بیشینه زمان ذخیره ترافیک",
+-    statsBucketSeconds: "بازهٔ نمونه‌برداری ترافیک",
+-    statsBucketSecondsHint: "نمونه‌های ترافیک در باکت‌هایی به این اندازه (ثانیه) ذخیره می‌شوند؛ بزرگ‌تر = ردیف کمتر، دقت نمودار کمتر",
+-    timeLoc: "منطقه زمانی",
+-    globalReset: "ریست کل ترافیک (cron)",
+-    globalResetHint: "زمان‌بندی cron؛ خالی = غیرفعال",
+-    subEncode: "رمزگذاری",
+-    subInfo: "نمایش اطلاعات کاربر",
+-    subRemarkPrefix: "نام مستعار کاربر در نام نودها",
+-    path: "مسیر پیشفرض",
+-    update: "زمان بروزرسانی خودکار",
+-    subUri: "آدرس نهایی سابسکریپشن",
+-    subCustomHeaders: "هدرهای سفارشی HTTP",
+-    subCustomHeadersHint: "هدرهای اضافه برای همهٔ سابسکریپشن‌ها، هر خط یک «Name: value»؛ خطوطی که با # شروع شوند نادیده گرفته می‌شوند",
+-    jsonSub: "سابسکریپشن JSON",
+-    toProxy: "هدایت به پروکسی",
+-    defaultRules: "قوانین پیش‌فرض",
+-    toDirect: "هدایت مستقیم",
+-    routeFinal: "خروجی نهایی",
+-    toBlock: "بستن مسیر",
+-    timestamp: "نمایش زمان",
+-    globalDns: "DNS کلی",
+-    directDns: "DNS مستقیم",
+-    toDirectDns: "هدایت به DNS مستقیم",
+-    jsonSubOptions: "گزینه‌های دیگر",
+-    excludePkg: "نرم‌افزارهای استثنا",
+-    clashSub: "سابسکریپشن CLASH",
+-    mixedPort: "ورودی Mixed",
+-    tun: "ورودی TUN",
+-    clashNoDefGrp: "غیرفعال‌سازی گروه‌های پیش‌فرض",
+-    clashSprtAll: "پشتیبانی از 'all'",
+-    clashUdp: "فعال‌سازی پیش‌فرض UDP",
+-  },
+-  client: {
+-    name: "نام",
+-    desc: "شرح",
+-    group: "گروه",
+-    remark: "نام نمایشی",
+-    inboundTags: "برچسب‌های ورودی",
+-    basics: "پایه",
+-    config: "تنظیم",
+-    links: "لینک‌ها",
+-    external: "لینک‌ خارجی",
+-    sub: "سابسکریپشن خارجی",
+-    delayStart: "تأخیر شروع",
+-    autoReset: "بازنشانی خودکار",
+-    resetDays: "روزهای بازنشانی",
+-    nextReset: "بازنشانی بعدی",
+-  },
+-  bulk: {
+-    order: "ترتیب",
+-    random: "تصادفی",
+-    changeLimits: "تغییر محدودیت‌ها",
+-    addInbounds: "افزودن اینباندها",
+-    removeInbounds: "حذف اینباندها",
+-    addDays: "افزودن روز",
+-    addVolume: "افزودن حجم",
+-  },
+-  types: {
+-    openconnect: {
+-      server: "سرور",
+-      flavor: "نوع سرور",
+-      interfaceName: "نام رابط",
+-      authGroup: "گروه احراز هویت",
+-      cookie: "کوکی",
+-      udpTimeout: "تایم‌اوت UDP",
+-      system: "رابط سیستمی",
+-      noUdp: "غیرفعال کردن UDP (DTLS)",
+-      ipv6Disabled: "غیرفعال کردن IPv6",
+-      options: "گزینه‌های OpenConnect",
+-      tls: {
+-        ca: "مرجع صدور گواهی (CA)",
+-        caPath: "مسیر مرجع صدور گواهی (CA)",
+-        caHint: "مرجع اعتماد برای گواهی سرور. خالی بگذارید تا از گواهی‌های سیستم استفاده شود",
+-        serverName: "نام سرور مورد انتظار",
+-        clientKeyPassword: "رمز کلید کلاینت",
+-        peerFingerprintHint: "SHA256 گواهی سرور، به صورت هگز کوچک",
+-        systemTrustDisabled: "نادیده گرفتن گواهی‌های سیستم",
+-      },
+-    },
+-    openvpn: {
+-      peerAddress: "آدرس همتا",
+-      peerAddressIpv6: "آدرس همتا (IPv6)",
+-      server: "سرور",
+-      serverPort: "پورت سرور",
+-      mode: "حالت",
+-      interfaceName: "نام رابط",
+-      maxClients: "حداکثر کلاینت",
+-      address: "آدرس‌ها",
+-      staticKeyPath: "مسیر کلید ثابت",
+-      keyDirection: "جهت کلید",
+-      cipher: "رمز",
+-      auth: "الگوریتم احراز",
+-      system: "رابط سیستمی",
+-      duplicateCn: "اجازه CN تکراری",
+-      dataCiphers: "رمزهای داده",
+-      dataCiphersFallback: "رمز داده جایگزین",
+-      options: "گزینه‌های OpenVPN",
+-      credentials: "اطلاعات ورود",
+-      tls: {
+-        ca: "مرجع صدور گواهی (CA)",
+-        caPath: "مسیر مرجع صدور گواهی (CA)",
+-        caHint: "مرجعی که گواهی سرور را امضا کرده است. مگر اینکه اثر انگشت همتا تنظیم شود، الزامی است",
+-        clientCa: "گواهی CA کلاینت‌ها",
+-        clientCaPath: "مسیر CA کلاینت‌ها",
+-        verifyClient: "بررسی گواهی کلاینت",
+-        verifyClientHint: "سرور تا وقتی این گزینه None نباشد از هر کلاینت گواهی می‌خواهد و در آن صورت به CA زیر نیاز دارد",
+-        crlPath: "مسیر CRL",
+-        peerFingerprint: "اثر انگشت همتا",
+-        peerFingerprintHint: "SHA256 گواهی همتا به صورت ۶۴ کاراکتر هگز کوچک و بدون دو‌نقطه. می‌تواند جایگزین CA شود",
+-        serverName: "نام سرور مورد انتظار",
+-        remoteCertificateTls: "کاربرد گواهی همتا",
+-        certificateProfile: "پروفایل گواهی",
+-        controlWrap: "پوشش کانال کنترل",
+-        controlWrapKey: "کلید کانال کنترل",
+-        controlWrapKeyHint: "یک static key از نوع OpenVPN است، نه گواهی. اینجا بسازید و همان کلید را به سمت مقابل بدهید",
+-        controlWrapKeyPath: "مسیر کلید کانال کنترل",
+-      },
+-    },
+-    snell: {
+-      version: "نسخه",
+-      psk: "کلید مشترک",
+-      userKey: "کلید کاربر",
+-      obfsMode: "مبهم‌سازی",
+-      obfsHost: "هاست مبهم‌سازی",
+-      mode: "حالت",
+-      reuse: "استفاده مجدد از اتصال",
+-    },
+-    cloudflared: {
+-      token: "توکن تونل",
+-      protocol: "پروتکل",
+-      haConnections: "اتصالات HA",
+-      edgeIpVersion: "نسخه IP لبه",
+-      datagramVersion: "نسخه دیتاگرام",
+-      gracePeriod: "مهلت خاتمه",
+-      region: "منطقه",
+-      postQuantum: "پساکوانتومی",
+-    },
+-    bridge: {
+-      interface: "رابط شبکه",
+-      bridgeName: "نام Bridge",
+-      tableIndex: "ایندکس جدول iproute2",
+-      ruleIndex: "ایندکس قانون iproute2",
+-    },
+-    api: {
+-      secret: "کلید مخفی",
+-      allowOrigin: "مبداهای مجاز",
+-      allowPrivateNetwork: "اجازه شبکه خصوصی",
+-      dashboard: "داشبورد",
+-      dashboardPath: "مسیر داشبورد",
+-      dashboardDownload: "دانلود داشبورد",
+-      dashboardUrl: "نشانی دانلود داشبورد",
+-    },
+-    oomKiller: {
+-      memoryLimit: "محدودیت حافظه",
+-      safetyMargin: "حاشیه امن",
+-      minInterval: "حداقل بازه",
+-      maxInterval: "حداکثر بازه",
+-    },
+-    un: "نام کاربری",
+-    pw: "رمز",
+-    direct: {
+-      overrideAddr: "جایگزین آدرس",
+-      overridePort: "جایگزین پورت",
+-    },
+-    hy: {
+-      obfs: "رمز مبهم کننده",
+-      minPacketSize: "حداقل اندازهٔ بسته",
+-      maxPacketSize: "حداکثر اندازهٔ بسته",
+-      auth: "رمز احراز هویت",
+-      hyOptions: "گزینه‌های Hysteria",
+-      hy2Options: "گزینه‌های Hysteria2",
+-      ignoreBw: "نادیده‌گرفتن پهنای‌باند کاربر",
+-      realm: "Realm (عبور از NAT)",
+-      realmUrl: "آدرس سرور Realm",
+-      realmId: "شناسه Realm",
+-      token: "توکن",
+-      clientToken: "توکن کاربر",
+-      stunServers: "سرورهای STUN",
+-      portMapping: "نگاشت پورت (UPnP / NAT-PMP)",
+-      timeout: "مهلت",
+-      lifetime: "مدت اعتبار",
+-      maxRealms: "حداکثر Realm",
+-    },
+-    shdwTls: {
+-      hs: "سرور دست‌تکانی",
+-      addHS: "افزودن سرور دست‌تکانی",
+-    },
+-    ssh: {
+-      passphrase: "عبارت عبور",
+-      hostKey: "کلیدهای هاست‌ها",
+-      algorithm: "الگوریتم‌ها",
+-      clientVer: "نسخه کلاینت",
+-      options: "گزینه‌های SSH",
+-    },
+-    tor: {
+-      execPath: "مسیر فایل اجرایی",
+-      dataDir: "پوشه داده‌ها",
+-      extArgs: "آرگومان‌های اضافی",
+-    },
+-    tuic: {
+-      congControl: "کنترل ازدحام",
+-      authTimeout: "مهلت احراز هویت",
+-      hb: "ضربان قلب",
+-    },
+-    tun: {
+-      addr: "آدرس‌ها",
+-      ifName: "نام اینترفیس",
+-      excludeMptcp: "حذف MPTCP",
+-      fallbackRuleIndex: "شاخص قوانین fallback در iproute2",
+-      endpointIndependentNat: "NAT مستقل از endpoint",
+-      routeAddr: "آدرس‌های مسیریابی",
+-      routeExcludeAddr: "آدرس‌های مستثنی از مسیریابی",
+-    },
+-    vless: {
+-      flow: "جریان",
+-      udpEnc: "کدگذاری بسته UDP",
+-    },
+-    vmess: {
+-      security: "امنیت",
+-      globalPadding: "لایه بندی کلی",
+-      authLen: "رمزگذاری اندازه بسته",
+-    },
+-    wg: {
+-      privKey: "کلید خصوصی",
+-      pubKey: "کلید عمومی همتا",
+-      psk: "کلید مشترک",
+-      localIp: "آدرس‌های محلی",
+-      worker: "عملگرها",
+-      ifName: "نام اینترفیس",
+-      sysIf: "استفاده از اینترفیس سیستم",
+-      options: "گزینه‌های Wireguard",
+-      allowedIp: "آدرس‌های مجاز",
+-      peer: "همتا",
+-      peers: "همتاها",
+-      server: "سرور",
+-    },
+-    lb: {
+-      defaultOut: "خروجی پیش‌فرض",
+-      interruptConn: "قطع ارتباط موجود",
+-      testUrl: "URL تست",
+-      interval: "فاصله زمانی",
+-      tolerance: "تحمل",
+-      urlTestOptions: "گزینه‌های URLTest"
+-    },
+-    ts: {
+-      options: "گزینه‌های Tailscale",
+-      stateDir: "مسیر پوشه وضعیت",
+-      authKey: "کلید احراز هویت",
+-      relayServer: "سرور رله",
+-      relayServerPort: "پورت سرور رله",
+-      relayEndpoints: "نقاط انتهایی ثابت رله",
+-      systemInterface: "رابط سیستمی",
+-      sysIfName: "نام رابط",
+-      sysIfMtu: "MTU رابط",
+-      controlUrl: "درگاه کنترل",
+-      ephemeral: "حالت موقتی",
+-      hostname: "نام هاست",
+-      acceptRoutes: "پذیرش مسیرها",
+-      exitNode: "درگاه خروج",
+-      allowLanAccess: "دسترسی به LAN",
+-      advRoutes: "تبلیغ مسیرها",
+-      advExitNode: "تبلیغ درگاه خروج",
+-      udpTimeout: "مهلت UDP",
+-    },
+-    ocm: {
+-      credentialPath: "مسیر اعتبارنامه",
+-      usagesPath: "مسیر آمار استفاده",
+-      users: "کاربران",
+-      userName: "نام",
+-      userToken: "توکن",
+-    },
+-    ccm: {
+-      credentialPath: "مسیر اعتبارنامه",
+-      usagesPath: "مسیر آمار استفاده",
+-      users: "کاربران",
+-      userName: "نام",
+-      userToken: "توکن",
+-    },
+-    derp: {
+-      configPath: "مسیر پیکربندی",
+-      verifyClientEndpoint: "درگاه تایید کلاینت",
+-      verifyClientUrl: "URL تایید کلاینت",
+-      meshWith: "شبکه مش",
+-      meshPsk: "کلید پیش‌اشتراک‌گذاری",
+-      meshPskFile: "فایل کلید پیش‌اشتراک‌گذاری",
+-      stun: "سرور STUN",
+-      options: "گزینه‌های DERP",
+-    },
+-    naive: {
+-      insecureConcurrency: "همزمانی ناامن",
+-      quic: "QUIC",
+-      quicCongestion: "کنترل تراکم QUIC",
+-      udpOverTcp: "UDP روی TCP",
+-    },
+-    anytls: {
+-      idleInterval: "فاصله بررسی جلسه غیرفعال",
+-      idleTimeout: "زمان پایان جلسه غیرفعال",
+-      minIdle: "حداقل جلسات غیرفعال",
+-      paddingDefault: "پیش‌فرض",
+-      paddingRandom: "تصادفی",
+-      paddingCustom: "سفارشی",
+-    },
+-  },
+-  in: {
+-    addr: "آدرس",
+-    port: "پورت",
+-    ssMethod: "روش",
+-    ssManageable: "قابل مدیریت",
+-    sSide: "سمت سرور",
+-    cSide: "سمت کاربر",
+-    multiDomain: "دامنه چندگانه",
+-    remark: "شرح",
+-    mdOption: "گزینه‌های دامنه چندگانه",
+-  },
+-  listen: {
+-    options: "گزینه‌های گوش‌دادن",
+-    tcpOptions: "گزینه‌های TCP",
+-    udpOptions: "گزینه‌های UDP",
+-    detour: "انحراف مسیر",
+-    detourText: "ارسال به ورودی دیگر",
+-    disableTcpKeepAlive: "غیرفعال‌سازی TCP Keep Alive",
+-    tcpKeepAlive: "TCP Keep Alive",
+-    tcpKeepAliveInterval: "فاصله TCP Keep Alive",
+-  },
+-  dial: {
+-    bindIf: "اتصال به کارت شبکه",
+-    bindIp4: "اتصال به IPv4",
+-    bindIp6: "اتصال به IPv6",
+-    bindNoPort: "اتصال آدرس بدون پورت",
+-    reuseAddr: "استفاده مجدد از آدرس",
+-    connTimeout: "مهلت ارتباط",
+-    disableTcpKeepAlive: "غیرفعال‌سازی TCP Keep Alive",
+-    tcpKeepAlive: "TCP Keep Alive",
+-    tcpKeepAliveInterval: "فاصله TCP Keep Alive",
+-    domainResolver: "حل‌کننده دامنه",
+-    options: "گزینه‌های تماس",
+-    detourText: "ارسال به خروجی دیگر",
+-  },
+-  transport: {
+-    enable: "فعال‌سازی انتقال",
+-    host: "دامنه",
+-    hosts: "دامنه‌ها",
+-    path: "مسیر",
+-    httpMethod: "متد درخواست",
+-    idleTimeout: "مهلت بیکاری",
+-    pingTimeout: "مهلت پینگ",
+-    grpcServiceName: "نام سرویس",
+-    grpcServiceNameSlash: "شامل «/» است: بیشتر کلاینت‌ها (Xray و sing-box) وصل نمی‌شوند. فقط از حروف، اعداد و - _ . استفاده کنید",
+-    grpcPws: "حفظ ارتباط بدون دیتا",
+-  },
+-  mux: {
+-    enable: "فعال‌سازی تسهیم",
+-    maxConn: "بیشینه ارتباطات",
+-    minStr: "کمینه استریم",
+-    maxStr: "بیشینه استریم",
+-    padding: "فقط با پدینگ",
+-    enableBrutal: "فعال‌سازی شدت",
+-  },
+-  out: {
+-    addr: "آدرس سرور",
+-    port: "پورت سرور",
+-    addUrlTest: "افزودن URLTest",
+-    delay: "تأخیر"
+-  },
+-  rule: {
+-    add: "ایجاد قانون",
+-    simple: "ساده",
+-    logical: "منطقی",
+-    mode: "حالت",
+-    invert: "برعکس",
+-    ipVer: "نسخه IP",
+-    domain: "دامنه‌ها",
+-    domainSufix: "پسوند‌های دامنه",
+-    domainKw: "کلمات کلیدی دامنه",
+-    domainRgx: "رجکس دامنه",
+-    ip: "محدوده‌های IP",
+-    privateIp: "آدرس های IP نامعتبر",
+-    port: "پورت‌ها",
+-    portRange: "محدوده‌های پورت",
+-    srcCidr: "محدوده‌های آدرس IP مبدا",
+-    srcPrivateIp: "آدرس‌های IP مبدا نامعتبر",
+-    srcPort: "پورت‌های مبدا",
+-    srcPortRange: "محدوده پورتهای منبع",
+-    ruleset: "مجموعه‌ها",
+-    rulesetMatchSrc: "تطابق آدرس‌های مبدا با مجموعه قوانین",
+-    preferredBy: "ترجیح داده شده توسط",
+-    interfaceAddr: "آدرس رابط شبکه",
+-    process: "پروسه",
+-    options: "گزینه‌های قوانین",
+-    domainRules: "دامنه/آدرس",
+-    srcIpRules: "آدرس مبدا",
+-    srcPortRules: "پورت مبدا",
+-    udpDisableDomainUnmapping: "عدم تبدیل مسیریابی دامنه",
+-    udpConnect: "اتصال UDP",
+-    udpTimeout: "مهلت UDP",
+-    method: "روش",
+-    noDrop: "عدم رهاکردن",
+-    sniffer: "شنود کننده",
+-    timeout: "مهلت",
+-    strategy: "استراتژی",
+-    etaHint: "یک آیتم برای هر خط وارد کنید. خطوط خالی و تکراری حذف خواهند شد.",
+-    import: {
+-      title: "ورود دسته‌ای مجموعه‌های قانون",
+-      rulesTitle: "ورود قوانین",
+-      urlsHint: "در هر خط یک URL. برچسب از نام فایل بدون پسوند تعیین می‌شود.",
+-      fileHint: "فایل .txt حاوی URLها را بارگذاری کنید؛ در هر خط یک مورد.",
+-      jsonHint: "یک شی JSON با آرایه‌های rules و/یا rule_set قرار دهید. می‌توانید کل بلوک «route»: {'{'}...{'}'} یا فقط محتوایش را بچسبانید.",
+-      fileJsonHint: "فایل .json حاوی بلوک route را بارگذاری کنید.",
+-      urlHint: "لینک مستقیم فایل JSON را وارد کنید (مثلاً لینک raw گیت‌هاب).",
+-      preview: "پیش‌نمایش",
+-      skipped: "از قبل وجود دارند، به‌صورت خاکستری نمایش داده شده‌اند",
+-      conflict: "تعارض شناسایی شد",
+-      merge: "ادغام — افزودن قوانین واردشده (رد برچسب تکراری مجموعه‌ها)",
+-      replace: "جایگزینی — حذف قوانین و مجموعه‌های موجود و ورود دوباره",
+-      pasteUrls: "چسباندن URL",
+-      uploadTxt: "بارگذاری .txt",
+-      uploadFile: "بارگذاری فایل",
+-      fromUrl: "از طریق لینک",
+-      selectTxt: "انتخاب فایل .txt",
+-      selectJson: "انتخاب فایل .json",
+-      parse: "تجزیه",
+-      conflictDesc: "پیکربندی از قبل {rules} قانون و {rulesets} مجموعه قانون دارد. عمل را انتخاب کنید:",
+-      finalOutbound: "خروجی پیش‌فرض (final)",
+-      applyFinal: "اعمال به‌عنوان خروجی پیش‌فرض",
+-      errNoArrays: 'هیچ آرایهٔ «rules» یا «rule_set» یافت نشد.',
+-      errJsonParse: "خطای تجزیهٔ JSON: <p dir='ltr'>{message}</p>",
+-      errNoArraysFetched: 'در JSON دریافت‌شده «rules» یا «rule_set» یافت نشد.',
+-      errFetch: "خطای دریافت: <p dir='ltr'>{message}</p>",
+-      errNoFile: "فایلی انتخاب نشده است.",
+-      errNoArraysInFile: 'در فایل «rules» یا «rule_set» یافت نشد.',
+-    },
+-  },
+-  ruleset: {
+-    add: "ایجاد مجموعه",
+-    preset: "مجموعه‌های آماده",
+-    routeTo: "مسیریابی به خروجی",
+-    format: "فرمت داده‌ها",
+-    interval: "بازه بروزرسانی‌ها",
+-    remote: "راه دور",
+-    local: "محلی",
+-  },
+-  dns: {
+-    add: "ایجاد سرور DNS",
+-    title: "سرورهای DNS",
+-    final: "سرور نهایی",
+-    server: "سرور",
+-    firstServer: "سرور نخست",
+-    cacheCapacity: "ظرفیت cache",
+-    disableCache: "غیرفعال‌سازی cache",
+-    disableExpire: "بدون انقضا",
+-    reverseMapping: "نگاشت معکوس",
+-    domainStrategy: "استراتژی دامنه",
+-    local: { preferGo: "ترجیح Go" },
+-    rule: {
+-      add: "ایجاد قانون DNS",
+-      title: "قوانین DNS",
+-      inet4Range: "محدوده IPv4",
+-      inet6Range: "محدوده IPv6",
+-      acceptDefault: "پذیرش پیش‌فرض",
+-      action: {
+-        title: "عملیات",
+-        route: "مسیریابی",
+-        routeOptions: "گزینه‌های مسیریابی",
+-        reject: "رد کردن",
+-        predefined: "پیش تعریف شده",
+-        rewriteTtl: "بازنویسی TTL",
+-        clientSubnet: "زیر شبکه کاربر",
+-        rcode: "کد جواب",
+-        rcodes: {
+-          noError: "درست",
+-          formerr: "درخواست نامعتبر",
+-          servFail: "خطای سرور",
+-          nxDomain: "یافت نشد",
+-          refused: "رد شده",
+-          notImp: "پیاده‌سازی نشده",
+-        },
+-        answer: "پاسخ‌ها",
+-        ns: "سرورهای دامنه",
+-        extra: "اضافی",
+-      },
+-    },
+-  },
+-  basic: {
+-    httpClient: {
+-      title: "کلاینت HTTP",
+-      none: "هیچ کلاینت HTTP تعریف نشده",
+-      version: "نسخه HTTP",
+-      engine: "موتور",
+-      noFallback: "غیرفعال کردن بازگشت به نسخه پایین‌تر",
+-    },
+-    log: {
+-      title: "گزارش‌ها",
+-      level: "سطح",
+-      output: "خروجی",
+-      timestamp: "فعال‌سازی ثبت زمان",
+-    },
+-    routing: {
+-      title: "مسیریابی",
+-      defaultOut: "خروجی پیش‌فرض",
+-      defaultIf: "کارت شبکه پیش‌فرض",
+-      defaultRm: "Routing Mark پیش‌فرض",
+-      defaultDns: "DNS پیش‌فرض",
+-      autoBind: "انتخاب اتوماتیک کارت شبکه",
+-    },
+-    exp: {
+-      storeFakeIp: "ذخیره آدرس‌های نامعتبر",
+-      extController: "کنترل‌گر خارجی",
+-      extUi: "رابط‌کاربری خارجی",
+-      extUiDownloadUrl: "آدرس دانلود رابط‌کاربری",
+-      extUiDownloadDetour: "خروجی دانلود رابط‌کاربری",
+-      secret: "رمز",
+-      defaultMode: "حالت پیش‌فرض",
+-      allowOrigin: "اجازه از مبدا",
+-      allowPrivate: "اجازه شبکه خصوصی",
+-      gcPercent: "درصد GC",
+-    },
+-  },
+-  quic: {
+-    idleTimeout: "مهلت بی‌کاری",
+-    keepAlive: "دوره Keep Alive",
+-    maxStreams: "بیشینه جریان‌های هم‌زمان",
+-    streamWindow: "پنجره دریافت جریان",
+-    connectionWindow: "پنجره دریافت اتصال",
+-    initialPacketSize: "اندازه بسته اولیه",
+-    disableMtuDiscovery: "غیرفعال کردن کشف MTU مسیر",
+-  },
+-  tls: {
+-    clientCa: "گواهی‌های CA کلاینت",
+-    clientCert: "گواهی کلاینت",
+-    clientKey: "کلید کلاینت",
+-    clientPin: "SHA256 کلید عمومی کلاینت",
+-    mutual: "TLS دوطرفه",
+-    clientAuth: "احراز هویت کلاینت",
+-    clientCaPath: "مسیرهای CA کلاینت",
+-    clientCertPath: "مسیر گواهی کلاینت",
+-    clientKeyPath: "مسیر کلید کلاینت",
+-    enable: "فعالسازی رمزنگاری",
+-    usePath: "مسیر فایل",
+-    useText: "متن گواهی",
+-    certPath: "مسیر فایل گواهی",
+-    keyPath: "مسیر فایل کلید",
+-    cert: "گواهی",
+-    key: "کلید",
+-    options: "گزینه‌های رمز‌نگاری",
+-    minVer: "کمینه نسخه",
+-    maxVer: "بیشینه نسخه",
+-    cs: "مدل‌های رمزنگاری",
+-    privKey: "کلید خصوصی",
+-    pubKey: "کلید عمومی",
+-    disableSni: "غیرفعال‌سازی SNI",
+-    insecure: "تایید ارتباط ناامن",
+-    fragment: "تکه‌بندی",
+-    fragmentDelay: "تاخیر تکه‌بندی جایگزین",
+-    recordFragment: "تکه‌بندی چندگانه",
+-    store: "انبار ریشه",
+-    ktls: "TLS هسته",
+-    kernelTx: "ارسال",
+-    kernelRx: "دریافت",
+-    queryServerName: "نام سرور ECH برای جستجو",
+-    echPublicName: "نام عمومی ECH",
+-    echPublicNameAbout: "نام عمومی همان SNI پوششی است که کلاینت آشکارا می‌فرستد، در حالی که نام واقعی سرور رمزشده داخل ECH می‌رود. نامی معمولی انتخاب کنید، نه دامنهٔ خودتان؛ وگرنه ECH چیزی را پنهان نمی‌کند. خود کلید همیشه تصادفی است و این نام داخل کانفیگ ساخته‌شده قرار می‌گیرد.",
+-    echQueryAbout: "«نام سرور ECH برای جستجو» فقط وقتی کانفیگ خالی است اثر دارد: در آن حالت کلاینت کانفیگ را از DNS آن دامنه (رکورد HTTPS) می‌گیرد. کلیدی که اینجا ساخته شود کانفیگ را پر می‌کند و نام جستجو دیگر اثری ندارد.",
+-    echQueryDisabled: "تا وقتی کانفیگ زیر پر است استفاده نمی‌شود. برای گرفتن کانفیگ از DNS، کانفیگ را خالی کنید.",
+-    handshakeTimeout: "مهلت دست‌دادن",
+-    spoof: "جعل SNI",
+-    spoofMethod: "روش جعل",
+-    provider: {
+-      title: "صادرکننده گواهی",
+-      none: "هیچ صادرکننده‌ای تعریف نشده",
+-      endpoint: "نقطه کنترل",
+-      endpointHint: "خالی بگذارید تا از نقطه Tailscale همین سرور استفاده شود",
+-      apiToken: "توکن API",
+-      originCaKey: "کلید Origin CA",
+-      requestType: "نوع درخواست",
+-      validity: "مدت اعتبار درخواستی (روز)",
+-    },
+-    acme: {
+-      options: "گزینه‌های ACME",
+-      dataDir: "مسیر داده‌ها",
+-      defaultDomain: "دامنه پیش‌فرض",
+-      disableChallenges: "بستن چالش‌ها",
+-      httpChallenge: "بستن چالش HTTP",
+-      tlsChallenge: "بستن چالش TLS",
+-      altPorts: "پورت‌های جایگزین",
+-      altHport: "پورت جایگزین HTTP",
+-      altTport: "پورت جایگزین TLS",
+-      caProvider: "فراهم کننده گواهی",
+-      customCa: "فراهم کننده دیگر",
+-      extAcc: "حساب خارجی",
+-      dns01: "چالش DNS01",
+-      dns01Provider: "فراهم کننده چالش DNS01",
+-      dns01Params: {
+-        api_token: "توکن API",
+-        zone_token: "توکن زون",
+-        access_key_id: "شناسه کلید دسترسی",
+-        access_key_secret: "رمز کلید دسترسی",
+-        region_id: "شناسه منطقه",
+-        security_token: "توکن امنیتی",
+-        username: "نام کاربری",
+-        password: "رمز عبور",
+-        subdomain: "زیردامنه",
+-        server_url: "آدرس سرور",
+-      },
+-    },
+-  },
+-  sessions: {
+-    title: "اتصال‌های زنده",
+-    source: "مبدا",
+-    destination: "مقصد",
+-    duration: "مدت",
+-    closeAll: "قطع اتصال",
+-    empty: "اتصال زنده‌ای وجود ندارد",
+-  },
+-  stats: {
+-    upload: "آپلود",
+-    download: "دانلود",
+-    volume: "حجم",
+-    usage: "استفاده",
+-    enable: "فعال سازی گزارش ترافیک",
+-    graphTitle: "نمودار ترافیک",
+-    autoRefresh: "به‌روزرسانی خودکار",
+-    from: "از",
+-    to: "تا",
+-    B: "ب",
+-    KB: "ک‌ب",
+-    MB: "م‌ب",
+-    GB: "گ‌ب",
+-    TB: "ت‌ب",
+-    PB: "پ‌ب",
+-    p: "پ",
+-    Kp: "ک‌پ",
+-    Mp: "م‌پ",
+-    Gp: "گ‌پ",
+-    Mbps: "م‌ب/ث",
+-  },
+-  date: {
+-    expiry: "انقضا",
+-    expired: "منقضی",
+-    created: "ایجاد",
+-    lastOnline: "آخرین اتصال",
+-    d: "ر",
+-    h: "س",
+-    m: "د",
+-    s: "ث",
+-    ms: "م‌ث",
+-  }
+-}
+diff --git a/src/locales/index.ts b/src/locales/index.ts
+index 0713b4b..ae964c8 100644
+--- a/src/locales/index.ts
++++ b/src/locales/index.ts
+@@ -1,46 +1,22 @@
+ import { createI18n } from 'vue-i18n'
+-import en from './en'
+-import fa from './fa'
+-import vi from './vi'
+ import zhcn from './zhcn'
+-import zhtw from './zhtw'
+-import ru from './ru'
++
++// Simplified Chinese only: other languages were removed in this fork.
++localStorage.setItem("locale", "zhHans")
+ 
+ export const i18n = createI18n({
+   legacy: false,
+-  locale: localStorage.getItem("locale") ?? 'en',
+-  fallbackLocale: 'en',
++  locale: 'zhHans',
++  fallbackLocale: 'zhHans',
+   messages: {
+-    en: en,
+-    fa: fa,
+-    vi: vi,
+-    zhHans: zhcn,
+-    zhHant: zhtw,
+-    ru: ru
++    zhHans: zhcn
+   },
+ })
+ 
+-// Screen readers pick their voice from the page language, and index.html can
+-// only say "en". A locale change reloads the page, so setting it once is enough.
+-document.documentElement.lang = ({ zhHans: 'zh-Hans', zhHant: 'zh-Hant' } as Record<string, string>)[i18n.global.locale.value] ?? i18n.global.locale.value
++document.documentElement.lang = 'zh-Hans'
+ 
+-export const locale = (() => {
+-  const l = i18n.global.locale.value
+-  switch (l) {
+-    case "zhHans":
+-      return "zh-cn"
+-    case "zhHant":
+-      return "zh-tw"
+-    default:
+-      return l
+-  }
+-})()
++export const locale = "zh-cn"
+ 
+ export const languages = [
+-  { title: 'English', value: 'en' },
+-  { title: 'فارسی', value: 'fa' },
+-  { title: 'Tiếng Việt', value: 'vi' },
+   { title: '简体中文', value: 'zhHans' },
+-  { title: '繁體中文', value: 'zhHant' },
+-  { title: 'Русский', value: 'ru' },
+ ]
+diff --git a/src/locales/ru.ts b/src/locales/ru.ts
+deleted file mode 100644
+index b872ec3..0000000
+--- a/src/locales/ru.ts
++++ /dev/null
+@@ -1,879 +0,0 @@
+-export default {
+-  success: "успех",
+-  failed: "ошибка",
+-  enable: "Включить",
+-  disable: "Отключить",
+-  none: "Никакие",
+-  all: "Все",
+-  loading: "Загрузка...",
+-  confirm: "Вы уверены?",
+-  yes: "да",
+-  no: "нет",
+-  unlimited: "бесконечный",
+-  type: "Тип",
+-  protocol: "Протокол",
+-  submit: "Отправить",
+-  reset: "Сбросить",
+-  now: "Сейчас",
+-  network: "Сеть",
+-  copyToClipboard: "Копировать в буфер обмена",
+-  docs: "Документация",
+-  donate: "Поддержать проект ❤️",
+-  noData: "Нет данных!",
+-  invalidLogin: "Неверный логин!",
+-  online: "В сети",
+-  version: "Версия",
+-  email: "Электронная почта",
+-  commaSeparated: "(разделено запятыми)",
+-  count: "Количество",
+-  template: "Шаблон",
+-  editor: "Редактор",
+-  error: {
+-    dplData: "Дублирующие данные",
+-    core: "Ошибка Sing-Box",
+-    invalidData: "Неверные данные",
+-  },
+-  update: {
+-    available: "Новая версия v{version}",
+-    hint: "Установлена: v{current}",
+-    title: "Обновление S-UI",
+-    notes: "Описание релиза",
+-    now: "Обновить",
+-    confirm: "Скачать и установить новую версию и перезапустить панель? Клиенты будут отключены на несколько секунд.",
+-    systemdHint: "Новая версия скачивается с GitHub, проверяется по опубликованной контрольной сумме и устанавливается. Затем панель перезапускается.",
+-    restarting: "Установка и перезапуск панели. Страница перезагрузится, когда панель снова будет доступна.",
+-    timeout: "Панель не запустилась. Проверьте на сервере: systemctl status s-ui",
+-    dockerHint: "Панель работает в Docker и не может заменить собственный образ. Скачайте новый образ и пересоздайте контейнер на хосте:",
+-    manualHint: "Эту установку нельзя обновить из панели. Выполните на сервере:",
+-  },
+-  theme: {
+-    light: "Светлый", 
+-    dark: "Темный",
+-    system: "Система",
+-  },
+-  pages: {
+-    login: "Вход",
+-    home: "Главная",
+-    inbounds: "Входящие",
+-    outbounds: "Исходящие",
+-    services: "Устройства",
+-    endpoints: "Эндпоинты",
+-    clients: "Клиенты",
+-    rules: "Правила",
+-    tls: "Настройки TLS",
+-    basics: "Основы",
+-    dns: "DNS",
+-    admins: "Администраторы",
+-    settings: "Настройки",
+-  },
+-  main: {
+-    tiles: "Плитки",
+-    gauges: "Датчики",
+-    charts: "Графики",
+-    infos: "Информация",
+-    gauge: {
+-      cpu: "Загрузка ЦП",
+-      mem: "Загрузка ОЗУ",
+-      dsk: "Загрузка диска",
+-      swp: "Загрузка Swap",
+-    },
+-    chart: {
+-      cpu: "Мониторинг ЦП",
+-      mem: "Мониторинг ОЗУ",
+-      net: "Сетевой трафик",
+-      pnet: "Сетевые пакеты",
+-      dio: "Мониторинг диска",
+-    },
+-    info: {
+-      sys: "Информация о системе",
+-      sbd: "Информация о Sing-Box",
+-      host: "Хост",
+-      cpu: "ЦП",
+-      core: "Ядро",
+-      uptime: "Время работы",
+-      startupTime: "Время запуска",
+-      threads: "Потоки",
+-      memory: "Память",
+-      running: "Работает"
+-    },
+-    backup: {
+-      title: "Резервное копирование и восстановление",
+-      backup: "Скачать резервную копию",
+-      restore: "Восстановить резервную копию",
+-      exclStats: "Исключить графики",
+-      exclChanges: "Исключить изменения",
+-      sbConfig: "Скачать конфигурацию Sing-Box",
+-      uploading: "Загрузка и проверка резервной копии…",
+-      restarting: "Резервная копия восстановлена. Ожидание перезапуска панели…",
+-      restored: "Панель снова доступна. Войдите под учётной записью администратора из резервной копии.",
+-      tlsCleared: "Файлы сертификатов из резервной копии не удаётся загрузить на этом сервере, поэтому HTTPS отключён для: {servers}. Укажите новые пути к сертификатам в настройках.",
+-      moved: "Настройки из резервной копии переносят панель на {url}",
+-      openPanel: "Открыть панель",
+-      notBack: "Панель не запустилась в течение минуты. Проверьте журнал службы командой: s-ui log",
+-    },
+-    stats: {
+-      title: "Использование и количество",
+-      totalUsage: "Общее использование",
+-    },
+-  },
+-  objects: {
+-    inbound: "Входящий",
+-    client: "Клиент",
+-    outbound: "Исходящий",
+-    endpoint: "Точка входа",
+-    config: "Настройки",
+-    rule: "Правило",
+-    ruleset: "Набор правил",
+-    service: "Устройство",
+-    dnsserver: "DNS сервер",
+-    dnsrule: "Правило DNS",
+-    user: "Пользователь",
+-    tag: "Тег",
+-    listen: "Прослушивание",
+-    dial: "Звонок",
+-    tls: "TLS",
+-    multiplex: "Мультиплекс",
+-    transport: "Транспорт",
+-    headers: "Заголовки",
+-    key: "Ключ",
+-    value: "Значение",
+-  },
+-  actions: {
+-    action: "Действие",
+-    add: "Добавить",
+-    addbulk: "Добавить пакетно",
+-    editbulk: "Редактировать пакетно",
+-    delbulk: "Удалить пакетно",
+-    resetTraffic: "Сбросить весь трафик",
+-    new: "Новый",
+-    edit: "Редактировать",
+-    del: "Удалить",
+-    clone: "Клонировать",
+-    test: "Тест",
+-    testAll: "Тестировать все",
+-    save: "Сохранить",
+-    update: "Обновить",
+-    submit: "Отправить",
+-    set: "Установить",
+-    generate: "Генерировать",
+-    disable: "Отключить",
+-    close: "Закрыть",
+-    restartApp: "Перезапустить приложение",
+-    stopCore: "Остановить ядро",
+-    startCore: "Запустить ядро",
+-    restartSb: "Перезапустить Singbox",
+-    closeSessions: "Отключить пользователя",
+-    moveUp: "Переместить вверх",
+-    moveDown: "Переместить вниз",
+-    apply: "Применить",
+-  },
+-  urlTest: {
+-    custom: "Свой URL проверки",
+-    url: "URL проверки",
+-    invalid: "Нужен URL http(s)",
+-  },
+-  login: {
+-    title: "Вход",
+-    username: "Имя пользователя",
+-    unRules: "Имя пользователя не может быть пустым",
+-    password: "Пароль",
+-    pwRules: "Пароль не может быть пустым",
+-  },
+-  a11y: {
+-    menu: "Меню",
+-    language: "Язык",
+-    theme: "Тема",
+-    filter: "Фильтр",
+-    tools: "Инструменты",
+-    download: "Скачать",
+-    qrCode: "QR-код",
+-  },
+-  menu: {
+-    logout: "Выйти",
+-  },
+-  admin: {
+-    changeCred: "Изменить учетные данные",
+-    oldPass: "Текущий пароль",
+-    newUname: "Новое имя пользователя",
+-    newPass: "Новый пароль",
+-    lastLogin: "Последний вход",
+-    date: "Дата",
+-    time: "Время",
+-    changes: "Изменения",
+-    actor: "Исполнитель",
+-    key: "Ключ",
+-    action: "Действие",
+-    api: {
+-      title: "Токены API",
+-      msg: "Пожалуйста, скопируйте токен ниже и сохраните его в безопасном месте. Он не будет показан заново.",
+-      token: "Токен",
+-    },
+-  },
+-  setting: {
+-    maintenance: "Обслуживание",
+-    maintenanceOnHint: "Ядро остановлено: клиенты не смогут подключиться, пока оно не будет запущено снова",
+-    maintenanceConfirm: "Остановить ядро? Все клиенты будут отключены и не смогут подключиться, пока вы не запустите его снова.",
+-    maintenanceOn: "Ядро остановлено",
+-    maintenanceOff: "Ядро запущено",
+-    interface: "Интерфейс",
+-    sub: "Подписка",
+-    addr: "Адрес",
+-    port: "Порт",
+-    webPath: "Базовый URI",
+-    domain: "Домен",
+-    sslKey: "Путь к SSL ключу",
+-    sslCert: "Путь к SSL сертификату",
+-    webUri: "URI панели",
+-    sessionAge: "Максимальная длительность сессии",
+-    trafficAge: "Максимальная длительность трафика",
+-    statsBucketSeconds: "Интервал выборки трафика",
+-    statsBucketSecondsHint: "Записи трафика группируются в интервалы такой длины (сек); больше = меньше строк, ниже детализация графика",
+-    timeLoc: "Часовой пояс",
+-    globalReset: "Сброс всего трафика (cron)",
+-    globalResetHint: "Расписание cron; пусто = выкл",
+-    subEncode: "Включить кодирование",
+-    subInfo: "Включить информацию о клиенте",
+-    subRemarkPrefix: "Примечание клиента в именах узлов",
+-    path: "Путь по умолчанию",
+-    update: "Время автоматического обновления",
+-    subUri: "URI подписки",
+-    subCustomHeaders: "Дополнительные HTTP-заголовки",
+-    subCustomHeadersHint: "Заголовки для каждой подписки, по одному «Name: value» в строке; строки с # игнорируются",
+-    jsonSub: "JSON подписка",
+-    toProxy: "Маршрутизация на Proxy",
+-    defaultRules: "Правила по умолчанию",
+-    toDirect: "Маршрутизация на Direct",
+-    routeFinal: "Конечный маршрут",
+-    toBlock: "Маршрутизация на Block",
+-    timestamp: "Метка времени",
+-    globalDns: "Глобальный DNS",
+-    directDns: "Прямой DNS",
+-    toDirectDns: "Маршрутизация на Direct DNS",
+-    jsonSubOptions: "Другие параметры",
+-    excludePkg: "Исключить пакеты",
+-    clashSub: "Clash подписка",
+-    mixedPort: "Смешанный порт",
+-    tun: "Tun инбоунд",
+-    clashNoDefGrp: "Отключить группы по умолчанию",
+-    clashSprtAll: "Поддержка 'all'",
+-    clashUdp: "Включить UDP по умолчанию",
+-  },
+-  client: {
+-    name: "Имя",
+-    desc: "Описание",
+-    group: "Группа",
+-    remark: "Примечание",
+-    inboundTags: "Теги входящих",
+-    basics: "Основы",
+-    config: "Конфигурация",
+-    links: "Ссылки",
+-    external: "Внешняя ссылка",
+-    sub: "Внешняя подписка",
+-    delayStart: "Отложенный старт",
+-    autoReset: "Авто сброс",
+-    resetDays: "Дней до сброса",
+-    nextReset: "Следующий сброс",
+-  },
+-  bulk: {
+-    order: "Порядок",
+-    random: "Случайный",
+-    changeLimits: "Изменить лимиты",
+-    addInbounds: "Добавить входящие",
+-    removeInbounds: "Удалить входящие",
+-    addDays: "Добавить дни",
+-    addVolume: "Добавить объём",
+-  },
+-  types: {
+-    openconnect: {
+-      server: "Сервер",
+-      flavor: "Тип сервера",
+-      interfaceName: "Имя интерфейса",
+-      authGroup: "Группа аутентификации",
+-      cookie: "Cookie",
+-      udpTimeout: "Таймаут UDP",
+-      system: "Системный интерфейс",
+-      noUdp: "Отключить UDP (DTLS)",
+-      ipv6Disabled: "Отключить IPv6",
+-      options: "Параметры OpenConnect",
+-      tls: {
+-        ca: "Удостоверяющий центр (CA)",
+-        caPath: "Путь к УЦ (CA)",
+-        caHint: "Доверенный корень для сертификата сервера. Оставьте пустым, чтобы доверять системному хранилищу",
+-        serverName: "Ожидаемое имя сервера",
+-        clientKeyPassword: "Пароль ключа клиента",
+-        peerFingerprintHint: "SHA256 сертификата сервера, строчными hex-символами",
+-        systemTrustDisabled: "Игнорировать системное хранилище доверия",
+-      },
+-    },
+-    openvpn: {
+-      peerAddress: "Адрес пира",
+-      peerAddressIpv6: "Адрес пира (IPv6)",
+-      server: "Сервер",
+-      serverPort: "Порт сервера",
+-      mode: "Режим",
+-      interfaceName: "Имя интерфейса",
+-      maxClients: "Макс. клиентов",
+-      address: "Адреса",
+-      staticKeyPath: "Путь к статическому ключу",
+-      keyDirection: "Направление ключа",
+-      cipher: "Шифр",
+-      auth: "Алгоритм аутентификации",
+-      system: "Системный интерфейс",
+-      duplicateCn: "Разрешить дублирование CN",
+-      dataCiphers: "Шифры данных",
+-      dataCiphersFallback: "Запасной шифр данных",
+-      options: "Параметры OpenVPN",
+-      credentials: "Учётные данные",
+-      tls: {
+-        ca: "Удостоверяющий центр (CA)",
+-        caPath: "Путь к УЦ (CA)",
+-        caHint: "УЦ, подписавший сертификат сервера. Обязателен, если не задан отпечаток пира",
+-        clientCa: "Сертификат УЦ клиентов",
+-        clientCaPath: "Путь к УЦ клиентов",
+-        verifyClient: "Проверка сертификата клиента",
+-        verifyClientHint: "Пока здесь не выбрано None, сервер требует сертификат от каждого клиента, и тогда нужен УЦ ниже",
+-        crlPath: "Путь к CRL",
+-        peerFingerprint: "Отпечаток пира",
+-        peerFingerprintHint: "SHA256 сертификата пира: 64 строчных hex-символа без двоеточий. Может использоваться вместо УЦ",
+-        serverName: "Ожидаемое имя сервера",
+-        remoteCertificateTls: "Назначение сертификата пира",
+-        certificateProfile: "Профиль сертификата",
+-        controlWrap: "Обёртка управляющего канала",
+-        controlWrapKey: "Ключ управляющего канала",
+-        controlWrapKeyHint: "Статический ключ OpenVPN, а не сертификат. Создайте его здесь и передайте тот же ключ другой стороне",
+-        controlWrapKeyPath: "Путь к ключу управляющего канала",
+-      },
+-    },
+-    snell: {
+-      version: "Версия",
+-      psk: "Общий ключ",
+-      userKey: "Ключ пользователя",
+-      obfsMode: "Обфускация",
+-      obfsHost: "Хост обфускации",
+-      mode: "Режим",
+-      reuse: "Переиспользовать соединение",
+-    },
+-    cloudflared: {
+-      token: "Токен туннеля",
+-      protocol: "Протокол",
+-      haConnections: "HA-соединения",
+-      edgeIpVersion: "Версия IP",
+-      datagramVersion: "Версия датаграмм",
+-      gracePeriod: "Льготный период",
+-      region: "Регион",
+-      postQuantum: "Постквантовый",
+-    },
+-    bridge: {
+-      interface: "Интерфейс",
+-      bridgeName: "Имя моста",
+-      tableIndex: "Индекс таблицы iproute2",
+-      ruleIndex: "Индекс правила iproute2",
+-    },
+-    api: {
+-      secret: "Секрет",
+-      allowOrigin: "Разрешённые источники",
+-      allowPrivateNetwork: "Разрешить частную сеть",
+-      dashboard: "Панель",
+-      dashboardPath: "Путь панели",
+-      dashboardDownload: "Загрузка панели",
+-      dashboardUrl: "URL загрузки панели",
+-    },
+-    oomKiller: {
+-      memoryLimit: "Лимит памяти",
+-      safetyMargin: "Запас прочности",
+-      minInterval: "Мин. интервал",
+-      maxInterval: "Макс. интервал",
+-    },
+-    un: "Имя пользователя",
+-    pw: "Пароль",
+-    direct: {
+-      overrideAddr: "Переопределить адрес",
+-      overridePort: "Переопределить порт",
+-    },
+-    hy: {
+-      obfs: "Обфусцированный пароль",
+-      minPacketSize: "Мин. размер пакета",
+-      maxPacketSize: "Макс. размер пакета",
+-      auth: "Пароль аутентификации",
+-      hyOptions: "Параметры Hysteria",
+-      hy2Options: "Параметры Hysteria2",
+-      ignoreBw: "Игнорировать пропускную способность клиента",
+-      realm: "Realm (обход NAT)",
+-      realmUrl: "URL сервера Realm",
+-      realmId: "ID Realm",
+-      token: "Токен",
+-      clientToken: "Токен клиента",
+-      stunServers: "STUN-серверы",
+-      portMapping: "Проброс портов (UPnP / NAT-PMP)",
+-      timeout: "Тайм-аут",
+-      lifetime: "Время жизни",
+-      maxRealms: "Макс. Realm",
+-    },
+-    shdwTls: {
+-      hs: "Сервер рукопожатий",
+-      addHS: "Добавить сервер рукопожатий",
+-    },
+-    ssh: {
+-      passphrase: "Парольная фраза",
+-      hostKey: "Ключи хоста",
+-      algorithm: "Алгоритмы ключей",
+-      clientVer: "Версия клиента",
+-      options: "Параметры SSH",
+-    },
+-    tor: {
+-      execPath: "Путь к исполняемому файлу",
+-      dataDir: "Каталог данных",
+-      extArgs: "Дополнительные аргументы",
+-    },
+-    tuic: {
+-      congControl: "Контроль перегрузок",
+-      authTimeout: "Таймаут аутентификации",
+-      hb: "Сердцебиение",
+-    },
+-    tun: {
+-      addr: "Адреса",
+-      ifName: "Имя интерфейса",
+-      excludeMptcp: "Исключить MPTCP",
+-      fallbackRuleIndex: "Индекс правила iproute2 fallback",
+-      endpointIndependentNat: "Endpoint Independent NAT",
+-      routeAddr: "Маршрутизируемые адреса",
+-      routeExcludeAddr: "Исключённые из маршрутизации адреса",
+-    },
+-    vless: {
+-      flow: "Поток",
+-      udpEnc: "Кодирование UDP пакетов",
+-    },
+-    vmess: {
+-      security: "Безопасность",
+-      globalPadding: "Глобальная подкладка",
+-      authLen: "Длина шифрования",
+-    },
+-    wg: {
+-      privKey: "Приватный ключ",
+-      pubKey: "Публичный ключ пира",
+-      psk: "Предварительно разделенный ключ",
+-      localIp: "Локальные IP",
+-      worker: "Работники",
+-      ifName: "Имя интерфейса",
+-      sysIf: "Системный интерфейс",
+-      options: "Параметры Wireguard",
+-      allowedIp: "Разрешенные IP",
+-      peer: "Пир",
+-      peers: "Пиры",
+-      server: "Сервер",
+-    },
+-    lb: {
+-      defaultOut: "Исходящий по умолчанию",
+-      interruptConn: "Прервать существующие соединения",
+-      testUrl: "Тестовый URL",
+-      interval: "Интервал",
+-      tolerance: "Толерантность",
+-      urlTestOptions: "Параметры URLTest"
+-    },
+-    ts: {
+-      options: "Параметры Tailscale",
+-      stateDir: "Каталог состояния",
+-      authKey: "Ключ аутентификации",
+-      relayServer: "Сервер ретрансляции",
+-      relayServerPort: "Порт сервера ретрансляции",
+-      relayEndpoints: "Статические точки ретрансляции",
+-      systemInterface: "Системный интерфейс",
+-      sysIfName: "Имя интерфейса",
+-      sysIfMtu: "MTU интерфейса",
+-      controlUrl: "URL управления",
+-      ephemeral: "Эфемерный",
+-      hostname: "Имя хоста",
+-      acceptRoutes: "Принять маршруты",
+-      exitNode: "Выходной узел",
+-      allowLanAccess: "Разрешить доступ LAN",
+-      advRoutes: "Рекламируемые маршруты",
+-      advExitNode: "Рекламируемый выходной узел",
+-      udpTimeout: "Таймаут UDP",
+-    },
+-    ocm: {
+-      credentialPath: "Путь к учетным данным",
+-      usagesPath: "Путь к статистике",
+-      users: "Пользователи",
+-      userName: "Имя",
+-      userToken: "Токен",
+-    },
+-    ccm: {
+-      credentialPath: "Путь к учетным данным",
+-      usagesPath: "Путь к статистике",
+-      users: "Пользователи",
+-      userName: "Имя",
+-      userToken: "Токен",
+-    },
+-    derp: {
+-      configPath: "Путь к конфигурации",
+-      verifyClientEndpoint: "Проверить конечную точку клиента",
+-      verifyClientUrl: "Проверить URL клиента",
+-      meshWith: "Сеть с",
+-      meshPsk: "Предварительно разделенный ключ",
+-      meshPskFile: "Файл предварительно разделенного ключа",
+-      stun: "Сервер STUN",
+-      options: "Параметры DERP",
+-    },
+-    naive: {
+-      insecureConcurrency: "Небезопасная параллельность",
+-      quic: "QUIC",
+-      quicCongestion: "Управление перегрузкой QUIC",
+-      udpOverTcp: "UDP через TCP",
+-    },
+-    anytls: {
+-      idleInterval: "Интервал проверки неактивных сессий",
+-      idleTimeout: "Тайм-аут неактивной сессии",
+-      minIdle: "Минимум неактивных сессий",
+-      paddingDefault: "По умолчанию",
+-      paddingRandom: "Случайная",
+-      paddingCustom: "Своя"
+-    },
+-  },
+-  in: {
+-    addr: "Адрес",
+-    port: "Порт",
+-    ssMethod: "Метод",
+-    ssManageable: "Управляемый",
+-    sSide: "Сторона сервера",
+-    cSide: "Сторона клиента",
+-    multiDomain: "Мультидомен",
+-    remark: "Примечание",
+-    mdOption: "Параметры мультидомена",
+-  },
+-  listen: {
+-    options: "Параметры прослушивания",
+-    tcpOptions: "Параметры TCP",
+-    udpOptions: "Параметры UDP",
+-    detour: "Обход",
+-    detourText: "Переадресация на входящий",
+-    disableTcpKeepAlive: "Отключить TCP Keep Alive",
+-    tcpKeepAlive: "TCP Keep Alive",
+-    tcpKeepAliveInterval: "Интервал TCP Keep Alive",
+-  },
+-  dial: {
+-    bindIf: "Привязка к сетевому интерфейсу",
+-    bindIp4: "Привязка к IPv4",
+-    bindIp6: "Привязка к IPv6",
+-    bindNoPort: "Привязка адреса без порта",
+-    reuseAddr: "Повторное использование адреса слушателя",
+-    connTimeout: "Таймаут подключения",
+-    disableTcpKeepAlive: "Отключить TCP Keep Alive",
+-    tcpKeepAlive: "TCP Keep Alive",
+-    tcpKeepAliveInterval: "Интервал TCP Keep Alive",
+-    domainResolver: "Разрешение домена",
+-    options: "Параметры вызова",
+-    detourText: "Переадресация на исходящий",
+-  },
+-  transport: {
+-    enable: "Включить транспорт",
+-    host: "Хост",
+-    hosts: "Хосты",
+-    path: "Путь",
+-    httpMethod: "Метод запроса",
+-    idleTimeout: "Таймаут бездействия",
+-    pingTimeout: "Таймаут пинга",
+-    grpcServiceName: "Имя службы",
+-    grpcServiceNameSlash: "Содержит «/»: большинство клиентов (Xray, sing-box) не подключатся. Используйте буквы, цифры, - _ .",
+-    grpcPws: "Разрешить без потока",
+-  },
+-  mux: {
+-    enable: "Включить мультиплекс",
+-    maxConn: "Максимальное количество соединений",
+-    minStr: "Минимальное количество потоков",
+-    maxStr: "Максимальное количество потоков",
+-    padding: "Только подкладка",
+-    enableBrutal: "Включить Brutal",
+-  },
+-  out: {
+-    addr: "Адрес сервера",
+-    port: "Порт сервера",
+-    addUrlTest: "Добавить URLTest",
+-    delay: "Задержка",
+-  },
+-  rule: {
+-    add: "Добавить правило",
+-    simple: "Простое",
+-    logical: "Логическое",
+-    mode: "Режим",
+-    invert: "Инвертировать",
+-    ipVer: "Версия IP",
+-    domain: "Домены",
+-    domainSufix: "Суффиксы доменов",
+-    domainKw: "Ключевые слова домена",
+-    domainRgx: "Регулярные выражения домена",
+-    ip: "CIDR IP",
+-    privateIp: "Недействительные диапазоны IP",
+-    port: "Порты",
+-    portRange: "Диапазоны портов",
+-    srcCidr: "CIDR исходного IP",
+-    srcPrivateIp: "Недействительные исходные IP",
+-    srcPort: "Исходные порты",
+-    srcPortRange: "Диапазоны исходных портов",
+-    ruleset: "Наборы правил",
+-    rulesetMatchSrc: "Набор правил для соответствия источника IPcidr",
+-    preferredBy: "Предпочтительный исходящий",
+-    interfaceAddr: "Адрес интерфейса",
+-    process: "Процесс",
+-    options: "Параметры правила",
+-    domainRules: "Домен/IP",
+-    srcIpRules: "Источник IP",
+-    srcPortRules: "Источник порта",
+-    udpDisableDomainUnmapping: "Отключить перенос доменных имен",
+-    udpConnect: "Подключение UDP",
+-    udpTimeout: "Таймаут UDP",
+-    method: "Метод",
+-    noDrop: "Не сбрасывать",
+-    sniffer: "Обнаружение",
+-    timeout: "Таймаут",
+-    strategy: "Стратегия",
+-    etaHint: "По одной записи в строке. Пустые строки и дубликаты игнорируются.",
+-    import: {
+-      title: "Массовый импорт наборов правил",
+-      rulesTitle: "Импорт правил",
+-      urlsHint: "По одному URL в строке. Тег определяется из имени файла без расширения.",
+-      fileHint: "Загрузите .txt файл с URL-адресами, по одному в строке.",
+-      jsonHint: "Вставьте JSON-объект с массивами rules и/или rule_set. Можно вставить весь блок \"route\": {'{'}...{'}'} или только его содержимое.",
+-      fileJsonHint: "Загрузите .json файл с блоком route.",
+-      urlHint: "Укажите прямую ссылку на JSON-файл (например, raw-ссылку GitHub).",
+-      preview: "Предпросмотр",
+-      skipped: "уже существуют, показаны серым",
+-      conflict: "Обнаружены конфликты",
+-      merge: "Объединить — добавить импортируемые правила (пропустить дубликаты тегов наборов)",
+-      replace: "Заменить — удалить существующие правила и наборы, импортировать заново",
+-      pasteUrls: "Вставить URL",
+-      uploadTxt: "Загрузить .txt",
+-      uploadFile: "Загрузить файл",
+-      fromUrl: "По ссылке",
+-      selectTxt: "Выберите .txt файл",
+-      selectJson: "Выберите .json файл",
+-      parse: "Разобрать",
+-      conflictDesc: "В конфиге уже есть {rules} правил и {rulesets} наборов правил. Выберите действие:",
+-      finalOutbound: "Outbound по умолчанию (final)",
+-      applyFinal: "Применить как outbound по умолчанию",
+-      errNoArrays: 'Массивы "rules" или "rule_set" не найдены.',
+-      errJsonParse: "Ошибка разбора JSON: {message}",
+-      errNoArraysFetched: 'В полученном JSON нет "rules" или "rule_set".',
+-      errFetch: "Ошибка загрузки: {message}",
+-      errNoFile: "Файл не выбран.",
+-      errNoArraysInFile: 'В файле нет "rules" или "rule_set".',
+-    },
+-  },
+-  ruleset: {
+-    add: "Добавить набор правил",
+-    preset: "Готовые наборы правил",
+-    routeTo: "Маршрут на исходящий",
+-    format: "Формат данных",
+-    interval: "Интервалы обновления",
+-    remote: "Удаленный",
+-    local: "Локальный",
+-  },
+-  dns: {
+-    add: "Добавить DNS сервер",
+-    title: "DNS серверы",
+-    final: "Итоговый",
+-    server: "Сервер",
+-    firstServer: "Первый сервер",
+-    cacheCapacity: "Вместимость кэша",
+-    disableCache: "Отключить кэш",
+-    disableExpire: "Отключить истечение",
+-    reverseMapping: "Обратное отображение",
+-    domainStrategy: "Стратегия домена",
+-    local: { preferGo: "Предпочитать Go" },
+-    rule: {
+-      add: "Добавить правило DNS",
+-      title: "Правила DNS",
+-      inet4Range: "Диапазон IPv4",
+-      inet6Range: "Диапазон IPv6",
+-      acceptDefault: "Принять резолверы по умолчанию",
+-      action: {
+-        title: "Действие",
+-        route: "Маршрутизация",
+-        routeOptions: "Параметры маршрутизации",
+-        reject: "Отклонить",
+-        predefined: "Предопределенные",
+-        rewriteTtl: "Перезаписать TTL",
+-        clientSubnet: "Подсеть клиента",
+-        rcode: "Код ответа",
+-        rcodes: {
+-          noError: "ОК",
+-          formerr: "Неверный запрос",
+-          servFail: "Сбой сервера",
+-          nxDomain: "Не найдено",
+-          refused: "Отклонено",
+-          notImp: "Не реализовано"
+-        },
+-        answer: "Ответ",
+-        ns: "Серверы имён",
+-        extra: "Дополнительные",
+-      },
+-    }
+-  },
+-  basic: {
+-    httpClient: {
+-      title: "HTTP-клиент",
+-      none: "HTTP-клиент не задан",
+-      version: "Версия HTTP",
+-      engine: "Движок",
+-      noFallback: "Отключить откат версии",
+-    },
+-    log: {
+-      title: "Журналы",
+-      level: "Уровень",
+-      output: "Вывод",
+-      timestamp: "Включить метку времени",
+-    },
+-    routing: {
+-      title: "Маршрутизация",
+-      defaultOut: "Исходящий по умолчанию",
+-      defaultIf: "Сетевой интерфейс по умолчанию",
+-      defaultRm: "Маршрут по умолчанию",
+-      defaultDns: "DNS по умолчанию",
+-      autoBind: "Автопривязка сетевого интерфейса",
+-    },
+-    exp: {
+-      storeFakeIp: "Хранить поддельный IP",
+-      extController: "Внешний контроллер",
+-      extUi: "Внешний интерфейс",
+-      extUiDownloadUrl: "URL загрузки интерфейса",
+-      extUiDownloadDetour: "Обход загрузки интерфейса",
+-      secret: "Секрет",
+-      defaultMode: "Режим по умолчанию",
+-      allowOrigin: "Разрешить источник",
+-      allowPrivate: "Разрешить частную сеть",
+-      gcPercent: "Процент GC",
+-    },
+-  },
+-  quic: {
+-    idleTimeout: "Таймаут простоя",
+-    keepAlive: "Период Keep Alive",
+-    maxStreams: "Макс. одновременных потоков",
+-    streamWindow: "Окно приёма потока",
+-    connectionWindow: "Окно приёма соединения",
+-    initialPacketSize: "Начальный размер пакета",
+-    disableMtuDiscovery: "Отключить обнаружение MTU",
+-  },
+-  tls: {
+-    clientCa: "CA-сертификаты клиента",
+-    clientCert: "Сертификат клиента",
+-    clientKey: "Ключ клиента",
+-    clientPin: "SHA256 открытого ключа клиента",
+-    mutual: "Взаимный TLS",
+-    clientAuth: "Аутентификация клиента",
+-    clientCaPath: "Пути к CA клиента",
+-    clientCertPath: "Путь к сертификату клиента",
+-    clientKeyPath: "Путь к ключу клиента",
+-    enable: "Включить TLS",
+-    usePath: "Использовать путь",
+-    useText: "Использовать текст",
+-    certPath: "Путь к файлу сертификата",
+-    keyPath: "Путь к файлу ключа",
+-    cert: "Сертификат",
+-    key: "Ключ",
+-    options: "Параметры TLS",
+-    minVer: "Минимальная версия",
+-    maxVer: "Максимальная версия",
+-    cs: "Наборы шифров",
+-    privKey: "Приватный ключ",
+-    pubKey: "Публичный ключ",
+-    disableSni: "Отключить SNI",
+-    insecure: "Разрешить небезопасное",
+-    fragment: "Фрагментация",
+-    fragmentDelay: "Задержка фрагментации",
+-    recordFragment: "Фрагментация записей",
+-    store: "Корневое хранилище",
+-    ktls: "Ядро TLS",
+-    kernelTx: "TX",
+-    kernelRx: "RX",
+-    queryServerName: "ECH имя сервера для запроса",
+-    echPublicName: "Публичное имя ECH",
+-    echPublicNameAbout: "Публичное имя — это подставной SNI, который клиент отправляет в открытом виде, а настоящее имя сервера передаётся зашифрованным внутри ECH. Выберите неприметное имя, а не свой домен, иначе ECH ничего не скроет. Сам ключ всегда случайный; это имя встраивается в сгенерированную конфигурацию.",
+-    echQueryAbout: "«ECH имя сервера для запроса» действует, только если конфигурация пуста: тогда клиент получает её из DNS этого домена (запись HTTPS). Ключ, сгенерированный здесь, заполняет конфигурацию, и имя для запроса больше ни на что не влияет.",
+-    echQueryDisabled: "Не используется, пока ниже задана конфигурация. Очистите её, чтобы получать конфигурацию из DNS.",
+-    handshakeTimeout: "Тайм-аут рукопожатия",
+-    spoof: "Подмена SNI",
+-    spoofMethod: "Метод подмены",
+-    provider: {
+-      title: "Поставщик сертификатов",
+-      none: "Поставщик сертификатов не задан",
+-      endpoint: "Контрольная точка",
+-      endpointHint: "Оставьте пустым, чтобы использовать точку Tailscale этого узла",
+-      apiToken: "API-токен",
+-      originCaKey: "Ключ Origin CA",
+-      requestType: "Тип запроса",
+-      validity: "Запрошенный срок действия (дней)",
+-    },
+-    acme: {
+-      options: "Параметры ACME",
+-      dataDir: "Каталог данных",
+-      defaultDomain: "Домен по умолчанию",
+-      disableChallenges: "Отключить вызовы",
+-      httpChallenge: "Отключить HTTP вызов",
+-      tlsChallenge: "Отключить TLS вызов",
+-      altPorts: "Альтернативные порты",
+-      altHport: "Альтернативный HTTP порт",
+-      altTport: "Альтернативный TLS порт",
+-      caProvider: "Поставщик CA",
+-      customCa: "Пользовательский поставщик CA",
+-      extAcc: "Внешний аккаунт",
+-      dns01: "DNS01 вызов",
+-      dns01Provider: "Поставщик DNS01 вызова",
+-      dns01Params: {
+-        api_token: "API Токен",
+-        zone_token: "Токен зоны",
+-        access_key_id: "ID ключа доступа",
+-        access_key_secret: "Секрет ключа доступа",
+-        region_id: "ID региона",
+-        security_token: "Токен безопасности",
+-        username: "Имя пользователя",
+-        password: "Пароль",
+-        subdomain: "Поддомен",
+-        server_url: "URL сервера",
+-      },
+-    },
+-  },
+-  sessions: {
+-    title: "Активные соединения",
+-    source: "Источник",
+-    destination: "Назначение",
+-    duration: "Длительность",
+-    closeAll: "Отключить",
+-    empty: "Нет активных соединений",
+-  },
+-  stats: {
+-    upload: "Загрузка",
+-    download: "Скачивание",
+-    volume: "Объем",
+-    usage: "Использование",
+-    enable: "Включить статистику",
+-    graphTitle: "График трафика",
+-    autoRefresh: "Автообновление",
+-    from: "С",
+-    to: "По",
+-    B: "Б",
+-    KB: "КБ",
+-    MB: "МБ",
+-    GB: "ГБ",
+-    TB: "ТБ",
+-    PB: "ПБ",
+-    p: "п",
+-    Kp: "Кп",
+-    Mp: "Мп",
+-    Gp: "Гп",
+-    Mbps: "Мб/с",
+-  },
+-  date: {
+-    expiry: "Срок действия",
+-    expired: "Истек",
+-    created: "Создан",
+-    lastOnline: "Последнее подключение",
+-    d: "д",
+-    h: "ч",
+-    m: "м",
+-    s: "с",
+-    ms: "мс",
+-  },
+-}
+- 
+-
+-
+-
+diff --git a/src/locales/vi.ts b/src/locales/vi.ts
+deleted file mode 100644
+index 5372e48..0000000
+--- a/src/locales/vi.ts
++++ /dev/null
+@@ -1,875 +0,0 @@
+-export default {
+-  success: "Thành công",
+-  failed: "Thất bại",
+-  enable: "Kích hoạt",
+-  disable: "Vô hiệu hóa",
+-  none: "Không",
+-  all: "Tất cả",
+-  loading: "Đang tải...",
+-  confirm: "Bạn chắc chắn chứ?",
+-  yes: "có",
+-  no: "không",
+-  unlimited: "vô hạn",
+-  type: "Loại",
+-  protocol: "Giao thức",
+-  submit: "Gửi",
+-  reset: "Đặt lại",
+-  now: "Hiện tại",
+-  network: "Mạng",
+-  copyToClipboard: "Sao chép vào clipboard",
+-  docs: "Tài liệu",
+-  donate: "Ủng hộ dự án ❤️",
+-  noData: "Không có dữ liệu!",
+-  invalidLogin: "Đăng nhập không hợp lệ!",
+-  online: "Trực tuyến",
+-  version: "Phiên bản",
+-  email: "Email",
+-  commaSeparated: "(được phân tách bằng dấu phẩy)",
+-  count: "Đếm",
+-  template: "Mẫu",
+-  editor: "Bản sử dụng",
+-  error: {
+-    dplData: "Dữ liệu trùng lặp",
+-    core: "Lỗi Sing-Box",
+-    invalidData: "Dữ liệu khỏ hợp lệ",
+-  },
+-  update: {
+-    available: "Phiên bản mới v{version}",
+-    hint: "Đã cài: v{current}",
+-    title: "Cập nhật S-UI",
+-    notes: "Ghi chú phát hành",
+-    now: "Cập nhật ngay",
+-    confirm: "Tải và cài phiên bản mới rồi khởi động lại bảng điều khiển? Người dùng sẽ bị ngắt kết nối vài giây.",
+-    systemdHint: "Phiên bản mới được tải từ GitHub, kiểm tra bằng checksum đã công bố rồi cài đặt. Sau đó bảng điều khiển khởi động lại.",
+-    restarting: "Đang cài đặt và khởi động lại. Trang sẽ tự tải lại khi bảng điều khiển hoạt động trở lại.",
+-    timeout: "Bảng điều khiển không khởi động lại được. Kiểm tra trên máy chủ: systemctl status s-ui",
+-    dockerHint: "Bảng điều khiển chạy trong Docker và không thể tự thay image. Hãy kéo image mới và tạo lại container từ máy chủ:",
+-    manualHint: "Bản cài này không thể cập nhật từ bảng điều khiển. Chạy lệnh sau trên máy chủ:",
+-  },
+-  theme: {
+-    light: "Nhật",
+-    dark: "Xanh",
+-    system: "Phòng bán",
+-  },
+-  pages: {
+-    login: "Đăng nhập",
+-    home: "Trang chủ",
+-    inbounds: "Đầu Vào",
+-    outbounds: "Đầu ra",
+-    services: "Thiết bị",
+-    endpoints: "Câu hình",
+-    clients: "Khách hàng",
+-    rules: "Quy tắc",
+-    tls: "Cài đặt TLS",
+-    basics: "Cơ bản",
+-    dns: "DNS",
+-    admins: "Quản trị viên",
+-    settings: "Cài đặt",
+-  },
+-  main: {
+-    tiles: "OHB",
+-    gauges: "Đồng hồ đo",
+-    charts: "Biểu đồ",
+-    infos: "Thông tin",
+-    gauge: {
+-      cpu: "Đồng hồ CPU",
+-      mem: "Đồng hồ RAM",
+-      dsk: "Đồng hồ Disk",
+-      swp: "Đồng hồ Swap",
+-    },
+-    chart: {
+-      cpu: "Máy theo dõi CPU",
+-      mem: "Máy theo dõi RAM",
+-      net: "Băng thông mạng",
+-      pnet: "Gói mạng",
+-      dio: "Disk I/O",
+-    },
+-    info: {
+-      sys: "Thông tin hệ thống",
+-      sbd: "Thông tin Sing-Box",
+-      host: "Máy chủ",
+-      cpu: "CPU",
+-      core: "Nhân",
+-      uptime: "Thời gian hoạt động",
+-      startupTime: "Thời gian khởi động",
+-      threads: "Luồng",
+-      memory: "Bộ nhớ",
+-      running: "Đang chạy"
+-    },
+-    backup: {
+-      title: "Sao lưu và khôi phục",
+-      backup: "Tải xuống bản sao lưu",
+-      restore: "Khôi phục bản sao lưu",
+-      exclStats: "Loại trừ các biểu đồ",
+-      exclChanges: "Loại trừ các thay đổi",
+-      sbConfig: "Tải xuống cấu hình Sing-Box",
+-      uploading: "Đang tải lên và kiểm tra bản sao lưu…",
+-      restarting: "Đã khôi phục bản sao lưu. Đang chờ bảng điều khiển khởi động lại…",
+-      restored: "Bảng điều khiển đã hoạt động trở lại. Hãy đăng nhập bằng tài khoản quản trị trong bản sao lưu.",
+-      tlsCleared: "Không thể tải các tệp chứng chỉ trong bản sao lưu trên máy chủ này, vì vậy HTTPS đã tắt cho: {servers}. Hãy đặt đường dẫn chứng chỉ mới trong Cài đặt.",
+-      moved: "Cài đặt trong bản sao lưu chuyển bảng điều khiển sang {url}",
+-      openPanel: "Mở bảng điều khiển",
+-      notBack: "Bảng điều khiển không khởi động lại trong vòng một phút. Kiểm tra nhật ký dịch vụ bằng lệnh: s-ui log",
+-    },
+-    stats: {
+-      title: "Sử dụng và số lượng",
+-      totalUsage: "Tổng sử dụng",
+-    },
+-  },
+-  objects: {
+-    inbound: "Đầu Vào",
+-    client: "Máy Khách hàng",
+-    outbound: "Đầu Ra",
+-    endpoint: "Điểm cuối",
+-    config: "Câu hình",
+-    rule: "Quy tắc",
+-    ruleset: "Bộ quy tắc",
+-    service: "Dịch vụ",
+-    dnsserver: "Máy chủ DNS",
+-    dnsrule: "Quy tắc DNS",
+-    user: "Người dùng",
+-    tag: "Thẻ",
+-    listen: "Nghe",
+-    dial: "Quay số",
+-    tls: "TLS",
+-    multiplex: "Ghép đa truyền thông ",
+-    transport: "Giao thông",
+-    headers: "Tiêu đề",
+-    key: "Chìa khóa",
+-    value: "Giá trị",
+-  },
+-  actions: {
+-    action: "Hành động",
+-    add: "Thêm",
+-    addbulk: "Thêm Hàng loạt",
+-    editbulk: "Chỉnh sửa hàng loạt",
+-    delbulk: "Xóa hàng loạt",
+-    resetTraffic: "Đặt lại toàn bộ lưu lượng",
+-    new: "Mới",
+-    edit: "Chỉnh sửa",
+-    del: "Xóa",
+-    clone: "Nhân bản",
+-    test: "Kiểm tra",
+-    testAll: "Kiểm tra tất cả",
+-    save: "Lưu",
+-    update: "Cập nhật",
+-    submit: "Gửi",
+-    set: "Đặt",
+-    generate: "Tạo ra",
+-    disable: "Vô hiệu hóa",
+-    close: "Đóng",
+-    apply: "Áp dụng",
+-    restartApp: "Khởi động lại ứng dụng",
+-    stopCore: "Dừng lõi",
+-    startCore: "Chạy lõi",
+-    restartSb: "Khởi động lại Singbox",
+-    closeSessions: "Ngắt kết nối người dùng",
+-    moveUp: "Di chuyển lên",
+-    moveDown: "Di chuyển xuống",
+-  },
+-  urlTest: {
+-    custom: "URL kiểm tra tùy chỉnh",
+-    url: "URL kiểm tra",
+-    invalid: "Phải là URL http(s)",
+-  },
+-  login: {
+-    title: "Đăng nhập",
+-    username: "Tên người dùng",
+-    unRules: "Tên người dùng không thể trống",
+-    password: "Mật khẩu",
+-    pwRules: "Mật khẩu không thể trống",
+-  },
+-  a11y: {
+-    menu: "Menu",
+-    language: "Ngôn ngữ",
+-    theme: "Giao diện",
+-    filter: "Bộ lọc",
+-    tools: "Công cụ",
+-    download: "Tải xuống",
+-    qrCode: "Mã QR",
+-  },
+-  menu: {
+-    logout: "Đăng xuất",
+-  },
+-  admin: {
+-    changeCred: "Thay đổi thông tin đăng nhập",
+-    oldPass: "Mật khẩu hiện tại",
+-    newUname: "Tên người dùng mới",
+-    newPass: "Mật khẩu mới",
+-    lastLogin: "Lân đăng nhập cuôi",
+-    date: "Ngày",
+-    time: "Thời gian",
+-    changes: "Thay đổi",
+-    actor: "Diễn viên",
+-    key: "Khóa",
+-    action: "Hành động",
+-    api: {
+-      title: "Mã thông báo API",
+-      msg: "Vui lòng sao chép mã thông báo bên dưới và lưu trữ nó ở nơi an toàn. Nó sẽ không được hiển thị lại.",
+-      token: "Mã thông báo"
+-    },
+-  },
+-  setting: {
+-    maintenance: "Bảo trì",
+-    maintenanceOnHint: "Lõi đang dừng: client không thể kết nối cho đến khi chạy lại",
+-    maintenanceConfirm: "Dừng lõi? Mọi client sẽ bị ngắt và không thể kết nối lại cho đến khi bạn chạy lại.",
+-    maintenanceOn: "Đã dừng lõi",
+-    maintenanceOff: "Đã chạy lõi",
+-    interface: "Giao diện",
+-    sub: "Đăng ký",
+-    addr: "Địa chỉ",
+-    port: "Cổng",
+-    webPath: "Đường dẫn gốc",
+-    domain: "Miền",
+-    sslKey: "Đường dẫn khóa SSL",
+-    sslCert: "Đường dẫn chứng chỉ SSL",
+-    webUri: "URI bảng điều khiển",
+-    sessionAge: "Tuổi tối đa của phiên",
+-    trafficAge: "Tuổi lưu thông tối đa",
+-    statsBucketSeconds: "Khoảng lấy mẫu lưu lượng",
+-    statsBucketSecondsHint: "Bản ghi lưu lượng được gộp theo số giây này; lớn hơn = ít dòng hơn, độ phân giải biểu đồ thấp hơn",
+-    timeLoc: "Vị trí múi giờ",
+-    globalReset: "Đặt lại toàn bộ lưu lượng (cron)",
+-    globalResetHint: "Lịch cron; để trống = tắt",
+-    subEncode: "Kích hoạt mã hóa",
+-    subInfo: "Kích hoạt thông tin khách hàng",
+-    subRemarkPrefix: "Ghi chú client trong tên node",
+-    path: "Đường dẫn mặc định",
+-    update: "Thời gian cập nhật tự động",
+-    subUri: "URI đăng ký",
+-    subCustomHeaders: "Tiêu đề HTTP tùy chỉnh",
+-    subCustomHeadersHint: "Tiêu đề thêm cho mọi đăng ký, mỗi dòng một \"Name: value\"; dòng bắt đầu bằng # bị bỏ qua",
+-    jsonSub: "Đăng ký JSON",
+-    toProxy: "Chuyển hướng tới Proxy",
+-    defaultRules: "Quy tắc mặc định",
+-    toDirect: "Chuyển hướng tới Trực tiếp",
+-    routeFinal: "Đầu ra cuối cùng",
+-    toBlock: "Chuyển hướng tới Chặn",
+-    timestamp: "Dấu thời gian",
+-    globalDns: "DNS Toàn cầu",
+-    directDns: "DNS Trực tiếp",
+-    toDirectDns: "Chuyển hướng tới DNS Trực tiếp",
+-    jsonSubOptions: "Tùy chọn Khác",
+-    excludePkg: "Loại trừ Gói",
+-    clashSub: "Clash đăng ký",
+-    mixedPort: "Cổng khóa",
+-    tun: "Tun đăng ký",
+-    clashNoDefGrp: "Tắt nhóm mặc định",
+-    clashSprtAll: "Hỗ trợ 'all'",
+-    clashUdp: "Bật UDP theo mặc định",
+-  },
+-  client: {
+-    name: "Tên",
+-    desc: "Mô tả",
+-    group: "Nhóm",
+-    remark: "Ghi chú",
+-    inboundTags: "Thẻ đầu vào",
+-    basics: "Cơ bản",
+-    config: "Cấu hình",
+-    links: "Liên kết",
+-    external: "Liên kết bên ngoài",
+-    sub: "Đăng ký bên ngoài",
+-    delayStart: "Trì hoãn bắt đầu",
+-    autoReset: "Tự động đặt lại",
+-    resetDays: "Số ngày đặt lại",
+-    nextReset: "Đặt lại lần sau",
+-  },
+-  bulk: {
+-    order: "Sắp xếp",
+-    random: "Ngẫu nhiên",
+-    changeLimits: "Thay đổi giới hạn",
+-    addInbounds: "Thêm inbound",
+-    removeInbounds: "Xóa inbound",
+-    addDays: "Thêm ngày",
+-    addVolume: "Thêm dung lượng",
+-  },
+-  types: {
+-    openconnect: {
+-      server: "Máy chủ",
+-      flavor: "Loại máy chủ",
+-      interfaceName: "Tên giao diện",
+-      authGroup: "Nhóm xác thực",
+-      cookie: "Cookie",
+-      udpTimeout: "Thời gian chờ UDP",
+-      system: "Giao diện hệ thống",
+-      noUdp: "Tắt UDP (DTLS)",
+-      ipv6Disabled: "Tắt IPv6",
+-      options: "Tùy chọn OpenConnect",
+-      tls: {
+-        ca: "Tổ chức chứng thực (CA)",
+-        caPath: "Đường dẫn CA",
+-        caHint: "Gốc tin cậy cho chứng chỉ máy chủ. Để trống để tin cậy kho hệ thống",
+-        serverName: "Tên máy chủ mong đợi",
+-        clientKeyPassword: "Mật khẩu khoá client",
+-        peerFingerprintHint: "SHA256 của chứng chỉ máy chủ, dạng hex thường",
+-        systemTrustDisabled: "Bỏ qua kho tin cậy hệ thống",
+-      },
+-    },
+-    openvpn: {
+-      peerAddress: "Địa chỉ peer",
+-      peerAddressIpv6: "Địa chỉ peer (IPv6)",
+-      server: "Máy chủ",
+-      serverPort: "Cổng máy chủ",
+-      mode: "Chế độ",
+-      interfaceName: "Tên giao diện",
+-      maxClients: "Số client tối đa",
+-      address: "Địa chỉ",
+-      staticKeyPath: "Đường dẫn khóa tĩnh",
+-      keyDirection: "Hướng khóa",
+-      cipher: "Mã hóa",
+-      auth: "Thuật toán xác thực",
+-      system: "Giao diện hệ thống",
+-      duplicateCn: "Cho phép trùng CN",
+-      dataCiphers: "Mã hoá dữ liệu",
+-      dataCiphersFallback: "Mã hoá dữ liệu dự phòng",
+-      options: "Tùy chọn OpenVPN",
+-      credentials: "Thông tin đăng nhập",
+-      tls: {
+-        ca: "Tổ chức chứng thực (CA)",
+-        caPath: "Đường dẫn CA",
+-        caHint: "CA đã ký chứng chỉ máy chủ. Bắt buộc trừ khi đặt vân tay đối tác",
+-        clientCa: "Chứng chỉ CA của client",
+-        clientCaPath: "Đường dẫn CA của client",
+-        verifyClient: "Xác minh chứng chỉ client",
+-        verifyClientHint: "Trừ khi chọn None, máy chủ yêu cầu chứng chỉ từ mọi client và khi đó cần CA bên dưới",
+-        crlPath: "Đường dẫn CRL",
+-        peerFingerprint: "Vân tay đối tác",
+-        peerFingerprintHint: "SHA256 của chứng chỉ đối tác: 64 ký tự hex thường, không dấu hai chấm. Có thể dùng thay cho CA",
+-        serverName: "Tên máy chủ mong đợi",
+-        remoteCertificateTls: "Mục đích chứng chỉ đối tác",
+-        certificateProfile: "Hồ sơ chứng chỉ",
+-        controlWrap: "Bọc kênh điều khiển",
+-        controlWrapKey: "Khoá kênh điều khiển",
+-        controlWrapKeyHint: "Đây là khoá tĩnh OpenVPN, không phải chứng chỉ. Tạo tại đây và đưa cùng khoá đó cho phía bên kia",
+-        controlWrapKeyPath: "Đường dẫn khoá kênh điều khiển",
+-      },
+-    },
+-    snell: {
+-      version: "Phiên bản",
+-      psk: "Khóa chia sẻ",
+-      userKey: "Khóa người dùng",
+-      obfsMode: "Làm rối",
+-      obfsHost: "Host làm rối",
+-      mode: "Chế độ",
+-      reuse: "Dùng lại kết nối",
+-    },
+-    cloudflared: {
+-      token: "Token đường hầm",
+-      protocol: "Giao thức",
+-      haConnections: "Kết nối HA",
+-      edgeIpVersion: "Phiên bản IP biên",
+-      datagramVersion: "Phiên bản datagram",
+-      gracePeriod: "Thời gian ân hạn",
+-      region: "Khu vực",
+-      postQuantum: "Hậu lượng tử",
+-    },
+-    bridge: {
+-      interface: "Giao diện",
+-      bridgeName: "Tên cầu nối",
+-      tableIndex: "Chỉ mục bảng iproute2",
+-      ruleIndex: "Chỉ mục quy tắc iproute2",
+-    },
+-    api: {
+-      secret: "Khóa bí mật",
+-      allowOrigin: "Nguồn được phép",
+-      allowPrivateNetwork: "Cho phép mạng riêng",
+-      dashboard: "Bảng điều khiển",
+-      dashboardPath: "Đường dẫn bảng điều khiển",
+-      dashboardDownload: "Tải bảng điều khiển",
+-      dashboardUrl: "URL tải bảng điều khiển",
+-    },
+-    oomKiller: {
+-      memoryLimit: "Giới hạn bộ nhớ",
+-      safetyMargin: "Biên an toàn",
+-      minInterval: "Khoảng tối thiểu",
+-      maxInterval: "Khoảng tối đa",
+-    },
+-    un: "Tên người dùng",
+-    pw: "Mật khẩu",
+-    direct: {
+-      overrideAddr: "Ghi đè Địa chỉ",
+-      overridePort: "Ghi đè Cổng",
+-    },
+-    hy: {
+-      obfs: "Mật khẩu đã được Ẩn",
+-      minPacketSize: "Kích thước gói tối thiểu",
+-      maxPacketSize: "Kích thước gói tối đa",
+-      auth: "Mật khẩu Xác thực",
+-      hyOptions: "Tùy chọn Hysteria",
+-      hy2Options: "Tùy chọn Hysteria2",
+-      ignoreBw: "Bỏ qua Băng thông của Client",
+-      realm: "Realm (Vượt NAT)",
+-      realmUrl: "URL máy chủ Realm",
+-      realmId: "ID Realm",
+-      token: "Token",
+-      clientToken: "Token của Client",
+-      stunServers: "Máy chủ STUN",
+-      portMapping: "Ánh xạ cổng (UPnP / NAT-PMP)",
+-      timeout: "Thời gian chờ",
+-      lifetime: "Thời hạn",
+-      maxRealms: "Số Realm tối đa",
+-    },
+-    shdwTls: {
+-      hs: "Máy chủ Handshake",
+-      addHS: "Thêm Máy chủ Handshake",
+-    },
+-    ssh: {
+-      passphrase: "Cụm từ mật khẩu",
+-      hostKey: "Khóa Máy chủ",
+-      algorithm: "Thuật toán Khóa",
+-      clientVer: "Phiên bản Client",
+-      options: "Tùy chọn SSH",
+-    },
+-    tor: {
+-      execPath: "Đường dẫn File thực thi",
+-      dataDir: "Thư mục Dữ liệu",
+-      extArgs: "Đối số Bổ sung",
+-    },
+-    tuic: {
+-      congControl: "Kiểm soát Tắc nghẽn",
+-      authTimeout: "Thời gian chờ Xác thực",
+-      hb: "Nhịp tim",
+-    },
+-    tun: {
+-      addr: "Địa chỉ",
+-      ifName: "Tên Giao diện",
+-      excludeMptcp: "Loại trừ MPTCP",
+-      fallbackRuleIndex: "Chỉ số quy tắc dự phòng iproute2",
+-      endpointIndependentNat: "NAT độc lập endpoint",
+-      routeAddr: "Địa chỉ định tuyến",
+-      routeExcludeAddr: "Địa chỉ loại trừ định tuyến",
+-    },
+-    vless: {
+-      flow: "Luồng",
+-      udpEnc: "Mã hóa Gói UDP",
+-    },
+-    vmess: {
+-      security: "Bảo mật",
+-      globalPadding: "Đệm Toàn cầu",
+-      authLen: "Chiều dài Mã hóa",
+-    },
+-    wg: {
+-      privKey: "Khóa Riêng tư",
+-      pubKey: "Khóa Công khai của Đối tác",
+-      psk: "Khóa được Chia sẻ trước",
+-      localIp: "IPs Cục bộ",
+-      worker: "Công nhân",
+-      ifName: "Tên Giao diện",
+-      sysIf: "Giao diện Hệ thống",
+-      options: "Tùy chọn Wireguard",
+-      allowedIp: "IPs được Phép",
+-      peer: "Đối tác",
+-      peers: "Đối tác",
+-      server: "Máy chủ",
+-    },
+-    lb: {
+-      defaultOut: "Đầu ra Mặc định",
+-      interruptConn: "Ngắt kết nối hiện tại",
+-      testUrl: "URL Kiểm tra",
+-      interval: "Khoảng thời gian",
+-      tolerance: "Sự dung hòa",
+-      urlTestOptions: "Tùy chọn URLTest",
+-    },
+-    ts: {
+-      options: "Tùy chọn Tailscale",
+-      stateDir: "Thư mục Trạng thái",
+-      authKey: "Khóa Xác thực",
+-      relayServer: "Máy chủ chuyển tiếp",
+-      relayServerPort: "Cổng máy chủ chuyển tiếp",
+-      relayEndpoints: "Điểm cuối tĩnh chuyển tiếp",
+-      systemInterface: "Giao diện hệ thống",
+-      sysIfName: "Tên giao diện",
+-      sysIfMtu: "MTU giao diện",
+-      controlUrl: "URL Cấu hình",
+-      ephemeral: "Tạm thời",
+-      hostname: "Tên máy chủ",
+-      acceptRoutes: "Chấp nhận Đường dẫn",
+-      exitNode: "Nút thoát",
+-      allowLanAccess: "Cho phép Truy cập LAN",
+-      advRoutes: "Quảng bá Đường dẫn",
+-      advExitNode: "Quảng bá Nút thoát",
+-      udpTimeout: "Thời gian Chờ UDP",
+-    },
+-    ocm: {
+-      credentialPath: "Đường dẫn Thông tin xác thực",
+-      usagesPath: "Đường dẫn Thống kê",
+-      users: "Người dùng",
+-      userName: "Tên",
+-      userToken: "Token",
+-    },
+-    ccm: {
+-      credentialPath: "Đường dẫn Thông tin xác thực",
+-      usagesPath: "Đường dẫn Thống kê",
+-      users: "Người dùng",
+-      userName: "Tên",
+-      userToken: "Token",
+-    },
+-    derp: {
+-      configPath: "Đường dẫn Cấu hình",
+-      verifyClientEndpoint: "Điểm cuối Xác minh Máy khách",
+-      verifyClientUrl: "URL Xác minh Máy khách",
+-      meshWith: "Kết nối Mesh với",
+-      meshPsk: "Khóa PSK Mesh",
+-      meshPskFile: "Tệp Khóa PSK Mesh",
+-      stun: "Máy chủ STUN",
+-      options: "Tùy chọn DERP",
+-    },
+-    naive: {
+-      insecureConcurrency: "Đồng thời không an toàn",
+-      quic: "QUIC",
+-      quicCongestion: "Điều khiển tắc nghẽn QUIC",
+-      udpOverTcp: "UDP qua TCP",
+-    },
+-    anytls: {
+-      idleInterval: "Khoảng kiểm tra phiên nhàn rỗi",
+-      idleTimeout: "Thời gian chờ phiên nhàn rỗi",
+-      minIdle: "Số phiên nhàn rỗi tối thiểu",
+-      paddingDefault: "Mặc định",
+-      paddingRandom: "Ngẫu nhiên",
+-      paddingCustom: "Tùy chỉnh"
+-    },
+-  },
+-  in: {
+-    addr: "Địa chỉ",
+-    port: "Cổng",
+-    ssMethod: "Phương thức",
+-    ssManageable: "Quản lý được",
+-    sSide: "Phía Máy chủ",
+-    cSide: "Phía Khách hàng",
+-    multiDomain: "Nhiều Tên miền",
+-    remark: "Ghi chú",
+-    mdOption: "Tùy chọn Nhiều Tên miền",
+-  },
+-  listen: {
+-    options: "Tùy chọn Nghe",
+-    tcpOptions: "Tùy chọn TCP",
+-    udpOptions: "Tùy chọn UDP",
+-    detour: "Lạc đạo",
+-    detourText: "Chuyển tiếp tới đầu vào",
+-    disableTcpKeepAlive: "Tắt TCP Keep Alive",
+-    tcpKeepAlive: "TCP Keep Alive",
+-    tcpKeepAliveInterval: "Khoảng thời gian TCP Keep Alive",
+-  },
+-  dial: {
+-    bindIf: "Ràng buộc tới Giao diện Mạng",
+-    bindIp4: "Ràng buộc tới IPv4",
+-    bindIp6: "Ràng buộc tới IPv6",
+-    bindNoPort: "Ràng buộc địa chỉ không cổng",
+-    reuseAddr: "Sử dụng lại Địa chỉ Nghe",
+-    connTimeout: "Thời gian Chờ Kết nối",
+-    disableTcpKeepAlive: "Tắt TCP Keep Alive",
+-    tcpKeepAlive: "TCP Keep Alive",
+-    tcpKeepAliveInterval: "Khoảng thời gian TCP Keep Alive",
+-    domainResolver: "Trình phân giải Tên miền",
+-    options: "Tùy chọn Gọi",
+-    detourText: "Chuyển tiếp tới thư đi",
+-  },
+-  transport: {
+-    enable: "Kích hoạt vận chuyển",
+-    host: "Máy chủ",
+-    hosts: "Máy chủ",
+-    path: "Đường dẫn",
+-    httpMethod: "Phương thức Yêu cầu",
+-    idleTimeout: "Thời gian Chờ Chờ đợi",
+-    pingTimeout: "Thời gian Chờ Ping",
+-    grpcServiceName: "Tên Dịch vụ",
+-    grpcServiceNameSlash: "Chứa \"/\": hầu hết client (Xray, sing-box) sẽ không kết nối được. Chỉ dùng chữ, số và - _ .",
+-    grpcPws: "Cho phép mà không Có Luồng",
+-  },
+-  mux: {
+-    enable: "Bật Multiplex",
+-    maxConn: "Số kết nối Tối đa",
+-    minStr: "Số Luồng Tối thiểu",
+-    maxStr: "Số Luồng Tối đa",
+-    padding: "Chỉ đệm",
+-    enableBrutal: "Bật Brutal",
+-  },
+-  out: {
+-    addr: "Địa chỉ Máy chủ",
+-    port: "Cổng Máy chủ",
+-    addUrlTest: "Thêm URLTest",
+-    delay: "Độ trễ",
+-  },
+-  rule: {
+-    add: "Thêm Quy tắc",
+-    simple: "Đơn giản",
+-    logical: "Logic",
+-    mode: "Chế độ",
+-    invert: "Nghịch đảo",
+-    ipVer: "Phiên bản IP",
+-    domain: "Tên miền",
+-    domainSufix: "Hậu tố Miền",
+-    domainKw: "Từ khóa Miền",
+-    domainRgx: "Regex Miền",
+-    ip: "CIDRs IP",
+-    privateIp: "Dải IP Không hợp lệ",
+-    port: "Cổng",
+-    portRange: "Dải Cổng",
+-    srcCidr: "CIDRs IP Nguồn",
+-    srcPrivateIp: "IP Nguồn Không hợp lệ",
+-    srcPort: "Cổng Nguồn",
+-    srcPortRange: "Dải Cổng Nguồn",
+-    ruleset: "Bộ quy tắc",
+-    rulesetMatchSrc: "Bộ quy tắc IPcidr Phù hợp Nguồn",
+-    preferredBy: "Ưu tiên theo đầu ra",
+-    interfaceAddr: "Địa chỉ giao diện",
+-    process: "Tiến trình",
+-    options: "Tùy chọn Quy tắc",
+-    domainRules: "Tên miền/IP",
+-    srcIpRules: "IP Nguồn",
+-    srcPortRules: "Cổng Nguồn",
+-    udpDisableDomainUnmapping: "Không màm mạng tiền lập tên miền",
+-    udpConnect: "Kết nối UDP",
+-    udpTimeout: "Thời gian Chờ UDP",
+-    method: "Phương pháp",
+-    noDrop: "Không Tháp",
+-    sniffer: "Kiểm tra Sniffer",
+-    timeout: "Thời gian Chờ Sniffing",
+-    strategy: "Chiến lệ",
+-    etaHint: "Mỗi dòng một mục. Dòng trống và mục trùng lặp sẽ bị bỏ qua.",
+-    import: {
+-      title: "Nhập hàng loạt bộ quy tắc",
+-      rulesTitle: "Nhập quy tắc",
+-      urlsHint: "Một URL mỗi dòng. Thẻ được lấy từ tên tệp (không gồm phần mở rộng).",
+-      fileHint: "Tải lên tệp .txt chứa URL, mỗi dòng một URL.",
+-      jsonHint: "Dán đối tượng JSON có mảng rules và/hoặc rule_set. Có thể dán cả khối \"route\": {'{'}...{'}'} hoặc chỉ nội dung bên trong.",
+-      fileJsonHint: "Tải lên tệp .json có khối route.",
+-      urlHint: "Nhập liên kết trực tiếp tới tệp JSON (ví dụ liên kết raw GitHub).",
+-      preview: "Xem trước",
+-      skipped: "đã tồn tại, hiển thị màu xám",
+-      conflict: "Phát hiện xung đột",
+-      merge: "Gộp — thêm quy tắc đã nhập (bỏ qua thẻ bộ trùng)",
+-      replace: "Thay thế — xóa quy tắc và bộ hiện có, nhập lại",
+-      pasteUrls: "Dán URL",
+-      uploadTxt: "Tải lên .txt",
+-      uploadFile: "Tải lên tệp",
+-      fromUrl: "Theo URL",
+-      selectTxt: "Chọn tệp .txt",
+-      selectJson: "Chọn tệp .json",
+-      parse: "Phân tích",
+-      conflictDesc: "Cấu hình đã có {rules} quy tắc và {rulesets} bộ quy tắc. Chọn thao tác:",
+-      finalOutbound: "Outbound mặc định (final)",
+-      applyFinal: "Áp dụng làm outbound mặc định",
+-      errNoArrays: 'Không tìm thấy mảng "rules" hoặc "rule_set".',
+-      errJsonParse: "Lỗi phân tích JSON: {message}",
+-      errNoArraysFetched: 'Không tìm thấy "rules" hoặc "rule_set" trong JSON đã tải.',
+-      errFetch: "Lỗi tải: {message}",
+-      errNoFile: "Chưa chọn tệp.",
+-      errNoArraysInFile: 'Không tìm thấy "rules" hoặc "rule_set" trong tệp.',
+-    },
+-  },
+-  ruleset: {
+-    add: "Thêm Bộ quy tắc",
+-    preset: "Bộ quy tắc có sẵn",
+-    routeTo: "Định tuyến tới outbound",
+-    format: "Định dạng Dữ liệu",
+-    interval: "Khoảng cách Cập nhật",
+-    remote: "Xa",
+-    local: "Cục bộ",
+-  },
+-  dns: {
+-    add: "Thêm Máy chủ DNS",
+-    title: "Máy chủ DNS",
+-    final: "Cuối cùng",
+-    server: "Máy chủ",
+-    firstServer: "Máy chủ Đầu tiên",
+-    cacheCapacity: "Nội dung bộ nhớ",
+-    disableCache: "Vô hiệu hóa bộ nhớ đệm",
+-    disableExpire: "Vô hiệu hóa hệ thống",
+-    reverseMapping: "Màm mạng tên lập",
+-    domainStrategy: "Chiến lược Domain",
+-    local: { preferGo: "Ưu tiên Go" },
+-    rule: {
+-      add: "Thêm Quy tắc DNS",
+-      title: "Quy tắc DNS",
+-      inet4Range: "Dải CIDR IPv4",
+-      inet6Range: "Dải CIDR IPv6",
+-      acceptDefault: "Chấp nhận Mặc định",
+-      action: {
+-        title: "Hành động",
+-        route: "Định tuyến",
+-        routeOptions: "Tùy chọn định tuyến",
+-        reject: "Từ chối",
+-        predefined: "Định nghĩa sẵn",
+-        rewriteTtl: "Ghi đè TTL",
+-        clientSubnet: "Subnet của máy khách",
+-        rcode: "Máy chủ tên",
+-        rcodes: {
+-          noError: "OK",
+-          formerr: "Yêu cầu không hợp lệ",
+-          servFail: "Lỗi máy chủ",
+-          nxDomain: "Không tìm thấy",
+-          refused: "Bị từ chối",
+-          notImp: "Chưa được hỗ trợ"
+-        },
+-        answer: "Câu trả lời",
+-        ns: "Máy chủ tên",
+-        extra: "Bổ sung"
+-      }
+-    }
+-  },
+-  basic: {
+-    httpClient: {
+-      title: "HTTP Client",
+-      none: "Chưa có HTTP client nào",
+-      version: "Phiên bản HTTP",
+-      engine: "Engine",
+-      noFallback: "Tắt dự phòng phiên bản",
+-    },
+-    log: {
+-      title: "Nhật ký",
+-      level: "Mức độ",
+-      output: "Đầu ra",
+-      timestamp: "Bật Dấu thời gian",
+-    },
+-    routing: {
+-      title: "Định tuyến",
+-      defaultOut: "Ra ngoài Mặc định",
+-      defaultIf: "NIC Mặc định",
+-      defaultRm: "Đánh dấu Định tuyến Mặc định",
+-      defaultDns: "Máy chủ DNS Mặc định",
+-      autoBind: "Tự động Ràng buộc NIC",
+-    },
+-    exp: {
+-      storeFakeIp: "Lưu IP Giả mạo",
+-      extController: "Trình điều khiển bên ngoài",
+-      extUi: "Giao diện người dùng bên ngoài",
+-      extUiDownloadUrl: "URL tải giao diện",
+-      extUiDownloadDetour: "Chuyển hướng tải giao diện",
+-      secret: "Mã bí mật",
+-      defaultMode: "Chế độ mặc định",
+-      allowOrigin: "Cho phép nguồn gốc",
+-      allowPrivate: "Cho phép mạng riêng",
+-      gcPercent: "Phần trăm GC",
+-    },
+-  },
+-  quic: {
+-    idleTimeout: "Thời gian chờ nhàn rỗi",
+-    keepAlive: "Chu kỳ Keep Alive",
+-    maxStreams: "Số luồng đồng thời tối đa",
+-    streamWindow: "Cửa sổ nhận luồng",
+-    connectionWindow: "Cửa sổ nhận kết nối",
+-    initialPacketSize: "Kích thước gói ban đầu",
+-    disableMtuDiscovery: "Tắt dò tìm MTU đường truyền",
+-  },
+-  tls : {
+-    clientCa: "Chứng chỉ CA của máy khách",
+-    clientCert: "Chứng chỉ máy khách",
+-    clientKey: "Khóa máy khách",
+-    clientPin: "SHA256 khóa công khai của máy khách",
+-    mutual: "TLS hai chiều",
+-    clientAuth: "Xác thực máy khách",
+-    clientCaPath: "Đường dẫn CA của máy khách",
+-    clientCertPath: "Đường dẫn chứng chỉ máy khách",
+-    clientKeyPath: "Đường dẫn khóa máy khách",
+-    enable: "Kích hoạt TLS",
+-    usePath: "Sử dụng đường dẫn",
+-    useText: "Sử dụng văn bản",
+-    certPath: "Đường dẫn tệp chứng chỉ",
+-    keyPath: "Đường dẫn tệp khóa",
+-    cert: "Chứng chỉ",
+-    key: "Khóa",
+-    options: "Tùy chọn TLS",
+-    minVer: "Phiên bản Tối thiểu",
+-    maxVer: "Phiên bản Tối đa",
+-    cs: "Các bộ mã hóa",
+-    privKey: "Khóa riêng",
+-    pubKey: "Khóa Công khai",
+-    disableSni: "Tắt SNI",
+-    insecure: "Cho phép Không an toàn",
+-    fragment: "Kiểm tra hệ thống",
+-    fragmentDelay: "Khoảng thời gian hệ thống",
+-    recordFragment: "Kiểm tra bộ nhớ",
+-    store: "Kho lưu trữ gốc",
+-    ktls: "TLS nhân",
+-    kernelTx: "TX",
+-    kernelRx: "RX",
+-    queryServerName: "Tên máy chủ truy vấn ECH",
+-    echPublicName: "Tên công khai ECH",
+-    echPublicNameAbout: "Tên công khai là SNI nghi trang mà client gửi ở dạng rõ, còn tên máy chủ thật được mã hóa bên trong ECH. Hãy dùng một tên thông thường, không phải tên miền của bạn, nếu không ECH sẽ không che giấu được gì. Bản thân khóa luôn ngẫu nhiên; tên này được nhúng vào cấu hình được tạo.",
+-    echQueryAbout: "Tên máy chủ truy vấn ECH chỉ có tác dụng khi cấu hình để trống: khi đó client lấy cấu hình từ DNS của tên miền đó (bản ghi HTTPS). Khóa được tạo ở đây sẽ điền cấu hình, nên tên truy vấn không còn tác dụng.",
+-    echQueryDisabled: "Không được dùng khi đã có cấu hình bên dưới. Xóa cấu hình để lấy từ DNS.",
+-    handshakeTimeout: "Thời gian chờ bắt tay",
+-    spoof: "Giả mạo SNI",
+-    spoofMethod: "Phương thức giả mạo",
+-    provider: {
+-      title: "Nhà cung cấp chứng chỉ",
+-      none: "Chưa có nhà cung cấp chứng chỉ nào",
+-      endpoint: "Điểm điều khiển",
+-      endpointHint: "Để trống để dùng điểm Tailscale của máy này",
+-      apiToken: "API Token",
+-      originCaKey: "Khóa Origin CA",
+-      requestType: "Loại yêu cầu",
+-      validity: "Thời hạn yêu cầu (ngày)",
+-    },
+-    acme: {
+-      options: "Tùy chọn ACME",
+-      dataDir: "Thư mục Dữ liệu",
+-      defaultDomain: "Tên miền Mặc định",
+-      disableChallenges: "Vô hiệu hóa Thách thức",
+-      httpChallenge: "Vô hiệu hóa Thách thức HTTP",
+-      tlsChallenge: "Vô hiệu hóa Thách thức TLS",
+-      altPorts: "Cổng Thay thế",
+-      altHport: "Cổng HTTP Thay thế",
+-      altTport: "Cổng TLS Thay thế",
+-      caProvider: "Nhà cung cấp CA",
+-      customCa: "Nhà cung cấp CA Tùy chỉnh",
+-      extAcc: "Tài khoản Bên ngoài",
+-      dns01: "Thách thức DNS01",
+-      dns01Provider: "Nhà cung cấp Thách thức DNS01",
+-      dns01Params: {
+-        api_token: "Mã API",
+-        zone_token: "Mã Vùng",
+-        access_key_id: "ID Khóa Truy cập",
+-        access_key_secret: "Bí mật Khóa Truy cập",
+-        region_id: "ID Khu vực",
+-        security_token: "Mã Bảo mật",
+-        username: "Tên đăng nhập",
+-        password: "Mật khẩu",
+-        subdomain: "Tên miền phụ",
+-        server_url: "URL Máy chủ",
+-      },
+-    },
+-  },
+-  sessions: {
+-    title: "Kết nối trực tiếp",
+-    source: "Nguồn",
+-    destination: "Đích",
+-    duration: "Thời lượng",
+-    closeAll: "Ngắt kết nối",
+-    empty: "Không có kết nối nào",
+-  },
+-  stats: {
+-    upload: "Tải lên",
+-    download: "Tải xuống",
+-    volume: "Thể tích",
+-    usage: "Sử dụng",
+-    enable: "Kích hoạt thống kê",
+-    graphTitle: "Biểu đồ lưu lượng",
+-    autoRefresh: "Tự động làm mới",
+-    from: "Từ",
+-    to: "Đến",
+-    B: "B",
+-    KB: "KB",
+-    MB: "MB",
+-    GB: "GB",
+-    TB: "TB",
+-    PB: "PB",
+-    p: "ph",
+-    Kp: "Kph",
+-    Mp: "Mph",
+-    Gp: "Gph",
+-    Mbps: "Mbps",
+-  },
+-  date: {
+-    expiry: "Hết hạn",
+-    expired: "Đã hết hạn",
+-    created: "Đã tạo",
+-    lastOnline: "Trực tuyến lần cuối",
+-    d: "ng",
+-    h: "g",
+-    m: "p",
+-    s: "s",
+-    ms: "ms",
+-  },
+-}
+diff --git a/src/locales/zhtw.ts b/src/locales/zhtw.ts
+deleted file mode 100644
+index 8aa3e41..0000000
+--- a/src/locales/zhtw.ts
++++ /dev/null
+@@ -1,877 +0,0 @@
+-export default {
+-  success: "成功",
+-  failed: "失敗",
+-  enable: "啟用",
+-  disable: "停用",
+-  none: "無",
+-  all: "全部",
+-  loading: "載入中...",
+-  confirm: "確定要執行嗎？",
+-  yes: "是",
+-  no: "否",
+-  unlimited: "無限制",
+-  type: "類型",
+-  protocol: "通訊協定",
+-  submit: "送出",
+-  reset: "重設",
+-  now: "目前",
+-  network: "網路",
+-  copyToClipboard: "複製到剪貼簿",
+-  docs: "說明文件",
+-  donate: "支持這個專案 ❤️",
+-  noData: "沒有資料！",
+-  invalidLogin: "登入失敗！",
+-  online: "線上",
+-  version: "版本",
+-  email: "電子郵件",
+-  commaSeparated: "（以逗號分隔）",
+-  count: "數量",
+-  template: "範本",
+-  editor: "編輯器",
+-  error: {
+-    dplData: "資料重複",
+-    core: "Sing-Box 錯誤",
+-    invalidData: "資料無效",
+-  },
+-  update: {
+-    available: "新版本 v{version}",
+-    hint: "目前版本：v{current}",
+-    title: "更新 S-UI",
+-    notes: "發布說明",
+-    now: "立即更新",
+-    confirm: "下載並安裝新版本，然後重新啟動面板？用戶端將中斷連線數秒。",
+-    systemdHint: "新版本將從 GitHub 下載，經發布的校驗和驗證後安裝，隨後面板以新版本重新啟動。",
+-    restarting: "正在安裝並重新啟動面板，恢復後本頁面將自動重新整理。",
+-    timeout: "面板未能恢復。請在伺服器上檢查：systemctl status s-ui",
+-    dockerHint: "此面板執行於 Docker 中，無法替換自身映像。請在主機上拉取新映像並重建容器：",
+-    manualHint: "此安裝方式無法在面板中更新。請在伺服器上執行：",
+-  },
+-  theme: {
+-    light: "淺色",
+-    dark: "深色",
+-    system: "跟隨系統",
+-  },
+-  pages: {
+-    login: "登入",
+-    home: "首頁",
+-    inbounds: "入站管理",
+-    outbounds: "出站管理",
+-    services: "服務管理",
+-    endpoints: "端點管理",
+-    clients: "用戶管理",
+-    rules: "路由規則",
+-    tls: "TLS 設定",
+-    basics: "基本設定",
+-    dns: "DNS",
+-    admins: "管理員",
+-    settings: "設定",
+-  },
+-  main: {
+-    tiles: "資訊卡",
+-    gauges: "儀表板",
+-    charts: "圖表",
+-    infos: "資訊",
+-    gauge: {
+-      cpu: "CPU 使用率",
+-      mem: "RAM 使用率",
+-      dsk: "磁碟使用率",
+-      swp: "Swap 使用率",
+-    },
+-    chart: {
+-      cpu: "CPU 圖表",
+-      mem: "RAM 圖表",
+-      net: "網路頻寬圖表",
+-      pnet: "網路封包圖表",
+-      dio: "磁碟 I/O 圖表",
+-    },
+-    info: {
+-      sys: "系統資訊",
+-      sbd: "運行資訊",
+-      host: "主機",
+-      cpu: "CPU",
+-      core: "核心",
+-      uptime: "運行時間",
+-      startupTime: "啟動時間",
+-      threads: "執行緒",
+-      memory: "記憶體",
+-      running: "運行狀態"
+-    },
+-    backup: {
+-      title: "備份與還原",
+-      backup: "下載備份",
+-      restore: "還原備份",
+-      exclStats: "排除圖表記錄",
+-      exclChanges: "排除異動記錄",
+-      sbConfig: "下載 Sing-Box 設定檔",
+-      uploading: "正在上傳並檢查備份…",
+-      restarting: "備份已還原，正在等待面板重新啟動…",
+-      restored: "面板已恢復運作。請使用備份中的管理員帳號登入。",
+-      tlsCleared: "備份中的憑證檔案無法在此伺服器上載入，因此已為以下項目關閉 HTTPS：{servers}。請在設定中填寫新的憑證路徑。",
+-      moved: "備份中的設定將面板位址改為 {url}",
+-      openPanel: "開啟面板",
+-      notBack: "面板未能在一分鐘內恢復。請使用以下指令查看服務日誌：s-ui log",
+-    },
+-    stats: {
+-      title: "使用量與統計",
+-      totalUsage: "總用量",
+-    },
+-  },
+-  objects: {
+-    inbound: "入站",
+-    client: "用戶",
+-    outbound: "出站",
+-    endpoint: "端點",
+-    config: "設定",
+-    rule: "規則",
+-    ruleset: "規則集",
+-    service: "服務",
+-    dnsserver: "DNS 伺服器",
+-    dnsrule: "DNS 規則",
+-    user: "使用者",
+-    tag: "標籤",
+-    listen: "監聽",
+-    dial: "撥接",
+-    tls: "TLS",
+-    multiplex: "多工",
+-    transport: "傳輸",
+-    headers: "標頭",
+-    key: "金鑰",
+-    value: "值",
+-  },
+-  actions: {
+-    action: "操作",
+-    add: "新增",
+-    addbulk: "批次新增",
+-    editbulk: "批次編輯",
+-    delbulk: "批次刪除",
+-    resetTraffic: "重置所有流量",
+-    new: "新建",
+-    edit: "編輯",
+-    del: "刪除",
+-    clone: "複製",
+-    test: "測試",
+-    testAll: "測試全部",
+-    save: "儲存",
+-    update: "更新",
+-    submit: "送出",
+-    set: "設定",
+-    generate: "產生",
+-    disable: "停用",
+-    close: "關閉",
+-    apply: "套用",
+-    restartApp: "重新啟動面板",
+-    stopCore: "停止核心",
+-    startCore: "啟動核心",
+-    restartSb: "重新啟動 Sing-Box",
+-    closeSessions: "中斷此用戶連線",
+-    moveUp: "上移",
+-    moveDown: "下移",
+-  },
+-  urlTest: {
+-    custom: "自訂測試 URL",
+-    url: "測試 URL",
+-    invalid: "必須是 http(s) URL",
+-  },
+-  login: {
+-    title: "登入",
+-    username: "使用者名稱",
+-    unRules: "使用者名稱不得為空",
+-    password: "密碼",
+-    pwRules: "密碼不得為空",
+-  },
+-  a11y: {
+-    menu: "選單",
+-    language: "語言",
+-    theme: "主題",
+-    filter: "篩選",
+-    tools: "工具",
+-    download: "下載",
+-    qrCode: "QR 碼",
+-  },
+-  menu: {
+-    logout: "登出",
+-  },
+-  admin: {
+-    changeCred: "變更登入憑證",
+-    oldPass: "目前密碼",
+-    newUname: "新使用者名稱",
+-    newPass: "新密碼",
+-    lastLogin: "上次登入",
+-    date: "日期",
+-    time: "時間",
+-    changes: "異動記錄",
+-    actor: "執行者",
+-    key: "金鑰",
+-    action: "操作",
+-    api: {
+-      title: "API 權杖",
+-      msg: "請複製下方權杖並妥善保存，它不會再次顯示。",
+-      token: "權杖",
+-    },
+-  },
+-  setting: {
+-    maintenance: "維護模式",
+-    maintenanceOnHint: "核心已停止：在重新啟動前，用戶端無法連線",
+-    maintenanceConfirm: "要停止核心嗎？所有用戶端都會斷線，並且在您重新啟動前無法連線。",
+-    maintenanceOn: "核心已停止",
+-    maintenanceOff: "核心已啟動",
+-    interface: "介面",
+-    sub: "訂閱",
+-    addr: "位址",
+-    port: "連接埠",
+-    webPath: "基礎 URI",
+-    domain: "網域",
+-    sslKey: "SSL 金鑰 (Key) 路徑",
+-    sslCert: "SSL 憑證 (Cert) 路徑",
+-    webUri: "面板 URI",
+-    sessionAge: "工作階段最長保留時間",
+-    trafficAge: "流量記錄最長保留時間",
+-    statsBucketSeconds: "流量取樣間隔",
+-    statsBucketSecondsHint: "流量取樣會以此秒數分組儲存；數值越大＝筆數越少、圖表解析度越低",
+-    timeLoc: "時區",
+-    globalReset: "重設所有流量 (cron)",
+-    globalResetHint: "Cron 排程；留空 = 停用",
+-    subEncode: "啟用編碼",
+-    subInfo: "啟用用戶資訊",
+-    subRemarkPrefix: "節點名稱包含用戶備註",
+-    path: "預設路徑",
+-    update: "自動更新時間",
+-    subUri: "訂閱 URI",
+-    subCustomHeaders: "自訂 HTTP 標頭",
+-    subCustomHeadersHint: "隨每個訂閱傳送的額外標頭，每行一個 \"Name: value\"；以 # 開頭的行會被忽略",
+-    jsonSub: "JSON 訂閱",
+-    toProxy: "路由至代理",
+-    defaultRules: "預設規則",
+-    toDirect: "路由至直連",
+-    routeFinal: "最終出站",
+-    toBlock: "路由至封鎖",
+-    timestamp: "時間戳記",
+-    globalDns: "全域 DNS",
+-    directDns: "直連 DNS",
+-    toDirectDns: "路由至直連 DNS",
+-    jsonSubOptions: "其他選項",
+-    excludePkg: "排除套件",
+-    clashSub: "Clash 訂閱",
+-    mixedPort: "混合入站連接埠",
+-    tun: "Tun 入站",
+-    clashNoDefGrp: "停用預設群組",
+-    clashSprtAll: "支援 'all'",
+-    clashUdp: "預設啟用 UDP",
+-  },
+-  client: {
+-    name: "名稱",
+-    desc: "說明",
+-    group: "群組",
+-    remark: "備註",
+-    inboundTags: "入站標籤",
+-    basics: "基本資料",
+-    config: "設定",
+-    links: "連結",
+-    external: "外部連結",
+-    sub: "外部訂閱",
+-    delayStart: "延遲啟用",
+-    autoReset: "自動重設",
+-    resetDays: "重設週期（天）",
+-    nextReset: "下次重設",
+-  },
+-  bulk: {
+-    order: "排序",
+-    random: "隨機",
+-    changeLimits: "變更限制",
+-    addInbounds: "加入入站",
+-    removeInbounds: "移除入站",
+-    addDays: "增加天數",
+-    addVolume: "增加流量",
+-  },
+-  types: {
+-    openconnect: {
+-      server: "伺服器",
+-      flavor: "伺服器類型",
+-      interfaceName: "介面名稱",
+-      authGroup: "認證群組",
+-      cookie: "Cookie",
+-      udpTimeout: "UDP 逾時",
+-      system: "系統介面",
+-      noUdp: "停用 UDP (DTLS)",
+-      ipv6Disabled: "停用 IPv6",
+-      options: "OpenConnect 選項",
+-      tls: {
+-        ca: "憑證授權單位",
+-        caPath: "憑證授權單位路徑",
+-        caHint: "伺服器憑證的信任根。留空則信任系統憑證庫",
+-        serverName: "預期的伺服器名稱",
+-        clientKeyPassword: "用戶端金鑰密碼",
+-        peerFingerprintHint: "伺服器憑證的 SHA256，小寫十六進位",
+-        systemTrustDisabled: "忽略系統信任庫",
+-      },
+-    },
+-    openvpn: {
+-      peerAddress: "對端位址",
+-      peerAddressIpv6: "對端位址 (IPv6)",
+-      server: "伺服器",
+-      serverPort: "伺服器連接埠",
+-      mode: "模式",
+-      interfaceName: "介面名稱",
+-      maxClients: "最大用戶端數",
+-      address: "位址",
+-      staticKeyPath: "靜態金鑰路徑",
+-      keyDirection: "金鑰方向",
+-      cipher: "加密演算法",
+-      auth: "認證摘要",
+-      system: "系統介面",
+-      duplicateCn: "允許重複 CN",
+-      dataCiphers: "資料加密演算法",
+-      dataCiphersFallback: "備用資料加密演算法",
+-      options: "OpenVPN 選項",
+-      credentials: "登入憑證",
+-      tls: {
+-        ca: "憑證授權單位",
+-        caPath: "憑證授權單位路徑",
+-        caHint: "簽發伺服器憑證的 CA。未設定對端指紋時必填",
+-        clientCa: "用戶端 CA 憑證",
+-        clientCaPath: "用戶端 CA 路徑",
+-        verifyClient: "驗證用戶端憑證",
+-        verifyClientHint: "除非選擇「無」，伺服器會向每個用戶端索取憑證，此時需要下方的 CA",
+-        crlPath: "CRL 路徑",
+-        peerFingerprint: "對端指紋",
+-        peerFingerprintHint: "對端憑證的 SHA256，64 位小寫十六進位、不含冒號，可用來取代憑證授權單位",
+-        serverName: "預期的伺服器名稱",
+-        remoteCertificateTls: "對端憑證用途",
+-        certificateProfile: "憑證設定檔",
+-        controlWrap: "控制通道封裝",
+-        controlWrapKey: "控制通道金鑰",
+-        controlWrapKeyHint: "這是 OpenVPN 靜態金鑰，不是憑證。在此產生後，把同一份金鑰交給對端",
+-        controlWrapKeyPath: "控制通道金鑰路徑",
+-      },
+-    },
+-    snell: {
+-      version: "版本",
+-      psk: "預共用金鑰",
+-      userKey: "使用者金鑰",
+-      obfsMode: "混淆方式",
+-      obfsHost: "混淆主機",
+-      mode: "模式",
+-      reuse: "重複使用連線",
+-    },
+-    cloudflared: {
+-      token: "通道權杖",
+-      protocol: "通訊協定",
+-      haConnections: "HA 連線數",
+-      edgeIpVersion: "邊緣 IP 版本",
+-      datagramVersion: "資料包版本",
+-      gracePeriod: "寬限期",
+-      region: "區域",
+-      postQuantum: "後量子加密",
+-    },
+-    bridge: {
+-      interface: "網路介面",
+-      bridgeName: "橋接名稱",
+-      tableIndex: "iproute2 路由表索引",
+-      ruleIndex: "iproute2 規則索引",
+-    },
+-    api: {
+-      secret: "密鑰",
+-      allowOrigin: "允許的來源",
+-      allowPrivateNetwork: "允許私有網路",
+-      dashboard: "儀表板",
+-      dashboardPath: "儀表板路徑",
+-      dashboardDownload: "下載儀表板",
+-      dashboardUrl: "儀表板下載網址",
+-    },
+-    oomKiller: {
+-      memoryLimit: "記憶體上限",
+-      safetyMargin: "安全餘量",
+-      minInterval: "最小間隔",
+-      maxInterval: "最大間隔",
+-    },
+-    un: "使用者名稱",
+-    pw: "密碼",
+-    direct: {
+-      overrideAddr: "覆寫位址",
+-      overridePort: "覆寫連接埠",
+-    },
+-    hy: {
+-      obfs: "混淆密碼",
+-      minPacketSize: "最小封包大小",
+-      maxPacketSize: "最大封包大小",
+-      auth: "驗證密碼",
+-      hyOptions: "Hysteria 選項",
+-      hy2Options: "Hysteria2 選項",
+-      ignoreBw: "忽略用戶端頻寬",
+-      realm: "Realm（NAT 穿透）",
+-      realmUrl: "Realm 伺服器 URL",
+-      realmId: "Realm ID",
+-      token: "權杖",
+-      clientToken: "用戶端權杖",
+-      stunServers: "STUN 伺服器",
+-      portMapping: "連接埠對應（UPnP / NAT-PMP）",
+-      timeout: "逾時",
+-      lifetime: "有效期",
+-      maxRealms: "最大 Realm 數",
+-    },
+-    shdwTls: {
+-      hs: "握手伺服器",
+-      addHS: "新增握手伺服器",
+-    },
+-    ssh: {
+-      passphrase: "金鑰密語",
+-      hostKey: "主機金鑰",
+-      algorithm: "金鑰演算法",
+-      clientVer: "用戶端版本",
+-      options: "SSH 選項",
+-    },
+-    tor: {
+-      execPath: "執行檔路徑",
+-      dataDir: "資料目錄",
+-      extArgs: "額外參數",
+-    },
+-    tuic: {
+-      congControl: "壅塞控制",
+-      authTimeout: "驗證逾時",
+-      hb: "心跳",
+-    },
+-    tun: {
+-      addr: "位址",
+-      ifName: "介面名稱",
+-      excludeMptcp: "排除 MPTCP",
+-      fallbackRuleIndex: "iproute2 備援規則索引",
+-      endpointIndependentNat: "端點無關 NAT",
+-      routeAddr: "路由位址",
+-      routeExcludeAddr: "排除路由位址",
+-    },
+-    vless: {
+-      flow: "流控 (Flow)",
+-      udpEnc: "UDP 封包編碼",
+-    },
+-    vmess: {
+-      security: "加密方式",
+-      globalPadding: "全域填充",
+-      authLen: "加密長度",
+-    },
+-    wg: {
+-      privKey: "私密金鑰",
+-      pubKey: "對端公開金鑰",
+-      psk: "預共用金鑰",
+-      localIp: "本機 IP",
+-      worker: "工作執行緒",
+-      ifName: "介面名稱",
+-      sysIf: "系統介面",
+-      options: "WireGuard 選項",
+-      allowedIp: "允許的 IP",
+-      peer: "對端",
+-      peers: "對端清單",
+-      server: "伺服器",
+-    },
+-    lb: {
+-      defaultOut: "預設出站",
+-      interruptConn: "中斷現有連線",
+-      testUrl: "測試網址",
+-      interval: "間隔",
+-      tolerance: "容許差值",
+-      urlTestOptions: "URLTest 選項"
+-    },
+-    ts: {
+-      options: "Tailscale 選項",
+-      stateDir: "狀態目錄",
+-      authKey: "驗證金鑰",
+-      relayServer: "中繼伺服器",
+-      relayServerPort: "中繼伺服器連接埠",
+-      relayEndpoints: "中繼靜態端點",
+-      systemInterface: "系統介面",
+-      sysIfName: "介面名稱",
+-      sysIfMtu: "介面 MTU",
+-      controlUrl: "控制網址",
+-      ephemeral: "臨時節點模式",
+-      hostname: "主機名稱",
+-      acceptRoutes: "接受路由",
+-      exitNode: "出口節點",
+-      allowLanAccess: "允許區域網路存取",
+-      advRoutes: "公告路由",
+-      advExitNode: "公告為出口節點",
+-      udpTimeout: "UDP 逾時",
+-    },
+-    ocm: {
+-      credentialPath: "憑證路徑",
+-      usagesPath: "用量記錄路徑",
+-      users: "使用者",
+-      userName: "名稱",
+-      userToken: "權杖",
+-    },
+-    ccm: {
+-      credentialPath: "憑證路徑",
+-      usagesPath: "用量記錄路徑",
+-      users: "使用者",
+-      userName: "名稱",
+-      userToken: "權杖",
+-    },
+-    derp: {
+-      configPath: "設定檔路徑",
+-      verifyClientEndpoint: "驗證用戶端端點",
+-      verifyClientUrl: "驗證用戶端網址",
+-      meshWith: "網狀連線對象",
+-      meshPsk: "網狀預共用金鑰",
+-      meshPskFile: "網狀預共用金鑰檔案",
+-      stun: "STUN 伺服器",
+-      options: "DERP 選項",
+-    },
+-    anytls: {
+-      idleInterval: "閒置工作階段檢查間隔",
+-      idleTimeout: "閒置工作階段逾時",
+-      minIdle: "最少閒置工作階段數",
+-      paddingDefault: "預設",
+-      paddingRandom: "隨機",
+-      paddingCustom: "自訂",
+-    },
+-    naive: {
+-      insecureConcurrency: "不安全並行數",
+-      quic: "QUIC",
+-      quicCongestion: "QUIC 壅塞控制",
+-      udpOverTcp: "UDP over TCP",
+-    },
+-  },
+-  in: {
+-    addr: "位址",
+-    port: "連接埠",
+-    ssMethod: "加密方式",
+-    ssManageable: "可管理",
+-    sSide: "伺服器端",
+-    cSide: "用戶端",
+-    multiDomain: "多網域",
+-    remark: "備註",
+-    mdOption: "多網域選項",
+-  },
+-  listen: {
+-    options: "監聽選項",
+-    tcpOptions: "TCP 選項",
+-    udpOptions: "UDP 選項",
+-    detour: "轉接 (Detour)",
+-    detourText: "轉送至入站",
+-    disableTcpKeepAlive: "停用 TCP Keep Alive",
+-    tcpKeepAlive: "TCP Keep Alive",
+-    tcpKeepAliveInterval: "TCP Keep Alive 間隔",
+-  },
+-  dial: {
+-    bindIf: "綁定網路介面",
+-    bindIp4: "綁定 IPv4",
+-    bindIp6: "綁定 IPv6",
+-    bindNoPort: "綁定位址但不佔用連接埠",
+-    reuseAddr: "重複使用監聽位址",
+-    connTimeout: "連線逾時",
+-    disableTcpKeepAlive: "停用 TCP Keep Alive",
+-    tcpKeepAlive: "TCP Keep Alive",
+-    tcpKeepAliveInterval: "TCP Keep Alive 間隔",
+-    domainResolver: "網域解析器",
+-    options: "撥接選項",
+-    detourText: "轉送至出站",
+-  },
+-  transport: {
+-    enable: "啟用傳輸層",
+-    host: "主機",
+-    hosts: "主機清單",
+-    path: "路徑",
+-    httpMethod: "請求方法",
+-    idleTimeout: "閒置逾時",
+-    pingTimeout: "Ping 逾時",
+-    grpcServiceName: "服務名稱",
+-    grpcServiceNameSlash: "包含 \"/\"：大多數用戶端（Xray、sing-box）將無法連線。請僅使用字母、數字和 - _ .",
+-    grpcPws: "允許無串流時保持連線",
+-  },
+-  mux: {
+-    enable: "啟用多工",
+-    maxConn: "最大連線數",
+-    minStr: "最少串流數",
+-    maxStr: "最多串流數",
+-    padding: "僅填充",
+-    enableBrutal: "啟用 Brutal",
+-  },
+-  out: {
+-    addr: "伺服器位址",
+-    port: "伺服器連接埠",
+-    addUrlTest: "新增 URLTest",
+-    delay: "延遲",
+-  },
+-  rule: {
+-    add: "新增規則",
+-    simple: "簡易",
+-    logical: "邏輯",
+-    mode: "模式",
+-    invert: "反向比對",
+-    ipVer: "IP 版本",
+-    domain: "網域",
+-    domainSufix: "網域後綴",
+-    domainKw: "網域關鍵字",
+-    domainRgx: "網域正規表示式",
+-    ip: "IP CIDR",
+-    privateIp: "無效 IP 範圍",
+-    port: "連接埠",
+-    portRange: "連接埠範圍",
+-    srcCidr: "來源 IP CIDR",
+-    srcPrivateIp: "無效來源 IP",
+-    srcPort: "來源連接埠",
+-    srcPortRange: "來源連接埠範圍",
+-    ruleset: "規則集",
+-    rulesetMatchSrc: "規則集 IP CIDR 比對來源",
+-    preferredBy: "優先使用（出站）",
+-    interfaceAddr: "介面位址",
+-    process: "行程",
+-    options: "規則選項",
+-    domainRules: "網域／IP",
+-    srcIpRules: "來源 IP",
+-    srcPortRules: "來源連接埠",
+-    udpDisableDomainUnmapping: "停用 UDP 網域反解映射",
+-    udpConnect: "啟用 UDP 連線",
+-    udpTimeout: "UDP 逾時",
+-    method: "方法",
+-    noDrop: "不丟棄",
+-    sniffer: "探測 (Sniffer)",
+-    timeout: "逾時",
+-    strategy: "策略",
+-    etaHint: "每行一項。空白行與重複項目將略過。",
+-    import: {
+-      title: "批次匯入規則集",
+-      rulesTitle: "匯入規則",
+-      urlsHint: "每行一個網址。標籤會依檔名（不含副檔名）決定。",
+-      fileHint: "上傳含網址的 .txt 檔案，每行一個。",
+-      jsonHint: "貼上含 rules 及／或 rule_set 陣列的 JSON 物件。可貼上整個 \"route\" 區塊：{'{'}...{'}'} 或僅其內容。",
+-      fileJsonHint: "上傳含 route 區塊的 .json 檔案。",
+-      urlHint: "填入 JSON 檔案的直接連結（例如 GitHub raw 連結）。",
+-      preview: "預覽",
+-      skipped: "已存在，以灰色顯示",
+-      conflict: "偵測到衝突",
+-      merge: "合併 — 加入匯入的規則（略過重複的規則集標籤）",
+-      replace: "取代 — 刪除現有規則與規則集後重新匯入",
+-      pasteUrls: "貼上網址",
+-      uploadTxt: "上傳 .txt",
+-      uploadFile: "上傳檔案",
+-      fromUrl: "透過網址",
+-      selectTxt: "選擇 .txt 檔案",
+-      selectJson: "選擇 .json 檔案",
+-      parse: "解析",
+-      conflictDesc: "設定中已有 {rules} 條規則與 {rulesets} 個規則集。請選擇操作：",
+-      finalOutbound: "預設出站（final）",
+-      applyFinal: "設為預設出站",
+-      errNoArrays: '找不到 "rules" 或 "rule_set" 陣列。',
+-      errJsonParse: "JSON 解析錯誤：{message}",
+-      errNoArraysFetched: '取得的 JSON 中找不到 "rules" 或 "rule_set"。',
+-      errFetch: "取得失敗：{message}",
+-      errNoFile: "尚未選擇檔案。",
+-      errNoArraysInFile: '檔案中找不到 "rules" 或 "rule_set"。',
+-    },
+-  },
+-  ruleset: {
+-    add: "新增規則集",
+-    preset: "預設規則集",
+-    routeTo: "路由至出站",
+-    format: "資料格式",
+-    interval: "更新間隔",
+-    remote: "遠端",
+-    local: "本機",
+-  },
+-  dns: {
+-    add: "新增 DNS 伺服器",
+-    title: "DNS 伺服器",
+-    final: "最終",
+-    server: "伺服器",
+-    firstServer: "首選伺服器",
+-    cacheCapacity: "快取容量",
+-    disableCache: "停用快取",
+-    disableExpire: "停用過期機制",
+-    reverseMapping: "反向映射",
+-    domainStrategy: "網域策略",
+-    local: {
+-      preferGo: "優先使用 Go 解析器",
+-    },
+-    rule: {
+-      add: "新增 DNS 規則",
+-      title: "DNS 規則",
+-      inet4Range: "IPv4 範圍",
+-      inet6Range: "IPv6 範圍",
+-      acceptDefault: "接受預設解析器",
+-      action: {
+-        title: "動作",
+-        route: "路由",
+-        routeOptions: "路由選項",
+-        reject: "拒絕",
+-        predefined: "預先定義",
+-        rewriteTtl: "改寫 TTL",
+-        clientSubnet: "用戶端子網路",
+-        rcode: "回應碼",
+-        rcodes: {
+-          noError: "正常",
+-          formerr: "請求格式錯誤",
+-          servFail: "伺服器失敗",
+-          nxDomain: "找不到網域",
+-          refused: "已拒絕",
+-          notImp: "尚未實作",
+-        },
+-        answer: "回答區段",
+-        ns: "名稱伺服器",
+-        extra: "額外區段",
+-      },
+-    }
+-  },
+-  basic: {
+-    httpClient: {
+-      title: "HTTP 用戶端",
+-      none: "尚未定義 HTTP 用戶端",
+-      version: "HTTP 版本",
+-      engine: "引擎",
+-      noFallback: "停用版本降級",
+-    },
+-    log: {
+-      title: "日誌",
+-      level: "層級",
+-      output: "輸出",
+-      timestamp: "啟用時間戳記",
+-    },
+-    routing: {
+-      title: "路由",
+-      defaultOut: "預設出站",
+-      defaultIf: "預設網路介面",
+-      defaultRm: "預設路由標記",
+-      defaultDns: "預設 DNS 解析器",
+-      autoBind: "自動綁定網路介面",
+-    },
+-    exp: {
+-      storeFakeIp: "儲存 Fake IP",
+-      extController: "外部控制器",
+-      extUi: "外部介面",
+-      extUiDownloadUrl: "介面下載網址",
+-      extUiDownloadDetour: "介面下載轉接",
+-      secret: "密鑰",
+-      defaultMode: "預設模式",
+-      allowOrigin: "允許的來源",
+-      allowPrivate: "允許私有網路",
+-      gcPercent: "GC 百分比",
+-    },
+-  },
+-  quic: {
+-    idleTimeout: "閒置逾時",
+-    keepAlive: "保持連線週期",
+-    maxStreams: "最大並行串流數",
+-    streamWindow: "串流接收視窗",
+-    connectionWindow: "連線接收視窗",
+-    initialPacketSize: "初始封包大小",
+-    disableMtuDiscovery: "停用路徑 MTU 探索",
+-  },
+-  tls: {
+-    clientCa: "用戶端 CA 憑證",
+-    clientCert: "用戶端憑證",
+-    clientKey: "用戶端金鑰",
+-    clientPin: "用戶端公開金鑰 SHA256",
+-    mutual: "雙向 TLS",
+-    clientAuth: "用戶端驗證",
+-    clientCaPath: "用戶端 CA 路徑",
+-    clientCertPath: "用戶端憑證路徑",
+-    clientKeyPath: "用戶端金鑰路徑",
+-    enable: "啟用 TLS",
+-    usePath: "使用檔案路徑",
+-    useText: "使用文字內容",
+-    certPath: "憑證檔案路徑",
+-    keyPath: "金鑰檔案路徑",
+-    cert: "憑證內容",
+-    key: "金鑰內容",
+-    options: "TLS 選項",
+-    minVer: "最低版本",
+-    maxVer: "最高版本",
+-    cs: "加密套件",
+-    privKey: "私密金鑰",
+-    pubKey: "公開金鑰",
+-    disableSni: "停用 SNI",
+-    insecure: "允許不安全連線",
+-    fragment: "分片",
+-    fragmentDelay: "分片備援延遲",
+-    recordFragment: "多筆記錄分片",
+-    store: "根憑證庫",
+-    ktls: "核心 TLS",
+-    kernelTx: "傳送 (TX)",
+-    kernelRx: "接收 (RX)",
+-    queryServerName: "ECH 查詢伺服器名稱",
+-    echPublicName: "ECH 公開名稱",
+-    echPublicNameAbout: "公開名稱是用戶端以明文傳送的偽裝 SNI，真實的伺服器名稱則在 ECH 內加密傳輸。請使用不顯眼的名稱，而不是你自己的網域，否則 ECH 起不到隱藏作用。金鑰本身總是隨機產生；此名稱會寫入產生的設定中。",
+-    echQueryAbout: "「ECH 查詢伺服器名稱」僅在設定為空時生效：此時用戶端會從該網域的 DNS（HTTPS 記錄）取得設定。在此處產生金鑰會填入設定，查詢名稱隨之不再起作用。",
+-    echQueryDisabled: "下方已設定時不使用此項。清空設定即可改為從 DNS 取得。",
+-    handshakeTimeout: "握手逾時",
+-    spoof: "SNI 偽裝",
+-    spoofMethod: "偽裝方式",
+-    provider: {
+-      title: "憑證提供者",
+-      none: "尚未定義憑證提供者",
+-      endpoint: "控制端點",
+-      endpointHint: "留空則使用本節點的 Tailscale 端點",
+-      apiToken: "API 權杖",
+-      originCaKey: "Origin CA 金鑰",
+-      requestType: "請求類型",
+-      validity: "申請有效期（天）",
+-    },
+-    acme: {
+-      options: "ACME 選項",
+-      dataDir: "資料目錄",
+-      defaultDomain: "預設網域",
+-      disableChallenges: "停用驗證挑戰",
+-      httpChallenge: "停用 HTTP 驗證挑戰",
+-      tlsChallenge: "停用 TLS 驗證挑戰",
+-      altPorts: "替代連接埠",
+-      altHport: "替代 HTTP 連接埠",
+-      altTport: "替代 TLS 連接埠",
+-      caProvider: "CA 提供者",
+-      customCa: "自訂 CA 提供者",
+-      extAcc: "外部帳戶",
+-      dns01: "DNS01 Challenge 驗證",
+-      dns01Provider: "DNS01 Challenge驗證 提供者",
+-      dns01Params: {
+-        api_token: "API 權杖",
+-        zone_token: "Zone 權杖",
+-        access_key_id: "存取金鑰 ID",
+-        access_key_secret: "存取金鑰密鑰",
+-        region_id: "區域 ID",
+-        security_token: "安全權杖",
+-        username: "使用者名稱",
+-        password: "密碼",
+-        subdomain: "子網域",
+-        server_url: "伺服器網址",
+-      },
+-    },
+-  },
+-  sessions: {
+-    title: "即時連線",
+-    source: "來源",
+-    destination: "目的地",
+-    duration: "持續時間",
+-    closeAll: "中斷連線",
+-    empty: "目前沒有連線",
+-  },
+-  stats: {
+-    upload: "上傳",
+-    download: "下載",
+-    volume: "用量額度",
+-    usage: "已使用",
+-    enable: "啟用統計",
+-    graphTitle: "流量圖表",
+-    autoRefresh: "自動重新整理",
+-    from: "從",
+-    to: "至",
+-    B: "B",
+-    KB: "KB",
+-    MB: "MB",
+-    GB: "GB",
+-    TB: "TB",
+-    PB: "PB",
+-    p: "p",
+-    Kp: "Kp",
+-    Mp: "Mp",
+-    Gp: "Gp",
+-    Mbps: "Mbps",
+-  },
+-  date: {
+-    expiry: "到期時間",
+-    expired: "已到期",
+-    created: "建立時間",
+-    lastOnline: "最後上線",
+-    d: "天",
+-    h: "時",
+-    m: "分",
+-    s: "秒",
+-    ms: "毫秒",
+-  },
+-}
+diff --git a/src/plugins/vuetify.ts b/src/plugins/vuetify.ts
+index ae7fa3a..c80e782 100644
+--- a/src/plugins/vuetify.ts
++++ b/src/plugins/vuetify.ts
+@@ -9,7 +9,7 @@ import '@mdi/font/css/materialdesignicons.css'
+ import 'vuetify/styles/main.css'
+ 
+ import colors from 'vuetify/util/colors'
+-import { fa, en, vi, zhHans, zhHant, ru } from 'vuetify/locale'
++import { zhHans } from 'vuetify/locale'
+ 
+ // Composables
+ import { createVuetify } from 'vuetify'
+@@ -48,8 +48,8 @@ export default createVuetify({
+     },
+   },
+   locale: {
+-    locale: localStorage.getItem("locale") ?? 'en',
+-    fallback: 'en',
+-    messages: { en, fa, vi, zhHans, zhHant, ru },
++    locale: 'zhHans',
++    fallback: 'zhHans',
++    messages: { zhHans },
+   },
+ })
+diff --git a/src/views/Login.vue b/src/views/Login.vue
+index 229cef5..96baa7e 100644
+--- a/src/views/Login.vue
++++ b/src/views/Login.vue
+@@ -44,40 +44,30 @@
+                 {{ $t('actions.submit') }}
+               </v-btn>
+             </v-form>
+-            <v-select
+-              v-model="$i18n.locale"
+-              density="compact"
+-              class="mt-2"
+-              hide-details
+-              variant="solo"
+-              :items="languages"
+-              @update:model-value="changeLocale"
+-            >
+-              <template #append>
+-                <v-menu>
+-                  <template #activator="{ props }">
+-                    <v-btn
+-                      :aria-label="$t('a11y.theme')"
+-                      icon
+-                      v-bind="props"
+-                    >
+-                      <v-icon>mdi-theme-light-dark</v-icon>
+-                    </v-btn>
+-                  </template>
+-                  <v-list>
+-                    <v-list-item
+-                      v-for="th in themes"
+-                      :key="th.value"
+-                      :prepend-icon="th.icon"
+-                      :active="isActiveTheme(th.value)"
+-                      @click="changeTheme(th.value)"
+-                    >
+-                      <v-list-item-title>{{ $t(`theme.${th.value}`) }}</v-list-item-title>
+-                    </v-list-item>
+-                  </v-list>
+-                </v-menu>
+-              </template>
+-            </v-select>
++            <div class="d-flex justify-end mt-2">
++              <v-menu>
++                <template #activator="{ props }">
++                  <v-btn
++                    :aria-label="$t('a11y.theme')"
++                    icon
++                    v-bind="props"
++                  >
++                    <v-icon>mdi-theme-light-dark</v-icon>
++                  </v-btn>
++                </template>
++                <v-list>
++                  <v-list-item
++                    v-for="th in themes"
++                    :key="th.value"
++                    :prepend-icon="th.icon"
++                    :active="isActiveTheme(th.value)"
++                    @click="changeTheme(th.value)"
++                  >
++                    <v-list-item-title>{{ $t(`theme.${th.value}`) }}</v-list-item-title>
++                  </v-list-item>
++                </v-list>
++              </v-menu>
++            </div>
+           </v-card-text>
+         </v-card>
+       </v-col>
+@@ -87,15 +77,13 @@
+   
+ <script lang="ts" setup>
+ import { ref } from "vue"
+-import { useLocale } from 'vuetify'
+-import { i18n, languages } from '@/locales'
++import { i18n } from '@/locales'
+ import { useRouter } from 'vue-router'
+ import HttpUtil from '@/plugins/httputil'
+ import { setAuthenticated } from '@/plugins/auth'
+ import { useThemeSwitcher } from '@/composables/useThemeSwitcher'
+ 
+ 
+-const locale = useLocale()
+ const { themes, changeTheme, isActiveTheme } = useThemeSwitcher()
+ 
+ const username = ref('')
+@@ -131,9 +119,5 @@ const login = async () => {
+     loading.value=false
+   }
+ }
+-const changeLocale = (l: string | null) => {
+-  locale.current.value = l ?? 'en'
+-  localStorage.setItem('locale', locale.current.value)
+-}
+ </script>
+   
+\ No newline at end of file
+diff --git a/src/views/Settings.vue b/src/views/Settings.vue
+index 808578d..ed31ece 100644
+--- a/src/views/Settings.vue
++++ b/src/views/Settings.vue
+@@ -9,15 +9,6 @@
+       <v-tab value="t1">
+         {{ $t('setting.interface') }}
+       </v-tab>
+-      <v-tab value="t2">
+-        {{ $t('setting.sub') }}
+-      </v-tab>
+-      <v-tab value="t3">
+-        {{ $t('setting.jsonSub') }}
+-      </v-tab>
+-      <v-tab value="t4">
+-        {{ $t('setting.clashSub') }}
+-      </v-tab>
+     </v-tabs>
+     <v-card-text>
+       <v-row
+@@ -220,170 +211,8 @@
+           </v-row>
+         </v-window-item>
+ 
+-        <v-window-item value="t2">
+-          <v-row>
+-            <v-col
+-              cols="12"
+-              sm="6"
+-              md="4"
+-            >
+-              <v-switch
+-                v-model="subEncode"
+-                color="primary"
+-                :label="$t('setting.subEncode')"
+-                hide-details
+-              />
+-            </v-col>
+-            <v-col
+-              cols="12"
+-              sm="6"
+-              md="4"
+-            >
+-              <v-switch
+-                v-model="subShowInfo"
+-                color="primary"
+-                :label="$t('setting.subInfo')"
+-                hide-details
+-              />
+-            </v-col>
+-            <v-col
+-              cols="12"
+-              sm="6"
+-              md="4"
+-            >
+-              <v-switch
+-                v-model="subRemarkPrefix"
+-                color="primary"
+-                :label="$t('setting.subRemarkPrefix')"
+-                hide-details
+-              />
+-            </v-col>
+-          </v-row>
+-          <v-row>
+-            <v-col
+-              cols="12"
+-              sm="6"
+-              md="4"
+-            >
+-              <v-text-field
+-                v-model="settings.subListen"
+-                :label="$t('setting.addr')"
+-                hide-details
+-              />
+-            </v-col>
+-            <v-col
+-              cols="12"
+-              sm="6"
+-              md="4"
+-            >
+-              <v-text-field
+-                v-model.number="subPort"
+-                type="number"
+-                min="1"
+-                :label="$t('setting.port')"
+-                hide-details
+-              />
+-            </v-col>
+-          </v-row>
+-          <v-row>
+-            <v-col
+-              cols="12"
+-              sm="6"
+-              md="4"
+-            >
+-              <v-text-field
+-                v-model="settings.subKeyFile"
+-                :label="$t('setting.sslKey')"
+-                hide-details
+-              />
+-            </v-col>
+-            <v-col
+-              cols="12"
+-              sm="6"
+-              md="4"
+-            >
+-              <v-text-field
+-                v-model="settings.subCertFile"
+-                :label="$t('setting.sslCert')"
+-                hide-details
+-              />
+-            </v-col>
+-          </v-row>
+-          <v-row>
+-            <v-col
+-              cols="12"
+-              sm="6"
+-              md="4"
+-            >
+-              <v-text-field
+-                v-model="settings.subDomain"
+-                :label="$t('setting.domain')"
+-                hide-details
+-              />
+-            </v-col>
+-            <v-col
+-              cols="12"
+-              sm="6"
+-              md="4"
+-            >
+-              <v-text-field
+-                v-model="settings.subPath"
+-                :label="$t('setting.path')"
+-                hide-details
+-              />
+-            </v-col>
+-          </v-row>
+-          <v-row>
+-            <v-col
+-              cols="12"
+-              sm="6"
+-              md="4"
+-            >
+-              <v-text-field
+-                v-model.number="subUpdates"
+-                type="number"
+-                min="0"
+-                :label="$t('setting.update')"
+-                hide-details
+-              />
+-            </v-col>
+-            <v-col
+-              cols="12"
+-              sm="6"
+-              md="4"
+-            >
+-              <v-text-field
+-                v-model="settings.subURI"
+-                :label="$t('setting.subUri')"
+-                hide-details
+-              />
+-            </v-col>
+-          </v-row>
+-          <v-row>
+-            <v-col
+-              cols="12"
+-              md="8"
+-            >
+-              <v-textarea
+-                v-model="settings.subCustomHeaders"
+-                v-tooltip:top="$t('setting.subCustomHeadersHint')"
+-                :label="$t('setting.subCustomHeaders')"
+-                :placeholder="'announce: Hello!\nannounce-url: https://example.com/'"
+-                auto-grow
+-                rows="3"
+-                hide-details
+-              />
+-            </v-col>
+-          </v-row>
+-        </v-window-item>
+ 
+-        <v-window-item value="t3">
+-          <SubJsonExtVue :settings="settings" />
+-        </v-window-item>
+ 
+-        <v-window-item value="t4">
+-          <SubClashExtVue :settings="settings" />
+-        </v-window-item>
+       </v-window>
+     </v-card-text>
+   </v-card>
+@@ -394,8 +223,6 @@ import { i18n } from '@/locales'
+ import { Ref, computed, inject, onMounted, ref } from 'vue'
+ import HttpUtils from '@/plugins/httputil'
+ import { FindDiff } from '@/plugins/utils'
+-import SubJsonExtVue from '@/components/SubJsonExt.vue'
+-import SubClashExtVue from '@/components/SubClashExt.vue'
+ import { push } from 'notivue'
+ import Data from '@/store/modules/data'
+ const tab = ref("t1")
+@@ -528,21 +355,6 @@ const buildURL = (host: string, port: string, isTLS: boolean, path: string) => {
+   return `${protocol}//${host}${port}${path}settings`
+ }
+ 
+-const subEncode = computed({
+-  get: () => { return settings.value.subEncode == "true" },
+-  set: (v:boolean) => { settings.value.subEncode = v ? "true" : "false" }
+-})
+-
+-const subShowInfo = computed({
+-  get: () => { return settings.value.subShowInfo == "true" },
+-  set: (v:boolean) => { settings.value.subShowInfo = v ? "true" : "false" }
+-})
+-
+-const subRemarkPrefix = computed({
+-  get: () => { return settings.value.subRemarkPrefix == "true" },
+-  set: (v:boolean) => { settings.value.subRemarkPrefix = v ? "true" : "false" }
+-})
+-
+ const webPort = computed({
+   get: () => { return settings.value.webPort.length>0 ? parseInt(settings.value.webPort) : 2095 },
+   set: (v:number) => { settings.value.webPort = v>0 ? v.toString() : "2095" }
+@@ -563,16 +375,6 @@ const statsBucketSeconds = computed({
+   set: (v:number) => { settings.value.statsBucketSeconds = v>0 ? v.toString() : "60" }
+ })
+ 
+-const subPort = computed({
+-  get: () => { return settings.value.subPort.length>0 ? parseInt(settings.value.subPort) : 2096 },
+-  set: (v:number) => { settings.value.subPort = v>0 ? v.toString() : "2096" }
+-})
+-
+-const subUpdates = computed({
+-  get: () => { return settings.value.subUpdates.length>0 ? parseInt(settings.value.subUpdates) : 12 },
+-  set: (v:number) => { settings.value.subUpdates = v>0 ? v.toString() : "12" }
+-})
+-
+ const stateChange = computed(() => {
+   return !FindDiff.deepCompare(settings.value,oldSettings.value)
+ })

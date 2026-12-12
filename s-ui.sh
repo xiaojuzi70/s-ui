@@ -167,17 +167,10 @@ set_setting() {
     echo -e "Enter the ${yellow}panel path${plain} (leave blank for existing/default value):"
     read config_path
 
-    echo -e "Enter the ${yellow}subscription port${plain} (leave blank for existing/default value):"
-    read config_subPort
-    echo -e "Enter the ${yellow}subscription path${plain} (leave blank for existing/default value):" 
-    read config_subPath
-
     echo -e "${yellow}Initializing, please wait...${plain}"
     params=""
     [ -z "$config_port" ] || params="$params -port $config_port"
     [ -z "$config_path" ] || params="$params -path $config_path"
-    [ -z "$config_subPort" ] || params="$params -subPort $config_subPort"
-    [ -z "$config_subPath" ] || params="$params -subPath $config_subPath"
     /usr/local/s-ui/sui setting ${params}
     before_show_menu
 }

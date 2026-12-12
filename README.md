@@ -51,8 +51,8 @@
 ## Default Installation Information
 - Panel Port: set by you during installation (press Enter for 2095)
 - Panel Path: /app/ (fixed, no random path)
-- Subscription Port: 2096 (2097 if the panel port is 2096)
-- Subscription Path: /sub/
+- Subscription: removed in this fork
+- Panel language: Simplified Chinese only (other languages removed)
 - User/Password: set by you during installation (no random credentials)
 - SSL: not required, the panel is served over plain HTTP
 
