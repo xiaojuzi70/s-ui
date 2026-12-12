@@ -49,17 +49,18 @@
 [API-Documentation Wiki](https://github.com/alireza0/s-ui/wiki/API-Documentation)
 
 ## Default Installation Information
-- Panel Port: 2095
-- Panel Path: /app/
-- Subscription Port: 2096
+- Panel Port: set by you during installation (press Enter for 2095)
+- Panel Path: /app/ (fixed, no random path)
+- Subscription Port: 2096 (2097 if the panel port is 2096)
 - Subscription Path: /sub/
-- User/Password: admin
+- User/Password: set by you during installation (no random credentials)
+- SSL: not required, the panel is served over plain HTTP
 
 ## Install & Upgrade to Latest Version
 
 ### Linux/macOS
 ```sh
-bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/xiaojuzi70/s-ui/main/install.sh)
 ```
 
 ### Windows

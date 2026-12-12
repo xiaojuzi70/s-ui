@@ -58,62 +58,70 @@ install_base() {
     esac
 }
 
+# Read from the terminal even when this script is piped in (curl | bash)
+read_tty() {
+    if [[ -r /dev/tty ]]; then
+        read "$@" < /dev/tty
+    else
+        read "$@"
+    fi
+}
+
 config_after_install() {
     echo -e "${yellow}Migration... ${plain}"
     /usr/local/s-ui/sui migrate
-    
-    echo -e "${yellow}Install/update finished! For security it's recommended to modify panel settings ${plain}"
-    read -p "Do you want to continue with the modification [y/n]? ": config_confirm
-    if [[ "${config_confirm}" == "y" || "${config_confirm}" == "Y" ]]; then
-        echo -e "Enter the ${yellow}panel port${plain} (leave blank for existing/default value):"
-        read config_port
-        echo -e "Enter the ${yellow}panel path${plain} (leave blank for existing/default value):"
-        read config_path
 
-        # Sub configuration
-        echo -e "Enter the ${yellow}subscription port${plain} (leave blank for existing/default value):"
-        read config_subPort
-        echo -e "Enter the ${yellow}subscription path${plain} (leave blank for existing/default value):" 
-        read config_subPath
+    # Custom install flow: the user sets the panel port, username and
+    # password. No SSL certificate is required (plain HTTP) and no random
+    # credentials or random panel path are generated: the panel path is
+    # fixed to /app/ and the subscription path to /sub/.
+    # Values can also be preset via SUI_PANEL_PORT / SUI_USERNAME / SUI_PASSWORD.
+    echo -e "${yellow}请设置面板信息（不需要 SSL 证书，面板地址固定为 /app/）${plain}"
 
-        # Set configs
-        echo -e "${yellow}Initializing, please wait...${plain}"
-        params=""
-        [ -z "$config_port" ] || params="$params -port $config_port"
-        [ -z "$config_path" ] || params="$params -path $config_path"
-        [ -z "$config_subPort" ] || params="$params -subPort $config_subPort"
-        [ -z "$config_subPath" ] || params="$params -subPath $config_subPath"
-        /usr/local/s-ui/sui setting ${params}
-
-        read -p "Do you want to change admin credentials [y/n]? ": admin_confirm
-        if [[ "${admin_confirm}" == "y" || "${admin_confirm}" == "Y" ]]; then
-            # First admin credentials
-            read -p "Please set up your username:" config_account
-            read -p "Please set up your password:" config_password
-
-            # Set credentials
-            echo -e "${yellow}Initializing, please wait...${plain}"
-            /usr/local/s-ui/sui admin -username ${config_account} -password ${config_password}
-        else
-            echo -e "${yellow}Your current admin credentials: ${plain}"
-            /usr/local/s-ui/sui admin -show
+    config_port="${SUI_PANEL_PORT:-}"
+    while true; do
+        if [[ -z "$config_port" ]]; then
+            read_tty -p "请输入面板端口（回车默认 2095）: " config_port
+            config_port="${config_port:-2095}"
         fi
-    else
-        echo -e "${red}cancel...${plain}"
-        if [[ ! -f "/usr/local/s-ui/db/s-ui.db" ]]; then
-            local usernameTemp=$(head -c 6 /dev/urandom | base64)
-            local passwordTemp=$(head -c 6 /dev/urandom | base64)
-            echo -e "this is a fresh installation,will generate random login info for security concerns:"
-            echo -e "###############################################"
-            echo -e "${green}username:${usernameTemp}${plain}"
-            echo -e "${green}password:${passwordTemp}${plain}"
-            echo -e "###############################################"
-            echo -e "${red}if you forgot your login info,you can type ${green}s-ui${red} for configuration menu${plain}"
-            /usr/local/s-ui/sui admin -username ${usernameTemp} -password ${passwordTemp}
-        else
-            echo -e "${red} this is your upgrade,will keep old settings,if you forgot your login info,you can type ${green}s-ui${red} for configuration menu${plain}"
+        if [[ "$config_port" =~ ^[0-9]+$ ]] && (( config_port >= 1 && config_port <= 65535 )); then
+            break
         fi
-    fi
+        echo -e "${red}端口无效，请输入 1-65535 之间的数字${plain}"
+        config_port=""
+    done
+
+    config_account="${SUI_USERNAME:-}"
+    while [[ -z "$config_account" ]]; do
+        read_tty -p "请输入面板用户名: " config_account
+    done
+
+    config_password="${SUI_PASSWORD:-}"
+    while [[ -z "$config_password" ]]; do
+        read_tty -s -p "请输入面板密码: " config_password
+        echo
+        [[ -z "$config_password" ]] && continue
+        read_tty -s -p "请再输入一次面板密码: " config_password_confirm
+        echo
+        if [[ "$config_password" != "$config_password_confirm" ]]; then
+            echo -e "${red}两次输入的密码不一致，请重新输入${plain}"
+            config_password=""
+        fi
+    done
+
+    # Subscription keeps its default port/path, unless it would clash
+    # with the panel port the user just chose.
+    config_subPort=2096
+    [[ "$config_port" == "2096" ]] && config_subPort=2097
+
+    echo -e "${yellow}Initializing, please wait...${plain}"
+    /usr/local/s-ui/sui setting -port "$config_port" -path /app/ -subPort "$config_subPort" -subPath /sub/
+    /usr/local/s-ui/sui admin -username "$config_account" -password "$config_password"
+
+    echo -e "${green}面板设置完成：${plain}"
+    echo -e "面板地址: http://<服务器IP>:${config_port}/app/"
+    echo -e "用户名: ${config_account}"
+    echo -e "订阅端口: ${config_subPort}，订阅路径: /sub/"
 }
 
 prepare_services() {
@@ -166,6 +174,13 @@ install_s-ui() {
 
     chmod +x s-ui/sui s-ui/s-ui.sh
     cp s-ui/s-ui.sh /usr/bin/s-ui
+    # Use the management script from this fork so that menu updates keep
+    # the custom install flow above (fall back to the bundled one).
+    if wget -q -O /tmp/s-ui.sh.fork https://raw.githubusercontent.com/xiaojuzi70/s-ui/main/s-ui.sh && [[ -s /tmp/s-ui.sh.fork ]]; then
+        cp -f /tmp/s-ui.sh.fork /usr/bin/s-ui
+    fi
+    rm -f /tmp/s-ui.sh.fork
+    chmod +x /usr/bin/s-ui
     cp -rf s-ui /usr/local/
     cp -f s-ui/*.service /etc/systemd/system/
     rm -rf s-ui
